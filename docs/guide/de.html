@@ -110,6 +110,7 @@
 <div class="card toc">
   <a href="#importing">Bücher importieren</a>
   <a href="#wifi">WiFi-Übertragung</a>
+  <a href="#ai">KI verbinden</a>
   <a href="#library">Bibliothek und Organisation</a>
   <a href="#shelves">Ordner</a>
   <a href="#reading-books">Bücher lesen</a>
@@ -132,6 +133,7 @@
   <a href="#stats">Lesestatistiken</a>
   <a href="#webdav">WebDAV und OPDS</a>
   <a href="#resume">Fortsetzen beim Start</a>
+  <a href="#shortcuts">Siri &amp; Kurzbefehle</a>
   <a href="#formats">Unterstützte Formate</a>
 </div>
 
@@ -152,6 +154,11 @@
 <div class="card">
   <h3><span class="icon icon-purple">&#x1F5C2;</span> WebDAV und OPDS</h3>
   <p>Verbinde dich mit einem NAS, Calibre-Server oder öffentlichen Buchkatalog, um Bücher direkt zu durchsuchen und herunterzuladen. Siehe unten.</p>
+</div>
+
+<div class="card" id="welcome">
+  <h3><span class="icon icon-orange">&#x1F44B;</span> Erster Start</h3>
+  <p>Wenn du die App nach der Installation zum ersten Mal öffnest, zeigt eine kurze Begrüßung, was sie kann. Tippe auf <kbd>Weiter</kbd>, um weiterzublättern, auf <kbd>Überspringen</kbd>, um sie zu schließen, oder auf der letzten Seite auf <kbd>Lesen beginnen</kbd>. Sie erscheint auf jedem Gerät nur einmal.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Nach oben</a>
@@ -178,6 +185,39 @@
 <a href="#top" class="back-to-top">&uarr; Nach oben</a>
 
 <!-- LIBRARY -->
+<!-- CONNECT AN AI -->
+<h2 id="ai">KI verbinden</h2>
+<p class="section-desc">Lass einen KI-Assistenten auf deinem Computer deine Bibliothek über WiFi ordnen.<span class="badge badge-premium">Experimentell</span></p>
+
+<div class="card" id="ai-start">
+  <h3><span class="icon icon-purple">&#x2728;</span> Erste Schritte</h3>
+  <p>Ein KI-Assistent, den du auf deinem Computer nutzt, kann deine Bibliothek auflisten, Bücher hinzufügen, Tags und Serien bearbeiten, Bücher verschieben, Ordner umbenennen und verschieben sowie Lesepositionen und Lesezeichen setzen. Diese Funktion ist experimentell und kann sich ändern.</p>
+  <ol class="steps">
+    <li>Achte darauf, dass dein Gerät und dein Computer im selben WiFi-Netzwerk sind.</li>
+    <li>Gehe zu <kbd>Einstellungen</kbd> &rarr; <kbd>KI verbinden</kbd> (auch im Menü &hellip; der Bibliothek) und tippe auf <kbd>Starten</kbd>. Beim ersten Mal erklärt die App, was eine KI tun kann; tippe erneut auf <kbd>Starten</kbd>, um fortzufahren.</li>
+    <li>Kopiere oder teile den Satz auf dem Bildschirm und gib ihn deiner KI auf dem Computer.</li>
+    <li>Wenn deine KI dir einen 4-stelligen Code zeigt, bestätige genau diesen Code auf deinem Gerät. Bestätige nur einen Code, den deine KI dir gezeigt hat.</li>
+  </ol>
+</div>
+
+<div class="card" id="ai-permissions">
+  <h3><span class="icon icon-orange">&#x1F6E1;</span> Was die KI darf</h3>
+  <ul>
+    <li>Bücher lesen und ordnen ist immer erlaubt, solange sie verbunden ist. Dazu gehören dein Lesefortschritt und wann du jedes Buch zuletzt geöffnet hast.</li>
+    <li><kbd>Bücher löschen</kbd> ist ein eigener Schalter, der aus ist, bis du ihn einschaltest. Solange er aus ist, kann die KI kein Buch löschen oder ersetzen. Ist er an, kann die KI außerdem Bücher und Ordner löschen, die Datei eines Buches ersetzen und doppelte Kopien zusammenführen. Einmal eingeschaltet, bleibt er an, bis du ihn ausschaltest.</li>
+    <li><kbd>Versteckte Bücher sehen (bis sie gesperrt werden)</kbd> ist ein weiterer eigener Schalter, ebenfalls aus, bis du ihn einschaltest. Er erscheint erst nach dem Start einer Sitzung und nur im versteckten Modus und schaltet sich aus, wenn versteckte Bücher gesperrt werden.</li>
+  </ul>
+  <p>KI-Tools machen Fehler, und Text in einem Buch, etwa sein Titel oder seine Beschreibung, kann versuchen, eine KI zu lenken. Prüfe, was sie geändert hat.</p>
+</div>
+
+<div class="card" id="ai-ending">
+  <h3><span class="icon icon-red">&#x23F1;</span> Wann der Zugriff endet</h3>
+  <p>Während eine KI arbeitet, zeigt eine Leiste <kbd>KI verbunden</kbd> auf anderen Bildschirmen. Der Zugriff endet, wenn du die App verlässt, nach 30 Minuten ohne Änderungen, nach 2 Stunden oder wenn dein Gerät sein WiFi-Netzwerk verlässt oder wechselt. In den letzten 2 Minuten vor dem Ende tippst du auf <kbd>Weitermachen</kbd>, um mehr Zeit zu geben. Tippe jederzeit auf <kbd>Stopp</kbd>, um den Zugriff zu beenden, oder auf <kbd>Trennen</kbd> neben einer KI, um nur diese zu entfernen.</p>
+  <div class="tip"><strong>Warnung:</strong> Was über WiFi übertragen wird, ist nicht verschlüsselt, sodass andere im selben Netzwerk es sehen könnten. Nutze KI verbinden nur in einem Netzwerk, dem du vertraust.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Nach oben</a>
+
 <h2 id="library">Bibliothek und Organisation</h2>
 <p class="section-desc">Finde, sortiere und organisiere deine Bücher.</p>
 
@@ -212,12 +252,36 @@
   <h3><span class="icon icon-orange">&#x1F4CB;</span> Duplikate bereinigen</h3>
   <p>Gehe zu <strong>Einstellungen &gt; Bibliothek &gt; Bibliothekswartung &gt; Duplikate bereinigen</strong>, um Bücher mit demselben Titel, Autor und Format zu finden. Für jede Duplikatgruppe:</p>
   <ul>
-    <li>Die <strong>neueste Version</strong> ist mit einem grünen KEEP-Abzeichen gekennzeichnet</li>
-    <li>Wähle ältere Kopien über Kontrollkästchen aus (oder <strong>Alle auswählen</strong>)</li>
-    <li><strong>Löschen</strong> &mdash; entfernt die ausgewählten älteren Kopien</li>
-    <li><strong>Daten kopieren &amp; löschen</strong> &mdash; überträgt Lesezeichen, Markierungen, Tags, Lesefortschritt und Ordnerzuweisung vor dem Löschen in die neueste Version</li>
-    <li>Aktiviere <strong>„Neues Buch in den Ordner und den Verbergen-Status des alten Buchs verschieben“</strong>, um die neue Version am selben Ort in der Bibliothek zu behalten</li>
+    <li>Aktiviere <strong>Ähnliche Titel abgleichen (Satzzeichen, Kennungen wie [English] &amp; Comicformat ignorieren)</strong>, um auch Titel zu gruppieren, die sich nur durch eine Kennung wie [English] oder (Digital) unterscheiden, sowie denselben Comic als CBZ, CBR oder CB7. Ein EPUB und ein PDF desselben Buchs werden nie gruppiert</li>
+    <li>Jede Kopie zeigt Format, Größe, Ordner und Hinzufügedatum</li>
+    <li>Die Kopie, die du am weitesten gelesen hast, trägt ein grünes KEEP-Abzeichen; ist keine gelesen, die neueste</li>
+    <li>Um eine andere Kopie zu behalten, wische auf ihr nach rechts (oder halte sie gedrückt) und wähle <strong>Diese Kopie behalten</strong></li>
+    <li>Wähle die übrigen Kopien über Kontrollkästchen aus (oder <strong>Alle auswählen</strong>)</li>
+    <li><strong>Löschen</strong> &mdash; entfernt die ausgewählten Kopien</li>
+    <li><strong>Daten kopieren &amp; löschen</strong> &mdash; überträgt Lesezeichen, Markierungen, Tags, Lesefortschritt und Ordnerzuweisung vor dem Löschen in die behaltene Kopie</li>
+    <li>Aktiviere <strong>„Behaltene Kopie in den Ordner und den Verbergen-Status der gelöschten Kopie verschieben“</strong>, damit die behaltene Kopie den Platz der gelöschten Kopie in deiner Bibliothek einnimmt. Das gilt, wenn die neueste Kopie behalten wird. Wird eine ältere Kopie behalten, bleibt sie in ihrem Ordner und behält ihren Verbergen-Status, sofern du nicht denselben Schalter in ihrer Gruppe aktivierst</li>
   </ul>
+</div>
+
+<div class="card" id="fix-garbled">
+  <h3><span class="icon icon-teal">&#x1F524;</span> Verstümmelten Text reparieren</h3>
+  <p>Manche Bücher kommen mit Namen, in denen seltsame Zeichen stehen, etwa &bdquo;â€™&ldquo; statt &bdquo;&rsquo;&ldquo;. Gehe zu <strong>Einstellungen &gt; Bibliothek &gt; Bibliothekswartung</strong> und wähle <kbd>Verstümmelten Text reparieren</kbd>, um alle Titel, Autoren, Serien und Tags aufzulisten, die verstümmelt aussehen. Jede Zeile zeigt den Text, wie er jetzt ist und wie er nach der Reparatur lautet. Hake die gewünschten Zeilen ab und tippe auf <kbd>Auswahl reparieren</kbd>. Als früher bearbeitet markierte Zeilen wurden von Hand oder von einer KI geändert; <kbd>Alle auswählen</kbd> lässt sie aus, also hake jede selbst ab.</p>
+</div>
+
+<div class="card" id="all-series">
+  <h3><span class="icon icon-purple">&#x1F4DA;</span> Alle Reihen</h3>
+  <p>Wechsle in <kbd>Alle Reihen</kbd> oben zu <kbd>Ein Buch</kbd>, um nur Serien mit einem einzigen Buch zu zeigen &mdash; oft ein Tippfehler. Sieht ein Serienname aus wie eine andere Serie, sagt die Zeile das und bietet <kbd>Verschieben</kbd> an, das ihre Bücher mit einem Tipp in diese Serie verschiebt.</p>
+  <p>Tippe auf <kbd>Auswählen</kbd>, um mehrere Serien auszuwählen, oder auf <kbd>Alle auswählen</kbd>, und wähle dann <kbd>Serie löschen</kbd> oder <kbd>In Serie verschieben …</kbd>. Das Löschen einer Serie entfernt nur den Seriennamen von ihren Büchern; die Bücher bleiben in deiner Bibliothek.</p>
+</div>
+
+<div class="card" id="slide-select">
+  <h3><span class="icon icon-orange">&#x1F446;</span> Auswählen durch Wischen</h3>
+  <p>Im Auswahlmodus wischst du mit einem Finger seitwärts über Bücher, um sie alle auf einmal auszuwählen, wie in Fotos, und ziehst dann nach oben oder unten weiter, um mehr Reihen mitzunehmen. Am oberen oder unteren Bildschirmrand scrollt die Liste von selbst. Beginne auf einem bereits ausgewählten Buch, um Bücher stattdessen abzuwählen. Eine Wischbewegung, die gerade nach oben oder unten beginnt, scrollt weiterhin die Liste.</p>
+</div>
+
+<div class="card" id="scroll-handle">
+  <h3><span class="icon icon-blue">&#x2195;</span> Lange Listen</h3>
+  <p>In einer langen Bibliotheksliste (mehr als 50 Einträge, Ordner und Serien mitgezählt) erscheint beim Scrollen ein Griff neben der Scrollleiste. Ziehe ihn, um schnell durch die ganze Liste zu gelangen; eine Blase daneben zeigt, wo du in der aktuellen Sortierung bist. Kurz nachdem du aufhörst zu scrollen, blendet er sich aus.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Nach oben</a>
@@ -256,6 +320,7 @@
     <li><strong>Bücher mit festem Layout</strong> &mdash; Comics, Bilderbücher und andere seitenweise EPUBs öffnen sich in einem eigens dafür gebauten Reader. Siehe <a href="#fixed-layout">Bücher mit festem Layout</a>.</li>
     <li><strong>Suche im Buch</strong><span class="badge badge-premium">Premium</span> &mdash; Durchsuche das ganze Buch nach einem beliebigen Wort oder einer Formulierung. Siehe <a href="#in-book-search">Suche im Buch</a>.</li>
     <li><strong>Bildergalerie</strong><span class="badge badge-premium">Premium</span> &mdash; Durchstöbere alle Bilder des EPUBs von seiner Detailseite aus. Siehe <a href="#image-gallery">Bildergalerie</a>.</li>
+    <li><strong>Bilder aus dem Web</strong> &mdash; Ein Buch kann keine Bilder, Schriften oder Stile aus dem Internet laden. Alles, was im Buch selbst steckt, wird weiterhin angezeigt.</li>
   </ul>
   <div class="tip"><strong>Tipp:</strong> Passe Schriftgröße, Zeilenabstand und Designfarben unter <kbd>Einstellungen</kbd> &rarr; <kbd>Leseeinstellungen</kbd> &rarr; <kbd>Bücher</kbd> an.</div>
 </div>
@@ -268,6 +333,16 @@
 <div class="card">
   <h3><span class="icon icon-gray">&#x1F4DD;</span> TXT und RTF</h3>
   <p>Reine Text- und RTF-Dateien werden in einem einfachen Textreader mit anpassbarer Formatierung geöffnet.</p>
+</div>
+
+<div class="card" id="next-in-series">
+  <h3><span class="icon icon-purple">&#x23ED;</span> Nächstes in der Serie</h3>
+  <p>Wenn du die letzte Seite eines Buches oder Comics erreichst, der zu einer Serie gehört, zeigt eine Schaltfläche <kbd>Nächstes in der Serie</kbd> den Titel des nächsten Bandes. Tippe darauf, um diesen zu schließen und den nächsten zu öffnen.</p>
+</div>
+
+<div class="card" id="links">
+  <h3><span class="icon icon-blue">&#x1F517;</span> Links in Büchern</h3>
+  <p>Ein Tipp auf einen Link in einem Buch folgt nur dem Link &mdash; er blättert nicht zusätzlich um und blendet keine Symbolleisten ein. Ein Link zu einer Website oder einer E-Mail-Adresse fragt nach, bevor er die App verlässt. Halte einen Link gedrückt für <kbd>Im Browser öffnen</kbd> und <kbd>Link kopieren</kbd>, bei einer E-Mail-Adresse für <kbd>In Mail öffnen</kbd>.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Nach oben</a>
@@ -559,6 +634,11 @@
   <div class="tip"><strong>Tipp:</strong> Aktiviere <kbd>Hintergrundwiedergabe</kbd><span class="badge badge-premium">Premium</span> in den Text-zu-Sprache-Einstellungen, damit die Wiedergabe auch im Hintergrund weiterläuft, selbst ohne CarPlay.</div>
 </div>
 
+<div class="card" id="tts-resume">
+  <h3><span class="icon icon-teal">&#x23EF;</span> Nach Unterbrechungen fortsetzen</h3>
+  <p>Wenn eine Navigationsansage im Auto das Vorlesen anhält und es nicht von selbst weitergeht, startet die App es einige Sekunden später wieder, sobald nichts anderes mehr abgespielt wird. Lege fest, wie lange sie wartet (bis zu 30 Sekunden), oder schalte es aus, mit <kbd>Nach Unterbrechungen fortsetzen</kbd> unter <kbd>Einstellungen</kbd> &rarr; <kbd>Leseeinstellungen</kbd> &rarr; <kbd>Text-zu-Sprache</kbd>. Das Vorlesen bleibt angehalten, wenn du es selbst pausiert hast oder das Auto ausgeschaltet wurde.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Nach oben</a>
 
 <!-- AI UPSCALING -->
@@ -617,6 +697,20 @@
   </ul>
 </div>
 
+<div class="card" id="hidden-pin">
+  <h3><span class="icon icon-indigo">&#x1F522;</span> Versteckte Bücher mit einer PIN sperren</h3>
+  <p>Gehe im versteckten Modus zu <kbd>Einstellungen</kbd> &rarr; <kbd>Versteckter Modus</kbd> und stelle <kbd>Entsperren mit</kbd> auf <kbd>Nur PIN</kbd>. Wähle eine PIN mit 4 bis 8 Ziffern und gib sie zweimal ein. Eine PIN mit 6 oder mehr Ziffern ist sicherer.</p>
+  <ul>
+    <li>Nur deine PIN öffnet den versteckten Modus. Face ID und der Code deines Geräts können ihn nicht öffnen.</li>
+    <li>Die App fragt überall dort nach deiner PIN, wo sie sonst nach Face ID fragen würde, und aus <kbd>Face ID/Touch ID erforderlich</kbd> wird <kbd>PIN erforderlich</kbd>.</li>
+    <li>„Nur PIN“ lässt sich nur einschalten, wenn versteckte Bücher nicht synchronisiert werden und nichts Verstecktes in iCloud liegt: Schalte zuerst <kbd>Versteckte Bücher mit iCloud synchronisieren</kbd> und <kbd>Versteckte Lesestatistiken mit iCloud synchronisieren</kbd> aus und verwende <kbd>Nur auf diesem Gerät behalten</kbd> für jeden versteckten Ordner, der noch in iCloud liegt. Solange „Nur PIN“ eingeschaltet ist, bleiben versteckte Bücher auf diesem Gerät.</li>
+    <li>Deine PIN wird nie gesichert. Wenn du ein Backup auf einem neuen Gerät wiederherstellst, kommen deine versteckten Bücher gesperrt zurück und lassen sich nur mit <kbd>PIN vergessen?</kbd> entfernen.</li>
+    <li>Wenn deine anderen Geräte versteckte Bücher synchronisieren, kommen diese Bücher weiterhin hier an, auch wenn „Nur PIN“ eingeschaltet ist. Sie könnten mit Face ID oder dem Code deines Geräts geöffnet werden, nachdem du die App gelöscht und neu installiert oder <kbd>PIN vergessen?</kbd> verwendet hast.</li>
+    <li>Sind beim Verwenden von <kbd>PIN vergessen?</kbd> versteckte Bücher oder Ordner von deinen anderen Geräten hier, bleibt deine PIN eingeschaltet. Entferne sie auf dem anderen Gerät und versuche es dann erneut.</li>
+  </ul>
+  <div class="tip"><strong>Warnung:</strong> Eine vergessene PIN lässt sich weder zurücksetzen noch wiederherstellen, auch nicht mit dem Code deines Geräts. Auf dem PIN-Bildschirm kann <kbd>PIN vergessen?</kbd> nur alle versteckten Bücher auf diesem Gerät löschen. Bücher auf deinen anderen Geräten und in iCloud sind davon nicht betroffen.</div>
+</div>
+
 <div class="card">
   <h3><span class="icon icon-green">&#x21A9;</span> Bücher einblenden</h3>
   <p>Öffne im versteckten Modus die Details eines versteckten Buches und wähle <kbd>Buch einblenden</kbd>, oder nutze den Auswahlmodus zum gleichzeitigen Einblenden mehrerer Bücher.</p>
@@ -643,6 +737,17 @@
   <div class="tip"><strong>Warnung:</strong> Dies kann nicht rückgängig gemacht werden. Geräte, die zu diesem Zeitpunkt offline sind, behalten ihre lokalen Kopien bis zur nächsten Synchronisierung.</div>
 </div>
 
+<div class="card" id="hidden-folders">
+  <h3><span class="icon icon-indigo">&#x1F4C1;</span> Ordner verstecken</h3>
+  <p>Halte einen Ordner gedrückt und wähle <kbd>Ordner verbergen</kbd>, um ihn zusammen mit allen Büchern und Ordnern darin zu verstecken. Bücher und Ordner, die du später zu einem versteckten Ordner hinzufügst oder hineinverschiebst, werden ebenfalls versteckt.</p>
+  <ul>
+    <li>Ist <kbd>Versteckte Bücher mit iCloud synchronisieren</kbd> aus, bleiben ein versteckter Ordner und seine Bücher nur auf diesem Gerät. Ist es an, wird der Ordner synchronisiert und bleibt auf allen deinen Geräten versteckt.</li>
+    <li>Im versteckten Modus bietet ein versteckter Ordner, der noch in iCloud ist, <kbd>Nur auf diesem Gerät behalten</kbd> an, solange <kbd>Versteckte Bücher mit iCloud synchronisieren</kbd> aus ist. Das entfernt ihn von deinen anderen Geräten und behält ihn hier.</li>
+    <li>Zum Einblenden halte den Ordner im versteckten Modus gedrückt und wähle <kbd>Ordner einblenden</kbd>, dann <kbd>Alles einblenden</kbd>, um auch seine Bücher zu zeigen, oder <kbd>Nur Ordner einblenden</kbd>, damit seine Bücher versteckt bleiben. Ein Ordner in einem anderen versteckten Ordner kann nicht allein eingeblendet werden: Blende den äußeren Ordner ein oder verschiebe ihn zuerst heraus.</li>
+    <li><kbd>Versteckte Bücher endgültig löschen</kbd> löscht auch versteckte Ordner.</li>
+  </ul>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Nach oben</a>
 
 <!-- BOOKMARKS, HIGHLIGHTS, TAGS -->
@@ -662,6 +767,11 @@
 <div class="card">
   <h3><span class="icon icon-teal">&#x1F3F7;</span> Tags</h3>
   <p>Füge Tags zu jedem Buch über dessen Detailseite hinzu. Tags sind durchsuchbar und können als Bibliotheksfilter verwendet werden. Verwalte alle Tags unter <kbd>Einstellungen</kbd> &rarr; <kbd>Tags</kbd>.</p>
+</div>
+
+<div class="card" id="merge-tags">
+  <h3><span class="icon icon-teal">&#x1F517;</span> Tags zusammenführen</h3>
+  <p>Ein neuer Tag, der sich von einem vorhandenen nur durch Groß- und Kleinschreibung oder Leerzeichen unterscheidet, übernimmt dessen Schreibweise. Bereits vorhandene Tags, die sich so unterscheiden, bleiben getrennt, bis du sie zusammenführst. Unter <kbd>Einstellungen</kbd> &rarr; <kbd>Tags</kbd> zeigt die Liste <kbd>Ähnliche Tags</kbd> Tags, die sich nur durch Großbuchstaben oder Leerzeichen unterscheiden, jeweils mit einer Schaltfläche, die sie unter der Schreibweise zusammenführt, die die meisten Bücher tragen. Um beliebige Tags zusammenzuführen, tippe auf <kbd>Auswählen</kbd>, wähle zwei oder mehr, tippe auf <kbd>Tags zusammenführen</kbd> und wähle den Namen, der bleiben soll. Jedes Buch mit einem dieser Tags trägt danach den behaltenen.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Nach oben</a>
@@ -776,6 +886,11 @@
   <p>Wähle die maximale Dateigröße für automatische Downloads. Größere Bücher bleiben in der Cloud, bis du sie öffnest. Passe das Limit in den iCloud-Einstellungen an.</p>
 </div>
 
+<div class="card" id="icloud-deleted">
+  <h3><span class="icon icon-red">&#x1F5D1;</span> Gelöschte Bücher</h3>
+  <p>Bei eingeschalteter iCloud-Synchronisierung wird auch die iCloud-Drive-Kopie eines gelöschten Buches entfernt, etwa 30 Tage später, von dem Gerät, auf dem du es gelöscht hast, sobald das Löschen synchronisiert ist. Bücher, die mit einer früheren Version der App gelöscht wurden, sind nicht erfasst.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Nach oben</a>
 
 <!-- STATS -->
@@ -791,6 +906,12 @@
     <li>Aktivitätsaufschlüsselung pro Buch.</li>
   </ul>
   <div class="tip"><strong>Hinweis:</strong> Die Statistiken berücksichtigen den versteckten Modus &mdash; wenn der versteckte Modus deaktiviert ist, werden Statistiken für versteckte Bücher ausgeschlossen.</div>
+</div>
+
+<div class="card" id="reading-goals">
+  <h3><span class="icon icon-orange">&#x1F3AF;</span> Leseziele</h3>
+  <p>Der Abschnitt <strong>Ziele</strong> in den Bibliotheksstatistiken verfolgt zwei Ziele. Tippe auf <kbd>Leseziel festlegen</kbd> (oder <kbd>Ziele bearbeiten</kbd>, sobald eines festgelegt ist) und wähle <kbd>Minuten pro Tag</kbd>, <kbd>Bücher pro Jahr</kbd> oder beides; stelle eines auf Aus, um es nicht mehr zu verfolgen. Die Minuten von heute erscheinen als Ring, die in diesem Jahr beendeten Bücher als Balken.</p>
+  <div class="tip"><strong>Hinweis:</strong> Lesen und Zuhören zählen beide. Versteckte Bücher zählen nie für ein Ziel.</div>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Nach oben</a>
@@ -818,6 +939,8 @@
     <li>Gehe zu <kbd>Einstellungen</kbd> &rarr; <kbd>Bücher importieren</kbd> &rarr; <kbd>OPDS</kbd>.</li>
     <li>Tippe auf <kbd>Katalog hinzufügen</kbd> und gib die Feed-URL ein.</li>
     <li>Durchsuche Kategorien und lade Bücher in deine Bibliothek herunter.</li>
+    <li>Lange Listen kommen seitenweise: Tippe am Ende der Liste auf <kbd>Mehr laden</kbd>, um die nächste Seite zu sehen.</li>
+    <li>Bietet ein Katalog für eine Liste andere Sortierungen oder Filter an, tippe oben auf <kbd>Sortieren und filtern</kbd>, um eine Option zu wählen; die aktuelle ist abgehakt.</li>
   </ol>
 </div>
 
@@ -836,6 +959,24 @@
 <a href="#top" class="back-to-top">&uarr; Nach oben</a>
 
 <!-- FORMATS -->
+<!-- SIRI & SHORTCUTS -->
+<h2 id="shortcuts">Siri &amp; Kurzbefehle</h2>
+<p class="section-desc">Öffne dein Buch oder steuere das Vorlesen, ohne den Bildschirm zu berühren.</p>
+
+<div class="card" id="siri-actions">
+  <h3><span class="icon icon-indigo">&#x1F399;</span> Aktionen</h3>
+  <p>Die App fügt Siri und der App Kurzbefehle drei Aktionen hinzu:</p>
+  <ul>
+    <li><kbd>Weiterlesen</kbd> &mdash; öffnet das Buch, das du zuletzt gelesen hast, an deiner Stelle.</li>
+    <li><kbd>Vorlesen pausieren</kbd> &mdash; pausiert das Buch, das gerade vorgelesen wird, ohne die App zu öffnen.</li>
+    <li><kbd>Vorlesen fortsetzen</kbd> &mdash; setzt das Vorlesen dort fort, wo es pausiert wurde.</li>
+  </ul>
+  <p>Du findest sie in der App Kurzbefehle und kannst sie in eigenen Kurzbefehlen nutzen. Auf Englisch kannst du Siri auch einfach fragen, zum Beispiel &bdquo;Continue reading in Idyllic&ldquo;.</p>
+  <div class="tip"><strong>Versteckte Bücher:</strong> Diese Aktionen nennen oder öffnen nie ein verstecktes Buch. Weiterlesen überspringt versteckte Bücher und öffnet das zuletzt gelesene sichtbare.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Nach oben</a>
+
 <h2 id="formats">Unterstützte Formate</h2>
 
 <div class="card">

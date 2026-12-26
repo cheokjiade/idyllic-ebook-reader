@@ -110,6 +110,7 @@
 <div class="card toc">
   <a href="#importing">Boeken importeren</a>
   <a href="#wifi">WiFi-overdracht</a>
+  <a href="#ai">Een AI verbinden</a>
   <a href="#library">Bibliotheek &amp; organisatie</a>
   <a href="#shelves">Mappen</a>
   <a href="#reading-books">Boeken lezen</a>
@@ -132,6 +133,7 @@
   <a href="#stats">Leesstatistieken</a>
   <a href="#webdav">WebDAV &amp; OPDS</a>
   <a href="#resume">Hervatten bij opstart</a>
+  <a href="#shortcuts">Siri en Opdrachten</a>
   <a href="#formats">Ondersteunde formaten</a>
 </div>
 
@@ -152,6 +154,11 @@
 <div class="card">
   <h3><span class="icon icon-purple">&#x1F5C2;</span> WebDAV &amp; OPDS</h3>
   <p>Maak verbinding met een NAS, Calibre-server of openbare boekcatalogus om direct boeken te bladeren en te downloaden. Zie hieronder.</p>
+</div>
+
+<div class="card" id="welcome">
+  <h3><span class="icon icon-orange">&#x1F44B;</span> Eerste keer openen</h3>
+  <p>De eerste keer dat je de app na installatie opent, laat een korte welkomstreeks zien wat de app kan. Tik op <kbd>Volgende</kbd> om verder te gaan, op <kbd>Sla over</kbd> om hem te sluiten, of op <kbd>Begin met lezen</kbd> op de laatste pagina. Hij verschijnt maar één keer per apparaat.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Terug naar boven</a>
@@ -178,6 +185,39 @@
 <a href="#top" class="back-to-top">&uarr; Terug naar boven</a>
 
 <!-- LIBRARY -->
+<!-- CONNECT AN AI -->
+<h2 id="ai">Een AI verbinden</h2>
+<p class="section-desc">Laat een AI-assistent op je computer je bibliotheek via WiFi ordenen.<span class="badge badge-premium">Experimenteel</span></p>
+
+<div class="card" id="ai-start">
+  <h3><span class="icon icon-purple">&#x2728;</span> Aan de slag</h3>
+  <p>Een AI-assistent die je op je computer gebruikt, kan je bibliotheek opsommen, boeken toevoegen, labels en series bewerken, boeken verplaatsen, mappen hernoemen en verplaatsen en leesposities en bladwijzers instellen. Deze functie is experimenteel en kan veranderen.</p>
+  <ol class="steps">
+    <li>Zorg dat je apparaat en je computer op hetzelfde WiFi-netwerk zitten.</li>
+    <li>Ga naar <kbd>Instellingen</kbd> &rarr; <kbd>Een AI verbinden</kbd> (ook in het menu &hellip; van de bibliotheek) en tik op <kbd>Start</kbd>. De eerste keer legt de app uit wat een AI kan doen; tik nogmaals op <kbd>Start</kbd> om door te gaan.</li>
+    <li>Kopieer of deel de zin op het scherm en geef die aan je AI op de computer.</li>
+    <li>Als je AI je een code van 4 cijfers toont, keur je die code goed op je apparaat. Keur alleen een code goed die je AI je heeft getoond.</li>
+  </ol>
+</div>
+
+<div class="card" id="ai-permissions">
+  <h3><span class="icon icon-orange">&#x1F6E1;</span> Wat de AI mag</h3>
+  <ul>
+    <li>Je boeken lezen en ordenen mag altijd zolang de AI verbonden is. Daar horen je leesvoortgang bij en wanneer je elk boek het laatst hebt geopend.</li>
+    <li><kbd>Boeken verwijderen</kbd> is een aparte schakelaar die uit staat tot je hem aanzet. Zolang hij uit staat, kan de AI geen enkel boek verwijderen of vervangen. Staat hij aan, dan kan de AI ook boeken en mappen verwijderen, het bestand van een boek vervangen en dubbele exemplaren samenvoegen. Eenmaal aan blijft hij aan tot je hem uitzet.</li>
+    <li><kbd>Verborgen boeken zien (tot ze vergrendelen)</kbd> is nog een aparte schakelaar, ook uit tot je hem aanzet. Hij verschijnt pas na de start van een sessie en alleen in de verborgen modus, en gaat vanzelf uit wanneer verborgen boeken vergrendelen.</li>
+  </ul>
+  <p>AI-hulpmiddelen maken fouten, en tekst in een boek, zoals de titel of beschrijving, kan proberen een AI te sturen. Controleer wat de AI heeft veranderd.</p>
+</div>
+
+<div class="card" id="ai-ending">
+  <h3><span class="icon icon-red">&#x23F1;</span> Wanneer de toegang stopt</h3>
+  <p>Terwijl een AI bezig is, staat er een balk <kbd>AI verbonden</kbd> op andere schermen. De toegang stopt wanneer je de app verlaat, na 30 minuten zonder wijzigingen, na 2 uur, of wanneer je apparaat zijn WiFi-netwerk verlaat of wisselt. Tik in de laatste 2 minuten voor het einde op <kbd>Doorgaan</kbd> om meer tijd te geven. Tik op <kbd>Stop</kbd> om op elk moment te stoppen, of op <kbd>Verbreek verbinding</kbd> naast een AI om alleen die te verwijderen.</p>
+  <div class="tip"><strong>Waarschuwing:</strong> Wat via WiFi gaat, is niet versleuteld, dus anderen op hetzelfde netwerk zouden het kunnen zien. Gebruik Een AI verbinden alleen op een netwerk dat je vertrouwt.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Terug naar boven</a>
+
 <h2 id="library">Bibliotheek &amp; organisatie</h2>
 <p class="section-desc">Vind, sorteer en organiseer je boeken.</p>
 
@@ -212,12 +252,36 @@
   <h3><span class="icon icon-orange">&#x1F4CB;</span> Duplicaten opschonen</h3>
   <p>Ga naar <strong>Instellingen &gt; Bibliotheek &gt; Bibliotheekonderhoud &gt; Duplicaten opschonen</strong> om boeken met dezelfde titel, auteur en formaat te vinden. Voor elke duplicaatgroep:</p>
   <ul>
-    <li>De <strong>nieuwste versie</strong> is gemarkeerd met een groene KEEP-badge</li>
-    <li>Selecteer oudere exemplaren met de selectievakjes (of <strong>Alles selecteren</strong>)</li>
-    <li><strong>Verwijderen</strong> &mdash; verwijdert de geselecteerde oudere exemplaren</li>
-    <li><strong>Gegevens kopiëren en verwijderen</strong> &mdash; verplaatst bladwijzers, markeringen, tags, leesvoortgang en maptoewijzing naar de nieuwste versie voordat ze worden verwijderd</li>
-    <li>Schakel <strong>"Verplaats nieuw boek naar map en verborgen status van oud boek"</strong> in om de nieuwe versie op dezelfde locatie in de bibliotheek te houden</li>
+    <li>Zet <strong>Vergelijkbare titels matchen (interpunctie, labels zoals [English] &amp; stripformaat negeren)</strong> aan om ook titels te groeperen die alleen verschillen in een uitgavelabel zoals [English] of (Digital), en dezelfde strip opgeslagen als CBZ, CBR of CB7. Een EPUB en een PDF van hetzelfde boek worden nooit gegroepeerd</li>
+    <li>Elke kopie toont haar formaat, grootte, map en datum van toevoegen</li>
+    <li>De kopie die je het verst hebt gelezen krijgt een groene KEEP-badge; is er geen gelezen, dan de nieuwste</li>
+    <li>Om een andere kopie te behouden, veeg je er naar rechts over (of houd je hem ingedrukt) en kies je <strong>Deze kopie behouden</strong></li>
+    <li>Selecteer de andere kopieën met de selectievakjes (of <strong>Alles selecteren</strong>)</li>
+    <li><strong>Verwijderen</strong> &mdash; verwijdert de geselecteerde kopieën</li>
+    <li><strong>Gegevens kopiëren en verwijderen</strong> &mdash; zet bladwijzers, markeringen, labels, leesvoortgang en map over naar de behouden kopie voordat er wordt verwijderd</li>
+    <li>Zet <strong>"Verplaats de behouden kopie naar map en verborgen status van de verwijderde kopie"</strong> aan zodat de behouden kopie de plaats van de verwijderde kopie in je bibliotheek inneemt. Dit geldt wanneer de nieuwste kopie wordt behouden. Wordt een oudere kopie behouden, dan blijft die in haar eigen map en houdt ze haar verborgen status, tenzij je dezelfde schakelaar in haar groep aanzet</li>
   </ul>
+</div>
+
+<div class="card" id="fix-garbled">
+  <h3><span class="icon icon-teal">&#x1F524;</span> Onleesbare tekst herstellen</h3>
+  <p>Sommige boeken komen binnen met namen vol vreemde tekens, zoals &lsquo;â€™&rsquo; waar &lsquo;&rsquo;&rsquo; hoort. Ga naar <strong>Instellingen &gt; Bibliotheek &gt; Bibliotheekonderhoud</strong> en kies <kbd>Onleesbare tekst herstellen</kbd> om alle titels, auteurs, series en labels te tonen die verminkt lijken. Elke regel toont de tekst zoals hij nu is en zoals hij wordt na het herstellen. Vink de regels aan die je wilt en tik op <kbd>Selectie herstellen</kbd>. Regels die als eerder bewerkt zijn gemarkeerd, zijn met de hand of door een AI gewijzigd; <kbd>Alles selecteren</kbd> slaat ze over, dus vink ze zelf aan.</p>
+</div>
+
+<div class="card" id="all-series">
+  <h3><span class="icon icon-purple">&#x1F4DA;</span> Alle reeksen</h3>
+  <p>Schakel in <kbd>Alle reeksen</kbd> bovenaan naar <kbd>Eén boek</kbd> om alleen series met één boek te tonen &mdash; vaak een tikfout. Lijkt de naam van een serie op een andere serie, dan meldt de regel dat en biedt <kbd>Verplaatsen</kbd> aan, waarmee je de boeken met één tik naar die serie verplaatst.</p>
+  <p>Tik op <kbd>Selecteren</kbd> om meerdere series te kiezen, of op <kbd>Alles selecteren</kbd>, en kies dan <kbd>Serie verwijderen</kbd> of <kbd>Verplaats naar serie…</kbd>. Een serie verwijderen haalt alleen de serienaam van de boeken af; de boeken blijven in je bibliotheek.</p>
+</div>
+
+<div class="card" id="slide-select">
+  <h3><span class="icon icon-orange">&#x1F446;</span> Selecteren door te vegen</h3>
+  <p>Veeg in de selectiemodus met een vinger zijwaarts over boeken om ze in één keer te selecteren, zoals in Foto&rsquo;s, en ga dan omhoog of omlaag door om meer rijen mee te nemen. Bij de boven- of onderrand van het scherm scrolt de lijst vanzelf. Begin op een boek dat al geselecteerd is om juist te deselecteren. Een veeg die recht omhoog of omlaag begint, scrolt nog steeds door de lijst.</p>
+</div>
+
+<div class="card" id="scroll-handle">
+  <h3><span class="icon icon-blue">&#x2195;</span> Lange lijsten</h3>
+  <p>In een lange bibliotheeklijst (meer dan 50 items, mappen en series meegeteld) verschijnt tijdens het scrollen een greep naast de schuifbalk. Sleep die om snel door de hele lijst te gaan; een ballon ernaast laat zien waar je bent in de huidige sortering. Kort nadat je stopt met scrollen verdwijnt hij.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Terug naar boven</a>
@@ -256,6 +320,7 @@
     <li><strong>Boeken met vaste lay-out</strong> &mdash; strips, prentenboeken en andere pagina-voor-pagina EPUB's openen in een lezer die daarvoor is gebouwd. Zie <a href="#fixed-layout">Boeken met vaste lay-out</a>.</li>
     <li><strong>Zoeken in het boek</strong><span class="badge badge-premium">Premium</span> &mdash; doorzoek het hele boek op elk woord of elke zin. Zie <a href="#in-book-search">Zoeken in het boek</a>.</li>
     <li><strong>Afbeeldingengalerij</strong><span class="badge badge-premium">Premium</span> &mdash; blader vanaf de detailpagina van het boek door alle afbeeldingen in de EPUB. Zie <a href="#image-gallery">Afbeeldingengalerij</a>.</li>
+    <li><strong>Afbeeldingen van het web</strong> &mdash; een boek kan geen afbeeldingen, lettertypen of stijlen van internet laden. Alles wat in het boek zelf zit, wordt nog steeds getoond.</li>
   </ul>
   <div class="tip"><strong>Tip:</strong> Pas lettergrootte, regelafstand en themakleuren aan in <kbd>Instellingen</kbd> &rarr; <kbd>Leesvoorkeuren</kbd> &rarr; <kbd>Boeken</kbd>.</div>
 </div>
@@ -268,6 +333,16 @@
 <div class="card">
   <h3><span class="icon icon-gray">&#x1F4DD;</span> TXT &amp; RTF</h3>
   <p>Platte tekst- en RTF-bestanden openen in een eenvoudige tekstlezer met aanpasbare opmaak.</p>
+</div>
+
+<div class="card" id="next-in-series">
+  <h3><span class="icon icon-purple">&#x23ED;</span> Volgende in de serie</h3>
+  <p>Als je de laatste pagina bereikt van een boek of strip dat bij een serie hoort, toont een knop <kbd>Volgende in de serie</kbd> de titel van het volgende deel. Tik erop om dit deel te sluiten en het volgende te openen.</p>
+</div>
+
+<div class="card" id="links">
+  <h3><span class="icon icon-blue">&#x1F517;</span> Links in boeken</h3>
+  <p>Tikken op een link in een boek volgt alleen de link &mdash; de pagina slaat niet ook om en de knoppenbalken verschijnen niet. Een link naar een website of e-mailadres vraagt eerst of je de app wilt verlaten. Houd een link ingedrukt voor <kbd>Openen in browser</kbd> en <kbd>Kopieer link</kbd>, of <kbd>Openen in Mail</kbd> bij een e-mailadres.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Terug naar boven</a>
@@ -559,6 +634,11 @@
   <div class="tip"><strong>Tip:</strong> Schakel <kbd>Achtergrondaudio</kbd><span class="badge badge-premium">Premium</span> in bij de TTS-instellingen om het afspelen door te laten gaan wanneer de app op de achtergrond staat, ook zonder CarPlay.</div>
 </div>
 
+<div class="card" id="tts-resume">
+  <h3><span class="icon icon-teal">&#x23EF;</span> Hervatten na onderbrekingen</h3>
+  <p>Als een navigatiemelding in de auto het voorlezen pauzeert en het niet vanzelf verdergaat, start de app het een paar seconden later weer, zodra er niets anders meer speelt. Kies hoe lang hij wacht (tot 30 seconden), of zet het uit, met <kbd>Hervatten na onderbrekingen</kbd> in <kbd>Instellingen</kbd> &rarr; <kbd>Leesvoorkeuren</kbd> &rarr; <kbd>Tekst-naar-spraak</kbd>. Het voorlezen blijft gepauzeerd als je het zelf hebt gepauzeerd of als de auto is uitgezet.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Terug naar boven</a>
 
 <!-- AI UPSCALING -->
@@ -617,6 +697,20 @@
   </ul>
 </div>
 
+<div class="card" id="hidden-pin">
+  <h3><span class="icon icon-indigo">&#x1F522;</span> Verborgen boeken vergrendelen met een pincode</h3>
+  <p>Ga in de verborgen modus naar <kbd>Instellingen</kbd> &rarr; <kbd>Verborgen modus</kbd> en zet <kbd>Ontgrendelen met</kbd> op <kbd>Alleen pincode</kbd>. Kies een pincode van 4 tot 8 cijfers en voer die twee keer in. Een pincode van 6 of meer cijfers is sterker.</p>
+  <ul>
+    <li>Alleen je pincode opent de verborgen modus. Face ID en de toegangscode van je apparaat kunnen hem niet openen.</li>
+    <li>De app vraagt om je pincode overal waar hij om Face ID zou vragen, en <kbd>Face ID/Touch ID vereisen</kbd> wordt <kbd>Pincode vereisen</kbd>.</li>
+    <li>Je kunt 'Alleen pincode' alleen aanzetten als verborgen boeken niet worden gesynchroniseerd en er niets verborgens in iCloud staat: zet eerst <kbd>Verborgen boeken synchroniseren met iCloud</kbd> en <kbd>Verborgen leesstatistieken synchroniseren met iCloud</kbd> uit, en gebruik <kbd>Alleen op dit apparaat bewaren</kbd> voor elke verborgen map die nog in iCloud staat. Zolang 'Alleen pincode' aan staat, blijven verborgen boeken op dit apparaat.</li>
+    <li>Je pincode wordt nooit in een reservekopie opgenomen. Zet je een reservekopie terug op een nieuw apparaat, dan komen je verborgen boeken vergrendeld terug en kun je ze alleen verwijderen met <kbd>Pincode vergeten?</kbd>.</li>
+    <li>Als je andere apparaten verborgen boeken synchroniseren, komen die boeken nog steeds hier aan, ook als 'Alleen pincode' aanstaat. Ze kunnen mogelijk worden geopend met Face ID of de toegangscode van je apparaat nadat je de app hebt verwijderd en opnieuw geïnstalleerd, of nadat je <kbd>Pincode vergeten?</kbd> hebt gebruikt.</li>
+    <li>Staan er verborgen boeken of mappen van je andere apparaten op dit apparaat wanneer je <kbd>Pincode vergeten?</kbd> gebruikt, dan blijft je pincode aan. Verwijder ze op het andere apparaat en probeer het opnieuw.</li>
+  </ul>
+  <div class="tip"><strong>Waarschuwing:</strong> Een vergeten pincode kan niet opnieuw worden ingesteld of hersteld, ook niet met de toegangscode van je apparaat. Op het pincodescherm kan <kbd>Pincode vergeten?</kbd> alleen alle verborgen boeken op dit apparaat verwijderen. Boeken op je andere apparaten en in iCloud blijven onaangetast.</div>
+</div>
+
 <div class="card">
   <h3><span class="icon icon-green">&#x21A9;</span> Boeken zichtbaar maken</h3>
   <p>Terwijl je in de verborgen modus bent, open de details van een verborgen boek en kies <kbd>Boek zichtbaar maken</kbd>, of gebruik de Selectiemodus om meerdere tegelijk zichtbaar te maken.</p>
@@ -643,6 +737,17 @@
   <div class="tip"><strong>Waarschuwing:</strong> Dit kan niet ongedaan worden gemaakt. Apparaten die op dat moment offline zijn, behouden hun lokale kopieën tot ze de volgende keer synchroniseren.</div>
 </div>
 
+<div class="card" id="hidden-folders">
+  <h3><span class="icon icon-indigo">&#x1F4C1;</span> Mappen verbergen</h3>
+  <p>Houd een map ingedrukt en kies <kbd>Map verbergen</kbd> om hem te verbergen, samen met alle boeken en mappen erin. Boeken en mappen die je later aan een verborgen map toevoegt of erin verplaatst, worden ook verborgen.</p>
+  <ul>
+    <li>Met <kbd>Verborgen boeken synchroniseren met iCloud</kbd> uit blijven een verborgen map en de boeken erin alleen op dit apparaat. Met de optie aan wordt de map gesynchroniseerd en blijft hij verborgen op al je apparaten.</li>
+    <li>In de verborgen modus biedt een verborgen map die nog in iCloud staat <kbd>Alleen op dit apparaat bewaren</kbd> aan, zolang <kbd>Verborgen boeken synchroniseren met iCloud</kbd> uit staat. Daarmee verdwijnt hij van je andere apparaten en blijft hij hier.</li>
+    <li>Om een map te tonen, houd je hem in de verborgen modus ingedrukt en kies je <kbd>Map tonen</kbd>, dan <kbd>Alles tonen</kbd> om ook de boeken te tonen, of <kbd>Alleen map tonen</kbd> om de boeken verborgen te houden. Een map in een andere verborgen map kan niet los worden getoond: toon de buitenste map, of verplaats hem eerst naar buiten.</li>
+    <li><kbd>Verborgen boeken permanent verwijderen</kbd> verwijdert ook verborgen mappen.</li>
+  </ul>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Terug naar boven</a>
 
 <!-- BOOKMARKS, HIGHLIGHTS, TAGS -->
@@ -662,6 +767,11 @@
 <div class="card">
   <h3><span class="icon icon-teal">&#x1F3F7;</span> Tags</h3>
   <p>Voeg tags toe aan elk boek vanaf de detailpagina. Tags zijn doorzoekbaar en kunnen worden gebruikt als bibliotheekfilters. Beheer alle tags via <kbd>Instellingen</kbd> &rarr; <kbd>Tags</kbd>.</p>
+</div>
+
+<div class="card" id="merge-tags">
+  <h3><span class="icon icon-teal">&#x1F517;</span> Labels samenvoegen</h3>
+  <p>Een nieuw label dat alleen in hoofdletters of spaties van een bestaand label verschilt, neemt de bestaande spelling over. Labels die je al hebt en zo verschillen, blijven apart tot je ze samenvoegt. In <kbd>Instellingen</kbd> &rarr; <kbd>Labels</kbd> toont de lijst <kbd>Vergelijkbare labels</kbd> labels die alleen in hoofdletters of spaties verschillen, elk met een knop die ze samenvoegt onder de spelling die op de meeste boeken staat. Om willekeurige labels samen te voegen, tik je op <kbd>Selecteren</kbd>, kies je er twee of meer, tik je op <kbd>Labels samenvoegen</kbd> en kies je de naam die blijft. Elk boek met een van die labels draagt daarna het label dat je hebt gehouden.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Terug naar boven</a>
@@ -776,6 +886,11 @@
   <p>Kies de maximale bestandsgrootte voor automatische downloads. Grotere boeken blijven in de cloud tot je ze opent. Pas de limiet aan in de iCloud-instellingen.</p>
 </div>
 
+<div class="card" id="icloud-deleted">
+  <h3><span class="icon icon-red">&#x1F5D1;</span> Verwijderde boeken</h3>
+  <p>Met iCloud-synchronisatie aan wordt ook de iCloud Drive-kopie van een boek dat je verwijdert weggehaald, ongeveer 30 dagen later, door het apparaat waarop je het hebt verwijderd, zodra het verwijderen is gesynchroniseerd. Boeken die met een eerdere versie van de app zijn verwijderd, vallen hier niet onder.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Terug naar boven</a>
 
 <!-- STATS -->
@@ -791,6 +906,12 @@
     <li>Activiteitsoverzicht per boek.</li>
   </ul>
   <div class="tip"><strong>Let op:</strong> Statistieken respecteren de verborgen modus &mdash; wanneer de verborgen modus is uitgeschakeld, worden statistieken voor verborgen boeken uitgesloten.</div>
+</div>
+
+<div class="card" id="reading-goals">
+  <h3><span class="icon icon-orange">&#x1F3AF;</span> Leesdoelen</h3>
+  <p>Het onderdeel <strong>Doelen</strong> van Bibliotheekstatistieken volgt twee doelen. Tik op <kbd>Leesdoel instellen</kbd> (of <kbd>Doelen wijzigen</kbd> zodra er een is ingesteld) en kies <kbd>Minuten per dag</kbd>, <kbd>Boeken per jaar</kbd> of allebei; zet er een op Uit om het niet meer te volgen. De minuten van vandaag verschijnen als ring en de boeken die je dit jaar hebt uitgelezen als balk.</p>
+  <div class="tip"><strong>Let op:</strong> Lezen en luisteren tellen allebei mee. Verborgen boeken tellen nooit mee voor een doel.</div>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Terug naar boven</a>
@@ -818,6 +939,8 @@
     <li>Ga naar <kbd>Instellingen</kbd> &rarr; <kbd>Boeken importeren</kbd> &rarr; <kbd>OPDS</kbd>.</li>
     <li>Tik op <kbd>Catalogus toevoegen</kbd> en voer de feed-URL in.</li>
     <li>Blader door categorie&euml;n en download boeken naar je bibliotheek.</li>
+    <li>Een lange lijst komt per pagina binnen: tik onderaan de lijst op <kbd>Meer laden</kbd> om de volgende pagina te zien.</li>
+    <li>Biedt een catalogus andere sorteringen of filters voor een lijst, tik dan bovenaan op <kbd>Sorteren en filteren</kbd> om er een te kiezen; de huidige keuze heeft een vinkje.</li>
   </ol>
 </div>
 
@@ -836,6 +959,24 @@
 <a href="#top" class="back-to-top">&uarr; Terug naar boven</a>
 
 <!-- FORMATS -->
+<!-- SIRI & SHORTCUTS -->
+<h2 id="shortcuts">Siri en Opdrachten</h2>
+<p class="section-desc">Open je boek of bedien het voorlezen zonder het scherm aan te raken.</p>
+
+<div class="card" id="siri-actions">
+  <h3><span class="icon icon-indigo">&#x1F399;</span> Acties</h3>
+  <p>De app voegt drie acties toe aan Siri en de Opdrachten-app:</p>
+  <ul>
+    <li><kbd>Verder lezen</kbd> &mdash; opent het boek dat je het laatst hebt gelezen, op je plek.</li>
+    <li><kbd>Voorlezen pauzeren</kbd> &mdash; pauzeert het boek dat wordt voorgelezen, zonder de app te openen.</li>
+    <li><kbd>Voorlezen hervatten</kbd> &mdash; gaat verder met voorlezen waar het was gepauzeerd.</li>
+  </ul>
+  <p>Je vindt ze in de Opdrachten-app om ze in je eigen opdrachten te gebruiken. In het Engels kun je het Siri ook gewoon vragen, bijvoorbeeld &lsquo;Continue reading in Idyllic&rsquo;.</p>
+  <div class="tip"><strong>Verborgen boeken:</strong> Deze acties noemen of openen nooit een verborgen boek. Verder lezen slaat verborgen boeken over en opent het meest recente zichtbare boek.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Terug naar boven</a>
+
 <h2 id="formats">Ondersteunde formaten</h2>
 
 <div class="card">

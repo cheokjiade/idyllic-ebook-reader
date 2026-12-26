@@ -110,6 +110,7 @@
 <div class="card toc">
   <a href="#importing">Mengimpor Buku</a>
   <a href="#wifi">Transfer WiFi</a>
+  <a href="#ai">Hubungkan AI</a>
   <a href="#library">Perpustakaan &amp; Organisasi</a>
   <a href="#shelves">Folder</a>
   <a href="#reading-books">Membaca Buku</a>
@@ -132,6 +133,7 @@
   <a href="#stats">Statistik Membaca</a>
   <a href="#webdav">WebDAV &amp; OPDS</a>
   <a href="#resume">Lanjutkan saat Peluncuran</a>
+  <a href="#shortcuts">Siri &amp; Pintasan</a>
   <a href="#formats">Format yang Didukung</a>
 </div>
 
@@ -152,6 +154,11 @@
 <div class="card">
   <h3><span class="icon icon-purple">&#x1F5C2;</span> WebDAV &amp; OPDS</h3>
   <p>Hubungkan ke NAS, server Calibre, atau katalog buku publik untuk menelusuri dan mengunduh buku secara langsung. Lihat di bawah.</p>
+</div>
+
+<div class="card" id="welcome">
+  <h3><span class="icon icon-orange">&#x1F44B;</span> Pembukaan Pertama</h3>
+  <p>Saat Anda pertama kali membuka aplikasi setelah memasangnya, layar sambutan singkat menunjukkan apa saja yang bisa dilakukan. Ketuk <kbd>Berikutnya</kbd> untuk melanjutkan, <kbd>Lewati</kbd> untuk menutupnya, atau <kbd>Mulai Membaca</kbd> di halaman terakhir. Layar ini hanya muncul sekali di setiap perangkat.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Kembali ke atas</a>
@@ -178,6 +185,39 @@
 <a href="#top" class="back-to-top">&uarr; Kembali ke atas</a>
 
 <!-- LIBRARY -->
+<!-- CONNECT AN AI -->
+<h2 id="ai">Hubungkan AI</h2>
+<p class="section-desc">Biarkan asisten AI di komputer Anda menata perpustakaan Anda melalui WiFi.<span class="badge badge-premium">Eksperimental</span></p>
+
+<div class="card" id="ai-start">
+  <h3><span class="icon icon-purple">&#x2728;</span> Memulai</h3>
+  <p>Asisten AI yang Anda gunakan di komputer dapat menampilkan daftar perpustakaan, menambahkan buku, mengedit tag dan seri, memindahkan buku, mengganti nama dan memindahkan folder, serta mengatur posisi membaca dan penanda. Fitur ini masih eksperimental dan dapat berubah.</p>
+  <ol class="steps">
+    <li>Pastikan perangkat dan komputer Anda berada di jaringan WiFi yang sama.</li>
+    <li>Buka <kbd>Pengaturan</kbd> &rarr; <kbd>Hubungkan AI</kbd> (juga ada di menu &hellip; perpustakaan) lalu ketuk <kbd>Mulai</kbd>. Pertama kali, aplikasi menjelaskan apa yang dapat dilakukan AI; ketuk <kbd>Mulai</kbd> lagi untuk melanjutkan.</li>
+    <li>Salin atau bagikan kalimat yang tampil di layar, lalu berikan kepada AI di komputer.</li>
+    <li>Saat AI menunjukkan kode 4 digit, setujui kode yang sama di perangkat Anda. Setujui hanya kode yang ditunjukkan oleh AI Anda.</li>
+  </ol>
+</div>
+
+<div class="card" id="ai-permissions">
+  <h3><span class="icon icon-orange">&#x1F6E1;</span> Yang Boleh Dilakukan AI</h3>
+  <ul>
+    <li>Membaca dan menata buku Anda selalu diizinkan selama AI terhubung, termasuk kemajuan membaca Anda dan kapan terakhir kali Anda membuka setiap buku.</li>
+    <li><kbd>Menghapus buku</kbd> adalah sakelar terpisah yang mati sampai Anda menyalakannya. Selama mati, AI tidak dapat menghapus atau mengganti buku apa pun. Saat menyala, AI juga dapat menghapus buku dan folder, mengganti file buku, dan menggabungkan salinan ganda. Setelah dinyalakan, sakelar tetap menyala sampai Anda mematikannya.</li>
+    <li><kbd>Melihat buku tersembunyi (hingga terkunci)</kbd> adalah sakelar terpisah lainnya, juga mati sampai Anda menyalakannya. Sakelar ini hanya muncul setelah sesi dimulai dan hanya di Mode Tersembunyi dan mati sendiri saat buku tersembunyi terkunci.</li>
+  </ul>
+  <p>Alat AI bisa keliru, dan teks di dalam buku, seperti judul atau deskripsinya, dapat mencoba mengarahkan AI. Periksa apa yang diubahnya.</p>
+</div>
+
+<div class="card" id="ai-ending">
+  <h3><span class="icon icon-red">&#x23F1;</span> Kapan Akses Berakhir</h3>
+  <p>Selama AI bekerja, bilah <kbd>AI terhubung</kbd> tampil di layar lain. Akses berakhir saat Anda keluar dari aplikasi, setelah 30 menit tanpa perubahan, setelah 2 jam, atau saat perangkat Anda keluar dari atau berganti jaringan WiFi. Dalam 2 menit terakhir sebelum berakhir, ketuk <kbd>Lanjutkan</kbd> untuk memberi waktu tambahan. Ketuk <kbd>Berhenti</kbd> untuk mengakhirinya kapan saja, atau <kbd>Putuskan</kbd> di samping satu AI untuk melepas AI itu saja.</p>
+  <div class="tip"><strong>Peringatan:</strong> Data yang dikirim melalui WiFi tidak dienkripsi, sehingga orang lain di jaringan yang sama dapat melihatnya. Gunakan Hubungkan AI hanya di jaringan yang Anda percayai.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Kembali ke atas</a>
+
 <h2 id="library">Perpustakaan &amp; Organisasi</h2>
 <p class="section-desc">Temukan, urutkan, dan atur buku Anda.</p>
 
@@ -212,12 +252,36 @@
   <h3><span class="icon icon-orange">&#x1F4CB;</span> Bersihkan Duplikat</h3>
   <p>Buka <strong>Pengaturan &gt; Perpustakaan &gt; Pemeliharaan Perpustakaan &gt; Bersihkan Duplikat</strong> untuk menemukan buku dengan judul, penulis, dan format yang sama. Untuk setiap kelompok duplikat:</p>
   <ul>
-    <li><strong>Versi terbaru</strong> ditandai dengan lencana KEEP hijau</li>
-    <li>Pilih salinan lama menggunakan kotak centang (atau <strong>Pilih Semua</strong>)</li>
-    <li><strong>Hapus</strong> &mdash; menghapus salinan lama yang dipilih</li>
-    <li><strong>Salin Data &amp; Hapus</strong> &mdash; memindahkan markah, sorotan, tag, kemajuan baca, dan penempatan folder ke versi terbaru sebelum menghapus</li>
-    <li>Aktifkan <strong>"Pindahkan buku baru ke folder dan status tersembunyi buku lama"</strong> agar versi baru tetap di lokasi perpustakaan yang sama</li>
+    <li>Aktifkan <strong>Cocokkan judul serupa (abaikan tanda baca, tag seperti [English] &amp; format komik)</strong> untuk juga mengelompokkan judul yang hanya berbeda pada tag rilis seperti [English] atau (Digital), dan komik yang sama yang disimpan sebagai CBZ, CBR, atau CB7. EPUB dan PDF dari buku yang sama tidak pernah dikelompokkan</li>
+    <li>Setiap salinan menampilkan format, ukuran, folder, dan tanggal ditambahkan</li>
+    <li>Salinan yang paling jauh Anda baca ditandai dengan lencana KEEP hijau; jika belum ada yang dibaca, salinan terbaru</li>
+    <li>Untuk menyimpan salinan lain, geser ke kanan pada salinan itu (atau sentuh dan tahan) lalu pilih <strong>Simpan Salinan Ini</strong></li>
+    <li>Pilih salinan lainnya dengan kotak centang (atau <strong>Pilih Semua</strong>)</li>
+    <li><strong>Hapus</strong> &mdash; menghapus salinan yang dipilih</li>
+    <li><strong>Salin Data &amp; Hapus</strong> &mdash; memindahkan markah, sorotan, tag, progres membaca, dan folder ke salinan yang disimpan sebelum menghapus</li>
+    <li>Aktifkan <strong>"Pindahkan salinan yang disimpan ke folder dan status tersembunyi salinan yang dihapus"</strong> agar salinan yang disimpan menggantikan posisi salinan yang dihapus di perpustakaan Anda. Ini berlaku saat salinan terbaru disimpan. Saat salinan yang lebih lama disimpan, salinan itu tetap di foldernya sendiri dan mempertahankan status tersembunyinya, kecuali Anda mengaktifkan sakelar yang sama di dalam grupnya</li>
   </ul>
+</div>
+
+<div class="card" id="fix-garbled">
+  <h3><span class="icon icon-teal">&#x1F524;</span> Perbaiki Teks Rusak</h3>
+  <p>Beberapa buku masuk dengan nama yang menampilkan karakter aneh, misalnya &ldquo;â€™&rdquo; alih-alih &ldquo;&rsquo;&rdquo;. Buka <strong>Pengaturan &gt; Perpustakaan &gt; Pemeliharaan Perpustakaan</strong> dan pilih <kbd>Perbaiki Teks Rusak</kbd> untuk melihat semua judul, penulis, seri, dan tag yang tampak rusak. Setiap baris menunjukkan teks seperti sekarang dan seperti hasilnya setelah diperbaiki. Centang baris yang Anda inginkan, lalu ketuk <kbd>Perbaiki yang Dipilih</kbd>. Baris yang ditandai pernah diedit diubah secara manual atau oleh AI; <kbd>Pilih Semua</kbd> melewatinya, jadi centang sendiri satu per satu.</p>
+</div>
+
+<div class="card" id="all-series">
+  <h3><span class="icon icon-purple">&#x1F4DA;</span> Semua Seri</h3>
+  <p>Di <kbd>Semua Seri</kbd>, beralih ke <kbd>Satu Buku</kbd> di bagian atas untuk menampilkan hanya seri yang berisi satu buku &mdash; sering kali karena salah ketik. Jika nama sebuah seri mirip seri lain, barisnya memberi tahu dan menawarkan <kbd>Pindahkan</kbd>, yang memindahkan bukunya ke seri itu dengan sekali ketuk.</p>
+  <p>Ketuk <kbd>Pilih</kbd> untuk memilih beberapa seri, atau <kbd>Pilih Semua</kbd>, lalu pilih <kbd>Hapus Seri</kbd> atau <kbd>Pindahkan ke Seri…</kbd>. Menghapus seri hanya menghapus nama seri dari bukunya; buku tetap ada di perpustakaan Anda.</p>
+</div>
+
+<div class="card" id="slide-select">
+  <h3><span class="icon icon-orange">&#x1F446;</span> Geser untuk Memilih</h3>
+  <p>Di mode seleksi, geser jari ke samping melintasi buku untuk memilih semuanya sekaligus, seperti di Foto, lalu lanjutkan ke atas atau ke bawah untuk mencakup lebih banyak baris. Di dekat tepi atas atau bawah layar, daftar bergulir sendiri. Mulailah dari buku yang sudah dipilih untuk membatalkan pilihan sebagai gantinya. Usapan yang dimulai lurus ke atas atau ke bawah tetap menggulir daftar.</p>
+</div>
+
+<div class="card" id="scroll-handle">
+  <h3><span class="icon icon-blue">&#x2195;</span> Daftar Panjang</h3>
+  <p>Pada daftar perpustakaan yang panjang (lebih dari 50 item, termasuk folder dan seri), sebuah pegangan muncul di samping bilah gulir saat Anda menggulir. Seret pegangan itu untuk menelusuri seluruh daftar dengan cepat; gelembung di sampingnya menunjukkan posisi Anda menurut urutan saat ini. Pegangan menghilang tak lama setelah Anda berhenti menggulir.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Kembali ke atas</a>
@@ -256,6 +320,7 @@
     <li><strong>Tata Letak Tetap</strong> &mdash; komik, buku bergambar, dan EPUB berhalaman tetap lainnya dibuka di pembaca yang dirancang khusus untuknya. Lihat <a href="#fixed-layout">Buku dengan Tata Letak Tetap</a>.</li>
     <li><strong>Pencarian Dalam Buku</strong><span class="badge badge-premium">Premium</span> &mdash; cari kata atau frasa apa pun di seluruh buku. Lihat <a href="#in-book-search">Pencarian Dalam Buku</a>.</li>
     <li><strong>Galeri Gambar</strong><span class="badge badge-premium">Premium</span> &mdash; jelajahi semua gambar di EPUB dari halaman detailnya. Lihat <a href="#image-gallery">Galeri Gambar</a>.</li>
+    <li><strong>Gambar dari Web</strong> &mdash; buku tidak dapat memuat gambar, font, atau gaya dari internet. Semua yang tersimpan di dalam buku tetap tampil.</li>
   </ul>
   <div class="tip"><strong>Tips:</strong> Sesuaikan ukuran font, spasi baris, dan warna tema di <kbd>Pengaturan</kbd> &rarr; <kbd>Preferensi Membaca</kbd> &rarr; <kbd>Buku</kbd>.</div>
 </div>
@@ -268,6 +333,16 @@
 <div class="card">
   <h3><span class="icon icon-gray">&#x1F4DD;</span> TXT &amp; RTF</h3>
   <p>File teks biasa dan RTF dibuka di pembaca teks sederhana dengan format yang dapat disesuaikan.</p>
+</div>
+
+<div class="card" id="next-in-series">
+  <h3><span class="icon icon-purple">&#x23ED;</span> Berikutnya dalam Seri</h3>
+  <p>Saat Anda mencapai halaman terakhir buku atau komik yang termasuk dalam sebuah seri, tombol <kbd>Berikutnya dalam Seri</kbd> menampilkan judul jilid berikutnya. Ketuk untuk menutup jilid ini dan membuka jilid berikutnya.</p>
+</div>
+
+<div class="card" id="links">
+  <h3><span class="icon icon-blue">&#x1F517;</span> Tautan dalam Buku</h3>
+  <p>Mengetuk tautan dalam buku hanya mengikuti tautan itu &mdash; tidak sekaligus membalik halaman atau menampilkan bilah alat. Tautan ke situs web atau alamat email akan bertanya dulu sebelum keluar dari aplikasi. Tekan lama tautan untuk <kbd>Buka di browser</kbd> dan <kbd>Salin Tautan</kbd>, atau <kbd>Buka di Mail</kbd> untuk alamat email.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Kembali ke atas</a>
@@ -559,6 +634,11 @@
   <div class="tip"><strong>Tips:</strong> Aktifkan <kbd>Audio Latar Belakang</kbd><span class="badge badge-premium">Premium</span> di pengaturan TTS untuk menjaga pemutaran tetap berjalan saat aplikasi di latar belakang, bahkan tanpa CarPlay.</div>
 </div>
 
+<div class="card" id="tts-resume">
+  <h3><span class="icon icon-teal">&#x23EF;</span> Lanjutkan Setelah Gangguan</h3>
+  <p>Jika petunjuk navigasi di mobil menjeda pembacaan dan pembacaan tidak berlanjut sendiri, aplikasi memulainya lagi beberapa detik kemudian, saat tidak ada suara lain yang diputar. Pilih berapa lama menunggu (hingga 30 detik), atau matikan, dengan <kbd>Lanjutkan Setelah Gangguan</kbd> di <kbd>Pengaturan</kbd> &rarr; <kbd>Preferensi Membaca</kbd> &rarr; <kbd>Teks ke Ucapan</kbd>. Pembacaan tetap dijeda jika Anda sendiri yang menjedanya atau mobil dimatikan.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Kembali ke atas</a>
 
 <!-- AI UPSCALING -->
@@ -617,6 +697,20 @@
   </ul>
 </div>
 
+<div class="card" id="hidden-pin">
+  <h3><span class="icon icon-indigo">&#x1F522;</span> Mengunci Buku Tersembunyi dengan PIN</h3>
+  <p>Dalam mode tersembunyi, buka <kbd>Pengaturan</kbd> &rarr; <kbd>Mode Tersembunyi</kbd> dan atur <kbd>Buka dengan</kbd> ke <kbd>Hanya PIN</kbd>. Pilih PIN 4 hingga 8 digit dan masukkan dua kali. PIN dengan 6 digit atau lebih lebih kuat.</p>
+  <ul>
+    <li>Hanya PIN Anda yang membuka mode tersembunyi. Face ID dan kode sandi perangkat Anda tidak dapat membukanya.</li>
+    <li>Aplikasi meminta PIN Anda di setiap tempat yang biasanya meminta Face ID, dan <kbd>Wajibkan Face ID / Touch ID</kbd> menjadi <kbd>Wajibkan PIN</kbd>.</li>
+    <li>"Hanya PIN" hanya dapat dinyalakan jika buku tersembunyi tidak disinkronkan dan tidak ada yang tersembunyi di iCloud: matikan dulu <kbd>Sinkronkan buku tersembunyi dengan iCloud</kbd> dan <kbd>Sinkronkan statistik baca tersembunyi ke iCloud</kbd>, lalu gunakan <kbd>Simpan Hanya di Perangkat Ini</kbd> pada setiap folder tersembunyi yang masih ada di iCloud. Selama "Hanya PIN" menyala, buku tersembunyi tetap di perangkat ini.</li>
+    <li>PIN Anda tidak pernah dicadangkan. Jika Anda memulihkan cadangan ke perangkat baru, buku tersembunyi kembali dalam keadaan terkunci, dan hanya dapat dihapus dengan <kbd>Lupa PIN?</kbd>.</li>
+    <li>Jika perangkat Anda yang lain menyinkronkan buku tersembunyi, buku tersebut tetap masuk ke sini, bahkan saat "Hanya PIN" menyala. Buku itu dapat dibuka dengan Face ID atau kode sandi perangkat setelah Anda menghapus dan menginstal ulang aplikasi, atau setelah Anda menggunakan <kbd>Lupa PIN?</kbd>.</li>
+    <li>Jika buku atau folder tersembunyi dari perangkat Anda yang lain ada di sini saat Anda menggunakan <kbd>Lupa PIN?</kbd>, PIN Anda tetap aktif. Hapus di perangkat lain, lalu coba lagi.</li>
+  </ul>
+  <div class="tip"><strong>Peringatan:</strong> PIN yang terlupa tidak dapat direset atau dipulihkan, bahkan dengan kode sandi perangkat Anda. Di layar PIN, <kbd>Lupa PIN?</kbd> hanya dapat menghapus semua buku tersembunyi di perangkat ini. Buku di perangkat Anda yang lain dan di iCloud tidak terpengaruh.</div>
+</div>
+
 <div class="card">
   <h3><span class="icon icon-green">&#x21A9;</span> Menampilkan Kembali Buku</h3>
   <p>Saat dalam mode tersembunyi, buka detail buku tersembunyi dan pilih <kbd>Tampilkan Buku</kbd>, atau gunakan Mode Seleksi untuk menampilkan kembali secara massal.</p>
@@ -643,6 +737,17 @@
   <div class="tip"><strong>Peringatan:</strong> Tindakan ini tidak dapat dibatalkan. Perangkat yang sedang offline pada saat itu akan menyimpan salinan lokalnya hingga sinkronisasi berikutnya.</div>
 </div>
 
+<div class="card" id="hidden-folders">
+  <h3><span class="icon icon-indigo">&#x1F4C1;</span> Menyembunyikan Folder</h3>
+  <p>Tekan lama sebuah folder dan pilih <kbd>Sembunyikan Folder</kbd> untuk menyembunyikannya bersama semua buku dan folder di dalamnya. Buku dan folder yang nantinya Anda tambahkan ke folder tersembunyi, atau pindahkan ke dalamnya, juga disembunyikan.</p>
+  <ul>
+    <li>Saat <kbd>Sinkronkan buku tersembunyi dengan iCloud</kbd> mati, folder tersembunyi dan bukunya hanya ada di perangkat ini. Saat menyala, folder disinkronkan dan tetap tersembunyi di semua perangkat Anda.</li>
+    <li>Di Mode Tersembunyi, selama <kbd>Sinkronkan buku tersembunyi dengan iCloud</kbd> mati, folder tersembunyi yang masih ada di iCloud menawarkan <kbd>Simpan Hanya di Perangkat Ini</kbd>, yang menghapusnya dari perangkat lain dan menyimpannya di sini.</li>
+    <li>Untuk menampilkannya, di Mode Tersembunyi tekan lama folder dan pilih <kbd>Tampilkan Folder</kbd>, lalu <kbd>Tampilkan Semua</kbd> untuk menampilkan bukunya juga, atau <kbd>Tampilkan Folder Saja</kbd> agar bukunya tetap tersembunyi. Folder di dalam folder tersembunyi lain tidak dapat ditampilkan sendiri: tampilkan folder luarnya, atau pindahkan keluar terlebih dahulu.</li>
+    <li><kbd>Hapus Buku Tersembunyi Secara Permanen</kbd> juga menghapus folder tersembunyi.</li>
+  </ul>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Kembali ke atas</a>
 
 <!-- BOOKMARKS, HIGHLIGHTS, TAGS -->
@@ -662,6 +767,11 @@
 <div class="card">
   <h3><span class="icon icon-teal">&#x1F3F7;</span> Tag</h3>
   <p>Tambahkan tag ke buku mana pun dari halaman detailnya. Tag dapat dicari dan dapat digunakan sebagai filter perpustakaan. Kelola semua tag dari <kbd>Pengaturan</kbd> &rarr; <kbd>Tag</kbd>.</p>
+</div>
+
+<div class="card" id="merge-tags">
+  <h3><span class="icon icon-teal">&#x1F517;</span> Gabungkan Tag</h3>
+  <p>Tag baru yang hanya berbeda huruf besar/kecil atau spasi dari tag yang ada akan mengikuti ejaan yang ada. Tag yang sudah ada dan berbeda seperti itu tetap terpisah sampai Anda menggabungkannya. Di <kbd>Pengaturan</kbd> &rarr; <kbd>Tag</kbd>, daftar <kbd>Tag Serupa</kbd> menampilkan tag yang hanya berbeda huruf besar atau spasi, masing-masing dengan tombol yang menggabungkannya ke ejaan yang dipakai di paling banyak buku. Untuk menggabungkan tag apa pun, ketuk <kbd>Pilih</kbd>, pilih dua atau lebih, ketuk <kbd>Gabungkan Tag</kbd>, lalu pilih nama yang akan dipertahankan. Setiap buku yang memiliki salah satu tag tersebut kemudian membawa tag yang Anda pertahankan.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Kembali ke atas</a>
@@ -776,6 +886,11 @@
   <p>Pilih ukuran file maksimum untuk unduhan otomatis. Buku yang lebih besar tetap di cloud sampai Anda membukanya. Sesuaikan batasnya di pengaturan iCloud.</p>
 </div>
 
+<div class="card" id="icloud-deleted">
+  <h3><span class="icon icon-red">&#x1F5D1;</span> Buku yang Dihapus</h3>
+  <p>Dengan sinkronisasi iCloud aktif, salinan iCloud Drive dari buku yang Anda hapus juga dihapus, sekitar 30 hari kemudian, oleh perangkat tempat Anda menghapusnya, setelah penghapusan tersinkron. Buku yang dihapus dengan versi aplikasi sebelumnya tidak termasuk.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Kembali ke atas</a>
 
 <!-- STATS -->
@@ -791,6 +906,12 @@
     <li>Rincian aktivitas per buku.</li>
   </ul>
   <div class="tip"><strong>Catatan:</strong> Statistik menghormati mode tersembunyi &mdash; saat mode tersembunyi nonaktif, statistik untuk buku tersembunyi tidak disertakan.</div>
+</div>
+
+<div class="card" id="reading-goals">
+  <h3><span class="icon icon-orange">&#x1F3AF;</span> Target Membaca</h3>
+  <p>Bagian <strong>Target</strong> di Statistik Perpustakaan memantau dua target. Ketuk <kbd>Tetapkan Target Membaca</kbd> (atau <kbd>Edit Target</kbd> setelah target ditetapkan) dan pilih <kbd>Menit per hari</kbd>, <kbd>Buku per tahun</kbd>, atau keduanya; atur salah satunya ke Nonaktif untuk berhenti memantaunya. Menit hari ini tampil sebagai cincin dan buku yang selesai tahun ini sebagai bilah.</p>
+  <div class="tip"><strong>Catatan:</strong> Membaca dan mendengarkan sama-sama dihitung. Buku tersembunyi tidak pernah dihitung untuk target.</div>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Kembali ke atas</a>
@@ -818,6 +939,8 @@
     <li>Buka <kbd>Pengaturan</kbd> &rarr; <kbd>Impor Buku</kbd> &rarr; <kbd>OPDS</kbd>.</li>
     <li>Ketuk <kbd>Tambah Katalog</kbd> dan masukkan URL feed.</li>
     <li>Telusuri kategori dan unduh buku ke perpustakaan Anda.</li>
+    <li>Daftar panjang datang per halaman: ketuk <kbd>Muat Lebih Banyak</kbd> di akhir daftar untuk melihat halaman berikutnya.</li>
+    <li>Jika katalog menawarkan urutan atau filter lain untuk sebuah daftar, ketuk <kbd>Urutkan dan Filter</kbd> di bagian atas untuk memilih salah satunya; pilihan saat ini diberi tanda centang.</li>
   </ol>
 </div>
 
@@ -836,6 +959,24 @@
 <a href="#top" class="back-to-top">&uarr; Kembali ke atas</a>
 
 <!-- FORMATS -->
+<!-- SIRI & SHORTCUTS -->
+<h2 id="shortcuts">Siri &amp; Pintasan</h2>
+<p class="section-desc">Buka buku atau kendalikan pembacaan tanpa menyentuh layar.</p>
+
+<div class="card" id="siri-actions">
+  <h3><span class="icon icon-indigo">&#x1F399;</span> Tindakan</h3>
+  <p>Aplikasi menambahkan tiga tindakan ke Siri dan aplikasi Pintasan:</p>
+  <ul>
+    <li><kbd>Lanjutkan Membaca</kbd> &mdash; membuka buku yang terakhir Anda baca, di posisi Anda.</li>
+    <li><kbd>Jeda Pembacaan</kbd> &mdash; menjeda buku yang sedang dibacakan, tanpa membuka aplikasi.</li>
+    <li><kbd>Lanjutkan Pembacaan</kbd> &mdash; melanjutkan pembacaan dari titik jeda.</li>
+  </ul>
+  <p>Temukan di aplikasi Pintasan untuk dipakai di pintasan Anda sendiri. Dalam bahasa Inggris, Anda juga bisa langsung meminta Siri, misalnya &ldquo;Continue reading in Idyllic&rdquo;.</p>
+  <div class="tip"><strong>Buku tersembunyi:</strong> Tindakan ini tidak pernah menyebut atau membuka buku tersembunyi. Lanjutkan Membaca melewati buku tersembunyi dan membuka buku terlihat yang paling baru.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Kembali ke atas</a>
+
 <h2 id="formats">Format yang Didukung</h2>
 
 <div class="card">

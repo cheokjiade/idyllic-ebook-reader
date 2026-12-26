@@ -110,6 +110,7 @@
 <div class="card toc">
   <a href="#importing">Nhập sách</a>
   <a href="#wifi">Truyền qua WiFi</a>
+  <a href="#ai">Kết nối AI</a>
   <a href="#library">Thư viện &amp; tổ chức</a>
   <a href="#shelves">Thư mục</a>
   <a href="#reading-books">Đọc sách</a>
@@ -132,6 +133,7 @@
   <a href="#stats">Thống kê đọc sách</a>
   <a href="#webdav">WebDAV &amp; OPDS</a>
   <a href="#resume">Tiếp tục khi mở ứng dụng</a>
+  <a href="#shortcuts">Siri và Phím tắt</a>
   <a href="#formats">Định dạng được hỗ trợ</a>
 </div>
 
@@ -152,6 +154,11 @@
 <div class="card">
   <h3><span class="icon icon-purple">&#x1F5C2;</span> WebDAV &amp; OPDS</h3>
   <p>Kết nối với NAS, máy chủ Calibre hoặc danh mục sách công cộng để duyệt và tải sách trực tiếp. Xem bên dưới.</p>
+</div>
+
+<div class="card" id="welcome">
+  <h3><span class="icon icon-orange">&#x1F44B;</span> Lần mở đầu tiên</h3>
+  <p>Lần đầu bạn mở ứng dụng sau khi cài đặt, một màn hình chào ngắn sẽ cho thấy ứng dụng làm được gì. Chạm <kbd>Tiếp</kbd> để xem tiếp, <kbd>Bỏ qua</kbd> để đóng, hoặc <kbd>Bắt đầu đọc</kbd> ở trang cuối. Màn hình này chỉ hiện một lần trên mỗi thiết bị.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Về đầu trang</a>
@@ -178,6 +185,39 @@
 <a href="#top" class="back-to-top">&uarr; Về đầu trang</a>
 
 <!-- LIBRARY -->
+<!-- CONNECT AN AI -->
+<h2 id="ai">Kết nối AI</h2>
+<p class="section-desc">Để một trợ lý AI trên máy tính sắp xếp thư viện của bạn qua WiFi.<span class="badge badge-premium">Thử nghiệm</span></p>
+
+<div class="card" id="ai-start">
+  <h3><span class="icon icon-purple">&#x2728;</span> Bắt đầu</h3>
+  <p>Một trợ lý AI bạn dùng trên máy tính có thể liệt kê thư viện, thêm sách, sửa thẻ và bộ sách, di chuyển sách, đổi tên và di chuyển thư mục, và đặt vị trí đọc và dấu trang. Tính năng này đang thử nghiệm và có thể thay đổi.</p>
+  <ol class="steps">
+    <li>Đảm bảo thiết bị và máy tính của bạn ở cùng một mạng WiFi.</li>
+    <li>Vào <kbd>Cài đặt</kbd> &rarr; <kbd>Kết nối AI</kbd> (cũng có trong menu &hellip; của thư viện) rồi chạm <kbd>Bắt đầu</kbd>. Lần đầu, ứng dụng sẽ giải thích AI có thể làm gì; chạm <kbd>Bắt đầu</kbd> lần nữa để tiếp tục.</li>
+    <li>Sao chép hoặc chia sẻ câu hiển thị trên màn hình, rồi đưa cho AI trên máy tính.</li>
+    <li>Khi AI cho bạn xem một mã 4 chữ số, hãy chấp thuận đúng mã đó trên thiết bị. Chỉ chấp thuận mã mà AI của bạn đã cho bạn xem.</li>
+  </ol>
+</div>
+
+<div class="card" id="ai-permissions">
+  <h3><span class="icon icon-orange">&#x1F6E1;</span> Những gì AI được làm</h3>
+  <ul>
+    <li>Đọc và sắp xếp sách của bạn luôn được phép khi AI đang kết nối, bao gồm tiến độ đọc và thời điểm bạn mở mỗi cuốn sách lần gần nhất.</li>
+    <li><kbd>Xóa sách</kbd> là một công tắc riêng, tắt cho đến khi bạn bật. Khi tắt, AI không thể xóa hay thay thế bất kỳ cuốn sách nào. Khi bật, AI còn có thể xóa sách và thư mục, thay tệp của một cuốn sách và gộp các bản sao trùng lặp. Một khi đã bật, nó vẫn bật cho đến khi bạn tắt.</li>
+    <li><kbd>Xem sách ẩn (cho đến khi khóa)</kbd> là một công tắc riêng khác, cũng tắt cho đến khi bạn bật. Nó chỉ xuất hiện sau khi phiên đã bắt đầu và chỉ ở chế độ ẩn và tự tắt khi sách ẩn bị khóa.</li>
+  </ul>
+  <p>Công cụ AI có thể mắc lỗi, và văn bản bên trong sách, như tiêu đề hay mô tả, có thể tìm cách điều khiển AI. Hãy kiểm tra những gì AI đã thay đổi.</p>
+</div>
+
+<div class="card" id="ai-ending">
+  <h3><span class="icon icon-red">&#x23F1;</span> Khi nào quyền truy cập kết thúc</h3>
+  <p>Trong khi AI làm việc, thanh <kbd>Đã kết nối AI</kbd> hiện trên các màn hình khác. Quyền truy cập kết thúc khi bạn rời ứng dụng, sau 30 phút không có thay đổi, sau 2 giờ, hoặc khi thiết bị rời hay đổi mạng WiFi. Trong 2 phút cuối trước khi kết thúc, chạm <kbd>Tiếp tục</kbd> để cho thêm thời gian. Chạm <kbd>Dừng</kbd> để kết thúc bất cứ lúc nào, hoặc <kbd>Ngắt kết nối</kbd> bên cạnh một AI để chỉ gỡ AI đó.</p>
+  <div class="tip"><strong>Cảnh báo:</strong> Dữ liệu truyền qua WiFi không được mã hóa, nên người khác trong cùng mạng có thể thấy. Chỉ dùng Kết nối AI trên mạng bạn tin cậy.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Về đầu trang</a>
+
 <h2 id="library">Thư viện &amp; tổ chức</h2>
 <p class="section-desc">Tìm kiếm, sắp xếp và tổ chức sách của bạn.</p>
 
@@ -212,12 +252,36 @@
   <h3><span class="icon icon-orange">&#x1F4CB;</span> Dọn Dẹp Bản Trùng</h3>
   <p>Vào <strong>Cài đặt &gt; Thư viện &gt; Bảo Trì Thư Viện &gt; Dọn Dẹp Bản Trùng</strong> để tìm các sách có cùng tiêu đề, tác giả và định dạng. Với mỗi nhóm trùng lặp:</p>
   <ul>
-    <li><strong>Phiên bản mới nhất</strong> được đánh dấu bằng huy hiệu KEEP màu xanh lá</li>
-    <li>Chọn các bản sao cũ bằng các ô đánh dấu (hoặc <strong>Chọn tất cả</strong>)</li>
-    <li><strong>Xóa</strong> &mdash; loại bỏ các bản sao cũ đã chọn</li>
-    <li><strong>Sao Chép Dữ Liệu và Xóa</strong> &mdash; chuyển dấu trang, làm nổi bật, thẻ, tiến độ đọc và phân bổ thư mục sang phiên bản mới nhất trước khi xóa</li>
-    <li>Bật <strong>"Di chuyển sách mới vào thư mục và trạng thái ẩn của sách cũ"</strong> để giữ phiên bản mới ở cùng vị trí trong thư viện</li>
+    <li>Bật <strong>Khớp tựa đề tương tự (bỏ qua dấu câu, nhãn như [English] &amp; định dạng truyện tranh)</strong> để nhóm cả những tựa đề chỉ khác nhau ở nhãn phát hành như [English] hoặc (Digital), và cùng một truyện tranh được lưu dưới dạng CBZ, CBR hoặc CB7. Bản EPUB và PDF của cùng một cuốn sách không bao giờ được nhóm lại</li>
+    <li>Mỗi bản sao hiển thị định dạng, kích thước, thư mục và ngày thêm</li>
+    <li>Bản sao bạn đã đọc xa nhất được đánh dấu bằng huy hiệu KEEP màu xanh lá; nếu chưa đọc bản nào thì là bản mới nhất</li>
+    <li>Để giữ một bản sao khác, vuốt sang phải trên bản đó (hoặc chạm và giữ) rồi chọn <strong>Giữ Bản Sao Này</strong></li>
+    <li>Chọn các bản sao còn lại bằng hộp kiểm (hoặc <strong>Chọn tất cả</strong>)</li>
+    <li><strong>Xóa</strong> &mdash; xóa các bản sao đã chọn</li>
+    <li><strong>Sao Chép Dữ Liệu và Xóa</strong> &mdash; chuyển dấu trang, phần tô sáng, thẻ, tiến độ đọc và thư mục sang bản sao được giữ lại trước khi xóa</li>
+    <li>Bật <strong>"Di chuyển bản sao được giữ lại vào thư mục và trạng thái ẩn của bản sao bị xóa"</strong> để bản sao được giữ lại thay vào vị trí của bản sao bị xóa trong thư viện. Điều này áp dụng khi bản sao mới nhất được giữ lại. Khi giữ một bản sao cũ hơn, bản đó ở lại thư mục của mình và giữ nguyên trạng thái ẩn, trừ khi bạn bật cùng công tắc đó trong nhóm của nó</li>
   </ul>
+</div>
+
+<div class="card" id="fix-garbled">
+  <h3><span class="icon icon-teal">&#x1F524;</span> Sửa chữ bị lỗi</h3>
+  <p>Một số sách có tên hiện ký tự lạ, chẳng hạn &ldquo;â€™&rdquo; thay cho &ldquo;&rsquo;&rdquo;. Vào <strong>Cài đặt &gt; Thư viện &gt; Bảo Trì Thư Viện</strong> và chọn <kbd>Sửa chữ bị lỗi</kbd> để liệt kê mọi tiêu đề, tác giả, bộ sách và thẻ trông bị lỗi. Mỗi dòng cho thấy văn bản hiện tại và sau khi sửa. Đánh dấu các dòng bạn muốn rồi chạm <kbd>Sửa mục đã chọn</kbd>. Các dòng được ghi là đã sửa trước đó là do bạn sửa tay hoặc do AI sửa; <kbd>Chọn Tất Cả</kbd> bỏ qua chúng, nên hãy tự đánh dấu từng dòng.</p>
+</div>
+
+<div class="card" id="all-series">
+  <h3><span class="icon icon-purple">&#x1F4DA;</span> Tất cả Bộ sách</h3>
+  <p>Trong <kbd>Tất cả Bộ sách</kbd>, chuyển sang <kbd>Một cuốn</kbd> ở trên cùng để chỉ xem các bộ sách chỉ có một cuốn &mdash; thường là do viết sai tên. Khi tên một bộ sách giống một bộ khác, dòng đó sẽ cho biết và đề xuất <kbd>Di Chuyển</kbd>, chuyển sách của nó sang bộ đó chỉ với một lần chạm.</p>
+  <p>Chạm <kbd>Chọn</kbd> để chọn nhiều bộ sách, hoặc <kbd>Chọn Tất Cả</kbd>, rồi chọn <kbd>Xóa bộ sách</kbd> hoặc <kbd>Chuyển sang bộ sách…</kbd>. Xóa một bộ sách chỉ bỏ tên bộ khỏi các cuốn sách; sách vẫn ở lại trong thư viện.</p>
+</div>
+
+<div class="card" id="slide-select">
+  <h3><span class="icon icon-orange">&#x1F446;</span> Vuốt để chọn</h3>
+  <p>Ở chế độ chọn, vuốt ngón tay ngang qua các cuốn sách để chọn tất cả cùng lúc, giống trong Ảnh, rồi tiếp tục lên hoặc xuống để chọn thêm hàng. Gần mép trên hoặc mép dưới màn hình, danh sách tự cuộn. Bắt đầu từ một cuốn đã được chọn để bỏ chọn thay vì chọn. Một lần vuốt bắt đầu thẳng lên hoặc xuống vẫn cuộn danh sách như bình thường.</p>
+</div>
+
+<div class="card" id="scroll-handle">
+  <h3><span class="icon icon-blue">&#x2195;</span> Danh sách dài</h3>
+  <p>Trong danh sách thư viện dài (hơn 50 mục, tính cả thư mục và bộ sách), một tay nắm xuất hiện cạnh thanh cuộn khi bạn cuộn. Kéo nó để đi nhanh qua toàn bộ danh sách; bong bóng bên cạnh cho biết bạn đang ở đâu theo cách sắp xếp hiện tại. Nó biến mất ngay sau khi bạn ngừng cuộn.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Về đầu trang</a>
@@ -256,6 +320,7 @@
     <li><strong>Bố cục cố định</strong> &mdash; truyện tranh, sách tranh và các EPUB dạng từng trang khác mở trong một trình đọc được thiết kế riêng cho chúng. Xem <a href="#fixed-layout">Sách bố cục cố định</a>.</li>
     <li><strong>Tìm kiếm trong sách</strong><span class="badge badge-premium">Premium</span> &mdash; tìm kiếm bất kỳ từ hoặc cụm từ nào trong toàn bộ cuốn sách. Xem <a href="#in-book-search">Tìm kiếm trong sách</a>.</li>
     <li><strong>Thư viện hình ảnh</strong><span class="badge badge-premium">Premium</span> &mdash; duyệt mọi hình ảnh trong EPUB từ trang chi tiết sách. Xem <a href="#image-gallery">Thư viện hình ảnh</a>.</li>
+    <li><strong>Hình ảnh từ web</strong> &mdash; sách không thể tải hình ảnh, phông chữ hay kiểu trình bày từ internet. Mọi thứ nằm bên trong sách vẫn hiển thị.</li>
   </ul>
   <div class="tip"><strong>Mẹo:</strong> Điều chỉnh cỡ chữ, khoảng cách dòng và màu chủ đề trong <kbd>Cài đặt</kbd> &rarr; <kbd>Tùy chọn đọc</kbd> &rarr; <kbd>Sách</kbd>.</div>
 </div>
@@ -268,6 +333,16 @@
 <div class="card">
   <h3><span class="icon icon-gray">&#x1F4DD;</span> TXT &amp; RTF</h3>
   <p>Tệp văn bản thuần và RTF mở trong trình đọc văn bản đơn giản với định dạng có thể điều chỉnh.</p>
+</div>
+
+<div class="card" id="next-in-series">
+  <h3><span class="icon icon-purple">&#x23ED;</span> Tiếp theo trong bộ truyện</h3>
+  <p>Khi bạn đến trang cuối của một cuốn sách hay truyện tranh thuộc một bộ, nút <kbd>Tiếp theo trong bộ truyện</kbd> sẽ hiện tên tập tiếp theo. Chạm vào để đóng tập này và mở tập tiếp theo.</p>
+</div>
+
+<div class="card" id="links">
+  <h3><span class="icon icon-blue">&#x1F517;</span> Liên kết trong sách</h3>
+  <p>Chạm vào một liên kết trong sách chỉ mở liên kết &mdash; không lật trang hay hiện thanh công cụ. Liên kết tới trang web hoặc địa chỉ email sẽ hỏi trước khi rời ứng dụng. Nhấn giữ một liên kết để có <kbd>Mở trong trình duyệt</kbd> và <kbd>Sao chép liên kết</kbd>, hoặc <kbd>Mở trong Mail</kbd> với địa chỉ email.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Về đầu trang</a>
@@ -559,6 +634,11 @@
   <div class="tip"><strong>Mẹo:</strong> Bật <kbd>Âm thanh nền</kbd><span class="badge badge-premium">Premium</span> trong cài đặt TTS để tiếp tục phát khi ứng dụng ở chế độ nền, ngay cả khi không dùng CarPlay.</div>
 </div>
 
+<div class="card" id="tts-resume">
+  <h3><span class="icon icon-teal">&#x23EF;</span> Tiếp tục sau khi bị gián đoạn</h3>
+  <p>Nếu một lời nhắc chỉ đường trên xe làm tạm dừng việc đọc to và việc đọc không tự tiếp tục, ứng dụng sẽ đọc lại sau vài giây khi không còn gì khác đang phát. Chọn thời gian chờ (tối đa 30 giây), hoặc tắt, bằng <kbd>Tiếp tục sau khi bị gián đoạn</kbd> trong <kbd>Cài đặt</kbd> &rarr; <kbd>Tùy chọn đọc</kbd> &rarr; <kbd>Chuyển Văn Bản Thành Giọng Nói</kbd>. Việc đọc vẫn tạm dừng nếu bạn tự tạm dừng hoặc xe đã tắt máy.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Về đầu trang</a>
 
 <!-- AI UPSCALING -->
@@ -617,6 +697,20 @@
   </ul>
 </div>
 
+<div class="card" id="hidden-pin">
+  <h3><span class="icon icon-indigo">&#x1F522;</span> Khóa sách ẩn bằng mã PIN</h3>
+  <p>Ở chế độ ẩn, vào <kbd>Cài đặt</kbd> &rarr; <kbd>Chế độ ẩn</kbd> và đặt <kbd>Mở khóa bằng</kbd> thành <kbd>Chỉ Mã PIN</kbd>. Chọn mã PIN từ 4 đến 8 chữ số và nhập hai lần. Mã PIN từ 6 chữ số trở lên sẽ mạnh hơn.</p>
+  <ul>
+    <li>Chỉ mã PIN của bạn mới mở được chế độ ẩn. Face ID và mật mã thiết bị không mở được.</li>
+    <li>Ứng dụng hỏi mã PIN ở mọi nơi lẽ ra sẽ hỏi Face ID, và <kbd>Yêu Cầu Face ID / Touch ID</kbd> trở thành <kbd>Yêu Cầu Mã PIN</kbd>.</li>
+    <li>Chỉ có thể bật "Chỉ Mã PIN" khi sách ẩn không đồng bộ và không có gì ẩn trong iCloud: trước tiên hãy tắt <kbd>Đồng bộ sách ẩn với iCloud</kbd> và <kbd>Đồng bộ thống kê đọc ẩn với iCloud</kbd>, rồi dùng <kbd>Chỉ Giữ trên Thiết Bị Này</kbd> cho mọi thư mục ẩn vẫn còn trong iCloud. Khi "Chỉ Mã PIN" đang bật, sách ẩn ở lại trên thiết bị này.</li>
+    <li>Mã PIN của bạn không bao giờ được sao lưu. Nếu bạn khôi phục bản sao lưu sang thiết bị mới, sách ẩn sẽ trở lại ở trạng thái bị khóa và chỉ có thể xóa bằng <kbd>Quên mã PIN?</kbd>.</li>
+    <li>Nếu các thiết bị khác của bạn đồng bộ sách ẩn, những sách đó vẫn được gửi sang đây, kể cả khi đang bật "Chỉ Mã PIN". Chúng có thể mở được bằng Face ID hoặc mật mã thiết bị sau khi bạn xóa rồi cài đặt lại ứng dụng, hoặc sau khi bạn dùng <kbd>Quên mã PIN?</kbd>.</li>
+    <li>Nếu có sách hoặc thư mục ẩn từ các thiết bị khác của bạn ở đây khi bạn dùng <kbd>Quên mã PIN?</kbd>, mã PIN vẫn được bật. Hãy xóa chúng trên thiết bị kia, rồi thử lại.</li>
+  </ul>
+  <div class="tip"><strong>Cảnh báo:</strong> Mã PIN đã quên không thể đặt lại hay khôi phục, kể cả bằng mật mã thiết bị. Trên màn hình mã PIN, <kbd>Quên mã PIN?</kbd> chỉ có thể xóa tất cả sách ẩn trên thiết bị này. Sách trên các thiết bị khác của bạn và trong iCloud không bị ảnh hưởng.</div>
+</div>
+
 <div class="card">
   <h3><span class="icon icon-green">&#x21A9;</span> Bỏ ẩn sách</h3>
   <p>Trong chế độ ẩn, mở chi tiết sách ẩn và chọn <kbd>Bỏ ẩn sách</kbd>, hoặc sử dụng Chế độ chọn để bỏ ẩn hàng loạt.</p>
@@ -643,6 +737,17 @@
   <div class="tip"><strong>Cảnh báo:</strong> Hành động này không thể hoàn tác. Các thiết bị đang ngoại tuyến tại thời điểm đó sẽ giữ bản sao cục bộ cho đến lần đồng bộ tiếp theo.</div>
 </div>
 
+<div class="card" id="hidden-folders">
+  <h3><span class="icon icon-indigo">&#x1F4C1;</span> Ẩn thư mục</h3>
+  <p>Nhấn giữ một thư mục và chọn <kbd>Ẩn Thư Mục</kbd> để ẩn nó cùng mọi sách và thư mục bên trong. Sách và thư mục bạn thêm vào hoặc chuyển vào một thư mục ẩn sau này cũng được ẩn.</p>
+  <ul>
+    <li>Khi <kbd>Đồng bộ sách ẩn với iCloud</kbd> tắt, thư mục ẩn và sách của nó chỉ ở trên thiết bị này. Khi bật, thư mục được đồng bộ và vẫn ẩn trên mọi thiết bị của bạn.</li>
+    <li>Ở chế độ ẩn, khi <kbd>Đồng bộ sách ẩn với iCloud</kbd> đang tắt, một thư mục ẩn vẫn còn trên iCloud có <kbd>Chỉ Giữ trên Thiết Bị Này</kbd>, giúp gỡ nó khỏi các thiết bị khác và giữ lại ở đây.</li>
+    <li>Để bỏ ẩn, ở chế độ ẩn nhấn giữ thư mục và chọn <kbd>Bỏ Ẩn Thư Mục</kbd>, rồi chọn <kbd>Bỏ Ẩn Tất Cả</kbd> để hiện cả sách, hoặc <kbd>Chỉ Bỏ Ẩn Thư Mục</kbd> để giữ sách ở trạng thái ẩn. Một thư mục nằm trong thư mục ẩn khác không thể bỏ ẩn riêng: hãy bỏ ẩn thư mục bên ngoài, hoặc chuyển nó ra ngoài trước.</li>
+    <li><kbd>Xóa Vĩnh Viễn Sách Ẩn</kbd> cũng xóa các thư mục ẩn.</li>
+  </ul>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Về đầu trang</a>
 
 <!-- BOOKMARKS, HIGHLIGHTS, TAGS -->
@@ -662,6 +767,11 @@
 <div class="card">
   <h3><span class="icon icon-teal">&#x1F3F7;</span> Thẻ</h3>
   <p>Thêm thẻ cho bất kỳ sách nào từ trang chi tiết. Thẻ có thể tìm kiếm được và dùng làm bộ lọc thư viện. Quản lý tất cả thẻ từ <kbd>Cài đặt</kbd> &rarr; <kbd>Thẻ</kbd>.</p>
+</div>
+
+<div class="card" id="merge-tags">
+  <h3><span class="icon icon-teal">&#x1F517;</span> Gộp thẻ</h3>
+  <p>Một thẻ mới chỉ khác một thẻ có sẵn ở chữ hoa chữ thường hoặc dấu cách sẽ theo cách viết có sẵn. Các thẻ đã có khác nhau như vậy vẫn tách riêng cho đến khi bạn gộp chúng. Trong <kbd>Cài đặt</kbd> &rarr; <kbd>Thẻ</kbd>, danh sách <kbd>Thẻ tương tự</kbd> hiện các thẻ chỉ khác nhau ở chữ hoa hoặc dấu cách, mỗi thẻ có một nút gộp chúng thành cách viết được dùng trên nhiều sách nhất. Để gộp bất kỳ thẻ nào, chạm <kbd>Chọn</kbd>, chọn hai thẻ trở lên, chạm <kbd>Gộp thẻ</kbd> rồi chọn tên muốn giữ. Mọi cuốn sách có một trong các thẻ đó sẽ mang thẻ bạn đã giữ.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Về đầu trang</a>
@@ -776,6 +886,11 @@
   <p>Chọn kích thước tệp tối đa cho tải tự động. Sách lớn hơn sẽ ở trên đám mây cho đến khi bạn mở. Điều chỉnh giới hạn trong cài đặt iCloud.</p>
 </div>
 
+<div class="card" id="icloud-deleted">
+  <h3><span class="icon icon-red">&#x1F5D1;</span> Sách đã xóa</h3>
+  <p>Khi bật đồng bộ iCloud, bản sao iCloud Drive của cuốn sách bạn xóa cũng bị gỡ, khoảng 30 ngày sau, bởi thiết bị bạn đã xóa sách, sau khi thao tác xóa được đồng bộ. Sách bị xóa bằng phiên bản cũ hơn của ứng dụng không nằm trong phạm vi này.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Về đầu trang</a>
 
 <!-- STATS -->
@@ -791,6 +906,12 @@
     <li>Chi tiết hoạt động từng cuốn sách.</li>
   </ul>
   <div class="tip"><strong>Lưu ý:</strong> Thống kê tuân thủ chế độ ẩn &mdash; khi chế độ ẩn tắt, thống kê sách ẩn sẽ bị loại trừ.</div>
+</div>
+
+<div class="card" id="reading-goals">
+  <h3><span class="icon icon-orange">&#x1F3AF;</span> Mục tiêu đọc</h3>
+  <p>Phần <strong>Mục tiêu</strong> trong Thống kê thư viện theo dõi hai mục tiêu. Chạm <kbd>Đặt Mục Tiêu Đọc</kbd> (hoặc <kbd>Sửa Mục Tiêu</kbd> khi đã đặt) rồi chọn <kbd>Phút mỗi ngày</kbd>, <kbd>Sách mỗi năm</kbd> hoặc cả hai; đặt một mục tiêu về Tắt để ngừng theo dõi. Số phút hôm nay hiện thành vòng tròn, còn số sách đã đọc xong trong năm hiện thành thanh.</p>
+  <div class="tip"><strong>Lưu ý:</strong> Cả đọc lẫn nghe đều được tính. Sách ẩn không bao giờ được tính vào mục tiêu.</div>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Về đầu trang</a>
@@ -818,6 +939,8 @@
     <li>Vào <kbd>Cài đặt</kbd> &rarr; <kbd>Nhập sách</kbd> &rarr; <kbd>OPDS</kbd>.</li>
     <li>Chạm <kbd>Thêm danh mục</kbd> và nhập URL nguồn cấp.</li>
     <li>Duyệt danh mục và tải sách về thư viện.</li>
+    <li>Danh sách dài được gửi từng trang: chạm <kbd>Tải thêm</kbd> ở cuối danh sách để xem trang tiếp theo.</li>
+    <li>Khi danh mục có các cách sắp xếp hoặc bộ lọc khác cho một danh sách, hãy chạm <kbd>Sắp xếp và lọc</kbd> ở trên cùng để chọn; lựa chọn hiện tại có dấu kiểm.</li>
   </ol>
 </div>
 
@@ -836,6 +959,24 @@
 <a href="#top" class="back-to-top">&uarr; Về đầu trang</a>
 
 <!-- FORMATS -->
+<!-- SIRI & SHORTCUTS -->
+<h2 id="shortcuts">Siri và Phím tắt</h2>
+<p class="section-desc">Mở sách hoặc điều khiển đọc to mà không cần chạm vào màn hình.</p>
+
+<div class="card" id="siri-actions">
+  <h3><span class="icon icon-indigo">&#x1F399;</span> Tác vụ</h3>
+  <p>Ứng dụng thêm ba tác vụ vào Siri và ứng dụng Phím tắt:</p>
+  <ul>
+    <li><kbd>Đọc tiếp</kbd> &mdash; mở cuốn sách bạn đọc gần nhất, đúng chỗ bạn đang đọc.</li>
+    <li><kbd>Tạm Dừng Đọc To</kbd> &mdash; tạm dừng cuốn sách đang được đọc to mà không cần mở ứng dụng.</li>
+    <li><kbd>Tiếp Tục Đọc To</kbd> &mdash; tiếp tục đọc to từ chỗ đã tạm dừng.</li>
+  </ul>
+  <p>Tìm chúng trong ứng dụng Phím tắt để dùng trong phím tắt của riêng bạn. Bằng tiếng Anh, bạn cũng có thể nói trực tiếp với Siri, ví dụ &ldquo;Continue reading in Idyllic&rdquo;.</p>
+  <div class="tip"><strong>Sách ẩn:</strong> Các tác vụ này không bao giờ nêu tên hay mở sách ẩn. Đọc tiếp bỏ qua sách ẩn và mở cuốn hiển thị gần nhất.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Về đầu trang</a>
+
 <h2 id="formats">Định dạng được hỗ trợ</h2>
 
 <div class="card">

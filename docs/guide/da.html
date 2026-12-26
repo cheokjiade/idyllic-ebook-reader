@@ -110,6 +110,7 @@
 <div class="card toc">
   <a href="#importing">Import af bøger</a>
   <a href="#wifi">WiFi-overførsel</a>
+  <a href="#ai">Forbind en AI</a>
   <a href="#library">Bibliotek og organisering</a>
   <a href="#shelves">Mapper</a>
   <a href="#reading-books">Læsning af bøger</a>
@@ -132,6 +133,7 @@
   <a href="#stats">Læsestatistik</a>
   <a href="#webdav">WebDAV og OPDS</a>
   <a href="#resume">Genoptag ved start</a>
+  <a href="#shortcuts">Siri og Genveje</a>
   <a href="#formats">Understøttede formater</a>
 </div>
 
@@ -152,6 +154,11 @@
 <div class="card">
   <h3><span class="icon icon-purple">&#x1F5C2;</span> WebDAV og OPDS</h3>
   <p>Opret forbindelse til en NAS, Calibre-server eller et offentligt bogkatalog for at gennemse og downloade bøger direkte. Se nedenfor.</p>
+</div>
+
+<div class="card" id="welcome">
+  <h3><span class="icon icon-orange">&#x1F44B;</span> Første start</h3>
+  <p>Første gang du åbner appen efter at have installeret den, viser en kort velkomst, hvad den kan. Tryk på <kbd>Næste</kbd> for at gå videre, <kbd>Spring over</kbd> for at lukke den, eller <kbd>Begynd at læse</kbd> på sidste side. Den vises kun én gang på hver enhed.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Tilbage til toppen</a>
@@ -178,6 +185,39 @@
 <a href="#top" class="back-to-top">&uarr; Tilbage til toppen</a>
 
 <!-- LIBRARY -->
+<!-- CONNECT AN AI -->
+<h2 id="ai">Forbind en AI</h2>
+<p class="section-desc">Lad en AI-assistent på din computer ordne dit bibliotek via WiFi.<span class="badge badge-premium">Eksperimentel</span></p>
+
+<div class="card" id="ai-start">
+  <h3><span class="icon icon-purple">&#x2728;</span> Kom i gang</h3>
+  <p>En AI-assistent, som du bruger på din computer, kan vise dit bibliotek, tilføje bøger, redigere tags og serier, flytte bøger, omdøbe og flytte mapper og sætte læsepositioner og bogmærker. Funktionen er eksperimentel og kan ændre sig.</p>
+  <ol class="steps">
+    <li>Sørg for, at din enhed og din computer er på det samme WiFi-netværk.</li>
+    <li>Gå til <kbd>Indstillinger</kbd> &rarr; <kbd>Forbind en AI</kbd> (findes også i bibliotekets menu &hellip;), og tryk på <kbd>Start</kbd>. Første gang forklarer appen, hvad en AI kan; tryk på <kbd>Start</kbd> igen for at fortsætte.</li>
+    <li>Kopiér eller del sætningen på skærmen, og giv den til din AI på computeren.</li>
+    <li>Når din AI viser dig en firecifret kode, godkender du den kode på din enhed. Godkend kun en kode, som din AI har vist dig.</li>
+  </ol>
+</div>
+
+<div class="card" id="ai-permissions">
+  <h3><span class="icon icon-orange">&#x1F6E1;</span> Hvad AI&rsquo;en må</h3>
+  <ul>
+    <li>At læse og ordne dine bøger er altid tilladt, mens den er forbundet. Det omfatter din læsestatus, og hvornår du sidst åbnede hver bog.</li>
+    <li><kbd>Slette bøger</kbd> er en separat kontakt, der er slået fra, indtil du slår den til. Mens den er slået fra, kan AI&rsquo;en ikke slette eller erstatte nogen bog. Når den er slået til, kan AI&rsquo;en også slette bøger og mapper, erstatte en bogs fil og lægge dubletter sammen. Når den først er slået til, forbliver den til, indtil du slår den fra.</li>
+    <li><kbd>Se skjulte bøger (indtil de låses)</kbd> er en anden separat kontakt, også slået fra, indtil du slår den til. Den vises først efter start af en session og kun i skjult tilstand, og slår sig selv fra, når skjulte bøger låses.</li>
+  </ul>
+  <p>AI-værktøjer laver fejl, og tekst i en bog, f.eks. titlen eller beskrivelsen, kan forsøge at styre en AI. Tjek, hvad den har ændret.</p>
+</div>
+
+<div class="card" id="ai-ending">
+  <h3><span class="icon icon-red">&#x23F1;</span> Hvornår adgangen slutter</h3>
+  <p>Mens en AI arbejder, vises en <kbd>AI forbundet</kbd>-bjælke på andre skærme. Adgangen slutter, når du forlader appen, efter 30 minutter uden ændringer, efter 2 timer, eller når enheden forlader eller skifter WiFi-netværk. I de sidste 2 minutter før den slutter kan du trykke på <kbd>Fortsæt</kbd> for at give mere tid. Tryk på <kbd>Stop</kbd> for at afslutte når som helst, eller på <kbd>Afbryd forbindelse</kbd> ud for en AI for kun at fjerne den.</p>
+  <div class="tip"><strong>Advarsel:</strong> Det, der sendes over WiFi, er ikke krypteret, så andre på samme netværk kan se det. Brug kun Forbind en AI på et netværk, du stoler på.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Tilbage til toppen</a>
+
 <h2 id="library">Bibliotek og organisering</h2>
 <p class="section-desc">Find, sortér og organisér dine bøger.</p>
 
@@ -212,12 +252,36 @@
   <h3><span class="icon icon-orange">&#x1F4CB;</span> Ryd op i dubletter</h3>
   <p>Gå til <strong>Indstillinger &gt; Bibliotek &gt; Biblioteksvedligeholdelse &gt; Ryd op i dubletter</strong> for at finde bøger med samme titel, forfatter og format. For hver dubletgruppe:</p>
   <ul>
-    <li>Den <strong>nyeste version</strong> er markeret med et grønt KEEP-mærke</li>
-    <li>Vælg ældre kopier ved hjælp af afkrydsningsfelter (eller <strong>Vælg alle</strong>)</li>
-    <li><strong>Slet</strong> &mdash; fjerner de valgte ældre kopier</li>
-    <li><strong>Kopiér data og slet</strong> &mdash; overfører bogmærker, fremhævninger, mærker, læseforløb og mappeplacering til den nyeste version før sletning</li>
-    <li>Aktivér <strong>"Flyt ny bog til gammel bogs mappe og skjult status"</strong> for at beholde den nye version på samme sted i biblioteket</li>
+    <li>Slå <strong>Match lignende titler (ignorer tegnsætning, mærker som [English] og tegneserieformat)</strong> til for også at gruppere titler, der kun adskiller sig ved et udgivelsesmærke som [English] eller (Digital), og den samme tegneserie gemt som CBZ, CBR eller CB7. En EPUB og en PDF af samme bog grupperes aldrig</li>
+    <li>Hver kopi viser sit format, sin størrelse, mappe og tilføjelsesdato</li>
+    <li>Den kopi, du har læst længst i, markeres med et grønt KEEP-mærke; er ingen læst, er det den nyeste</li>
+    <li>Vil du beholde en anden kopi, så stryg til højre på den (eller hold på den) og vælg <strong>Behold denne kopi</strong></li>
+    <li>Vælg de andre kopier med afkrydsningsfelterne (eller <strong>Vælg alle</strong>)</li>
+    <li><strong>Slet</strong> &mdash; fjerner de valgte kopier</li>
+    <li><strong>Kopiér data og slet</strong> &mdash; overfører bogmærker, fremhævninger, tags, læsefremskridt og mappetilknytning til den beholdte kopi før sletning</li>
+    <li>Slå <strong>"Flyt den beholdte kopi til den slettede kopis mappe og skjulte status"</strong> til, så den beholdte kopi tager den slettede kopis plads i dit bibliotek. Det gælder, når den nyeste kopi beholdes. Beholdes en ældre kopi, bliver den i sin egen mappe og beholder sin skjulte status, medmindre du slår samme kontakt til i dens gruppe</li>
   </ul>
+</div>
+
+<div class="card" id="fix-garbled">
+  <h3><span class="icon icon-teal">&#x1F524;</span> Ret forvansket tekst</h3>
+  <p>Nogle bøger kommer med navne, der viser mærkelige tegn, f.eks. &bdquo;â€™&ldquo; i stedet for &bdquo;&rsquo;&ldquo;. Gå til <strong>Indstillinger &gt; Bibliotek &gt; Biblioteksvedligeholdelse</strong>, og vælg <kbd>Ret forvansket tekst</kbd> for at se alle titler, forfattere, serier og tags, der ser forvanskede ud. Hver række viser teksten, som den er nu, og som den bliver efter rettelsen. Sæt flueben ved de rækker, du vil have, og tryk på <kbd>Ret valgte</kbd>. Rækker, der er markeret som redigeret tidligere, er ændret i hånden eller af en AI; <kbd>Vælg alle</kbd> springer dem over, så sæt selv flueben ved hver.</p>
+</div>
+
+<div class="card" id="all-series">
+  <h3><span class="icon icon-purple">&#x1F4DA;</span> Alle serier</h3>
+  <p>I <kbd>Alle serier</kbd> skifter du til <kbd>Én bog</kbd> øverst for kun at vise serier med en enkelt bog &mdash; ofte en stavefejl. Når et serienavn ligner en anden serie, siger rækken det og tilbyder <kbd>Flyt</kbd>, som flytter bøgerne til den serie med ét tryk.</p>
+  <p>Tryk på <kbd>Vælg</kbd> for at vælge flere serier, eller på <kbd>Vælg alle</kbd>, og vælg derefter <kbd>Slet serie</kbd> eller <kbd>Flyt til serie…</kbd>. At slette en serie fjerner kun serienavnet fra bøgerne; bøgerne bliver i dit bibliotek.</p>
+</div>
+
+<div class="card" id="slide-select">
+  <h3><span class="icon icon-orange">&#x1F446;</span> Vælg ved at stryge</h3>
+  <p>I valgmodus stryger du en finger sidelæns hen over bøger for at vælge dem alle på én gang, som i Fotos, og fortsætter så op eller ned for at tage flere rækker med. Nær toppen eller bunden af skærmen ruller listen af sig selv. Start på en bog, der allerede er valgt, for i stedet at fravælge. Et stryg, der begynder lige op eller ned, ruller stadig listen.</p>
+</div>
+
+<div class="card" id="scroll-handle">
+  <h3><span class="icon icon-blue">&#x2195;</span> Lange lister</h3>
+  <p>I en lang biblioteksliste (mere end 50 elementer, mapper og serier medregnet) vises et håndtag ved siden af rullebjælken, mens du ruller. Træk i det for hurtigt at komme gennem hele listen; en boble ved siden af viser, hvor du er i den aktuelle sortering. Det forsvinder kort efter, at du holder op med at rulle.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Tilbage til toppen</a>
@@ -256,6 +320,7 @@
     <li><strong>Fast layout</strong> &mdash; tegneserier, billedbøger og andre side-for-side EPUB'er åbner i en læser bygget til dem. Se <a href="#fixed-layout">Bøger med fast layout</a>.</li>
     <li><strong>Søg i bog</strong><span class="badge badge-premium">Premium</span> &mdash; søg i hele bogen efter et hvilket som helst ord eller en sætning. Se <a href="#in-book-search">Søg i bog</a>.</li>
     <li><strong>Billedgalleri</strong><span class="badge badge-premium">Premium</span> &mdash; gennemse alle billeder i EPUB-en fra bogens detaljeside. Se <a href="#image-gallery">Billedgalleri</a>.</li>
+    <li><strong>Billeder fra nettet</strong> &mdash; en bog kan ikke hente billeder, skrifttyper eller typografier fra internettet. Alt, der ligger inde i bogen, vises stadig.</li>
   </ul>
   <div class="tip"><strong>Tip:</strong> Justér skriftstørrelse, linjeafstand og temafarver i <kbd>Indstillinger</kbd> &rarr; <kbd>Læsepræferencer</kbd> &rarr; <kbd>Bøger</kbd>.</div>
 </div>
@@ -268,6 +333,16 @@
 <div class="card">
   <h3><span class="icon icon-gray">&#x1F4DD;</span> TXT og RTF</h3>
   <p>Ren tekst og RTF-filer åbnes i en enkel tekstlæser med justerbar formatering.</p>
+</div>
+
+<div class="card" id="next-in-series">
+  <h3><span class="icon icon-purple">&#x23ED;</span> Næste i serien</h3>
+  <p>Når du når sidste side i en bog eller tegneserie, der hører til en serie, viser knappen <kbd>Næste i serien</kbd> titlen på næste bind. Tryk på den for at lukke denne og åbne den næste.</p>
+</div>
+
+<div class="card" id="links">
+  <h3><span class="icon icon-blue">&#x1F517;</span> Links i bøger</h3>
+  <p>Et tryk på et link i en bog følger kun linket &mdash; det bladrer ikke også om og viser ikke værktøjslinjerne. Et link til et websted eller en e-mailadresse spørger, før det forlader appen. Hold et link nede for <kbd>Åbn i browseren</kbd> og <kbd>Kopiér link</kbd>, eller <kbd>Åbn i Mail</kbd> for en e-mailadresse.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Tilbage til toppen</a>
@@ -559,6 +634,11 @@
   <div class="tip"><strong>Tip:</strong> Aktivér <kbd>Baggrundslyd</kbd><span class="badge badge-premium">Premium</span> i tekst-til-tale-indstillingerne for at fortsætte afspilning, når appen er i baggrunden, selv uden CarPlay.</div>
 </div>
 
+<div class="card" id="tts-resume">
+  <h3><span class="icon icon-teal">&#x23EF;</span> Genoptag efter afbrydelser</h3>
+  <p>Hvis en navigationsbesked i bilen sætter oplæsningen på pause, og den ikke fortsætter af sig selv, starter appen den igen nogle sekunder senere, når intet andet spiller. Vælg, hvor længe den venter (op til 30 sekunder), eller slå det fra, med <kbd>Genoptag efter afbrydelser</kbd> under <kbd>Indstillinger</kbd> &rarr; <kbd>Læseindstillinger</kbd> &rarr; <kbd>Tekst til tale</kbd>. Oplæsningen forbliver på pause, hvis du selv satte den på pause, eller bilen blev slukket.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Tilbage til toppen</a>
 
 <!-- AI UPSCALING -->
@@ -617,6 +697,20 @@
   </ul>
 </div>
 
+<div class="card" id="hidden-pin">
+  <h3><span class="icon icon-indigo">&#x1F522;</span> Lås skjulte bøger med en pinkode</h3>
+  <p>I skjult tilstand skal du gå til <kbd>Indstillinger</kbd> &rarr; <kbd>Skjult tilstand</kbd> og sætte <kbd>Lås op med</kbd> til <kbd>Kun pinkode</kbd>. Vælg en pinkode på 4 til 8 cifre, og indtast den to gange. En pinkode på 6 eller flere cifre er stærkere.</p>
+  <ul>
+    <li>Kun din pinkode åbner skjult tilstand. Face ID og din enheds adgangskode kan ikke åbne den.</li>
+    <li>Appen beder om din pinkode alle steder, hvor den ellers ville bede om Face ID, og <kbd>Kræv Face ID / Touch ID</kbd> bliver til <kbd>Kræv pinkode</kbd>.</li>
+    <li>Du kan kun slå "Kun pinkode" til, når skjulte bøger ikke synkroniseres, og intet skjult ligger i iCloud: Slå først <kbd>Synkronisér skjulte bøger med iCloud</kbd> og <kbd>Synkroniser skjulte læsestatistikker til iCloud</kbd> fra, og brug <kbd>Behold kun på denne enhed</kbd> på hver skjult mappe, der stadig ligger i iCloud. Så længe "Kun pinkode" er slået til, bliver skjulte bøger på denne enhed.</li>
+    <li>Din pinkode sikkerhedskopieres aldrig. Hvis du gendanner en sikkerhedskopi på en ny enhed, kommer dine skjulte bøger tilbage låst, og de kan kun fjernes med <kbd>Glemt pinkode?</kbd>.</li>
+    <li>Hvis dine andre enheder synkroniserer skjulte bøger, kommer de bøger stadig hertil, også mens "Kun pinkode" er slået til. De kan måske åbnes med Face ID eller din enheds adgangskode, når du har slettet og geninstalleret appen, eller når du har brugt <kbd>Glemt pinkode?</kbd>.</li>
+    <li>Hvis der er skjulte bøger eller mapper fra dine andre enheder her, når du bruger <kbd>Glemt pinkode?</kbd>, forbliver din pinkode slået til. Fjern dem på den anden enhed, og prøv igen.</li>
+  </ul>
+  <div class="tip"><strong>Advarsel:</strong> En glemt pinkode kan ikke nulstilles eller gendannes, heller ikke med din enheds adgangskode. På pinkodeskærmen kan <kbd>Glemt pinkode?</kbd> kun slette alle skjulte bøger på denne enhed. Bøger på dine andre enheder og i iCloud påvirkes ikke.</div>
+</div>
+
 <div class="card">
   <h3><span class="icon icon-green">&#x21A9;</span> Vis bøger igen</h3>
   <p>I skjult tilstand kan du åbne en skjult bogs detaljer og vælge <kbd>Vis bog</kbd>, eller bruge valgmodus til at vise flere på én gang.</p>
@@ -643,6 +737,17 @@
   <div class="tip"><strong>Advarsel:</strong> Dette kan ikke fortrydes. Enheder, der er offline på det tidspunkt, beholder deres lokale kopier, indtil de synkroniserer næste gang.</div>
 </div>
 
+<div class="card" id="hidden-folders">
+  <h3><span class="icon icon-indigo">&#x1F4C1;</span> Skjul mapper</h3>
+  <p>Hold en mappe nede, og vælg <kbd>Skjul mappe</kbd> for at skjule den sammen med alle bøger og mapper i den. Bøger og mapper, som du senere tilføjer til en skjult mappe eller flytter ind i den, bliver også skjult.</p>
+  <ul>
+    <li>Med <kbd>Synkronisér skjulte bøger med iCloud</kbd> slået fra bliver en skjult mappe og dens bøger kun på denne enhed. Med den slået til synkroniseres mappen og forbliver skjult på alle dine enheder.</li>
+    <li>I skjult tilstand, mens <kbd>Synkronisér skjulte bøger med iCloud</kbd> er slået fra, tilbyder en skjult mappe, der stadig er i iCloud, <kbd>Behold kun på denne enhed</kbd>, som fjerner den fra dine andre enheder og beholder den her.</li>
+    <li>For at vise den holder du mappen nede i skjult tilstand og vælger <kbd>Vis mappe</kbd>, derefter <kbd>Vis alt</kbd> for også at vise bøgerne, eller <kbd>Vis kun mappen</kbd> for at holde bøgerne skjult. En mappe inde i en anden skjult mappe kan ikke vises for sig: vis den yderste mappe, eller flyt den ud først.</li>
+    <li><kbd>Slet skjulte bøger permanent</kbd> sletter også skjulte mapper.</li>
+  </ul>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Tilbage til toppen</a>
 
 <!-- BOOKMARKS, HIGHLIGHTS, TAGS -->
@@ -662,6 +767,11 @@
 <div class="card">
   <h3><span class="icon icon-teal">&#x1F3F7;</span> Tags</h3>
   <p>Tilføj tags til enhver bog fra dens detaljeside. Tags er søgbare og kan bruges som filtre i biblioteket. Administrér alle tags fra <kbd>Indstillinger</kbd> &rarr; <kbd>Tags</kbd>.</p>
+</div>
+
+<div class="card" id="merge-tags">
+  <h3><span class="icon icon-teal">&#x1F517;</span> Læg tags sammen</h3>
+  <p>Et nyt tag, der kun adskiller sig fra et eksisterende ved store bogstaver eller mellemrum, får den eksisterende stavemåde. Tags, du allerede har, og som adskiller sig sådan, forbliver adskilte, indtil du lægger dem sammen. Under <kbd>Indstillinger</kbd> &rarr; <kbd>Tags</kbd> viser listen <kbd>Lignende tags</kbd> tags, der kun adskiller sig ved store bogstaver eller mellemrum, hver med en knap, der lægger dem sammen under den stavemåde, der bruges på flest bøger. For at lægge vilkårlige tags sammen trykker du på <kbd>Vælg</kbd>, vælger to eller flere, trykker på <kbd>Læg tags sammen</kbd> og vælger det navn, der skal beholdes. Alle bøger med et af de tags får derefter det, du beholdt.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Tilbage til toppen</a>
@@ -776,6 +886,11 @@
   <p>Vælg den maksimale filstørrelse for automatiske downloads. Større bøger forbliver i skyen, indtil du åbner dem. Justér grænsen i iCloud-indstillingerne.</p>
 </div>
 
+<div class="card" id="icloud-deleted">
+  <h3><span class="icon icon-red">&#x1F5D1;</span> Slettede bøger</h3>
+  <p>Med iCloud-synkronisering slået til fjernes iCloud Drive-kopien af en bog, du sletter, også, cirka 30 dage senere, af den enhed, du slettede den på, når sletningen er synkroniseret. Bøger, der blev slettet med en tidligere version af appen, er ikke omfattet.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Tilbage til toppen</a>
 
 <!-- STATS -->
@@ -791,6 +906,12 @@
     <li>Aktivitetsopdeling per bog.</li>
   </ul>
   <div class="tip"><strong>Bemærk:</strong> Statistikken respekterer skjult tilstand &mdash; når skjult tilstand er slået fra, udelukkes statistik for skjulte bøger.</div>
+</div>
+
+<div class="card" id="reading-goals">
+  <h3><span class="icon icon-orange">&#x1F3AF;</span> Læsemål</h3>
+  <p>Afsnittet <strong>Mål</strong> i Biblioteksstatistik følger to mål. Tryk på <kbd>Sæt et læsemål</kbd> (eller <kbd>Rediger mål</kbd>, når et mål er sat), og vælg <kbd>Minutter om dagen</kbd>, <kbd>Bøger om året</kbd> eller begge; sæt et til Fra for at holde op med at følge det. Dagens minutter vises som en ring og årets færdiglæste bøger som en bjælke.</p>
+  <div class="tip"><strong>Bemærk:</strong> Både læsning og lytning tæller. Skjulte bøger tæller aldrig med i et mål.</div>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Tilbage til toppen</a>
@@ -818,6 +939,8 @@
     <li>Gå til <kbd>Indstillinger</kbd> &rarr; <kbd>Importér bøger</kbd> &rarr; <kbd>OPDS</kbd>.</li>
     <li>Tryk på <kbd>Tilføj katalog</kbd>, og indtast feed-URL'en.</li>
     <li>Gennemse kategorier, og download bøger til dit bibliotek.</li>
+    <li>En lang liste kommer en side ad gangen: tryk på <kbd>Indlæs flere</kbd> nederst på listen for at se den næste side.</li>
+    <li>Når et katalog tilbyder andre sorteringer eller filtre for en liste, skal du trykke på <kbd>Sortér og filtrer</kbd> øverst for at vælge et; det aktuelle valg er markeret.</li>
   </ol>
 </div>
 
@@ -836,6 +959,24 @@
 <a href="#top" class="back-to-top">&uarr; Tilbage til toppen</a>
 
 <!-- FORMATS -->
+<!-- SIRI & SHORTCUTS -->
+<h2 id="shortcuts">Siri og Genveje</h2>
+<p class="section-desc">Åbn din bog, eller styr oplæsningen uden at røre skærmen.</p>
+
+<div class="card" id="siri-actions">
+  <h3><span class="icon icon-indigo">&#x1F399;</span> Handlinger</h3>
+  <p>Appen føjer tre handlinger til Siri og appen Genveje:</p>
+  <ul>
+    <li><kbd>Fortsæt med at læse</kbd> &mdash; åbner den bog, du senest læste, der hvor du var.</li>
+    <li><kbd>Sæt oplæsning på pause</kbd> &mdash; sætter bogen, der læses op, på pause uden at åbne appen.</li>
+    <li><kbd>Genoptag oplæsning</kbd> &mdash; fortsætter oplæsningen, hvor den blev sat på pause.</li>
+  </ul>
+  <p>Find dem i appen Genveje for at bruge dem i dine egne genveje. På engelsk kan du også bare spørge Siri, f.eks. &bdquo;Continue reading in Idyllic&ldquo;.</p>
+  <div class="tip"><strong>Skjulte bøger:</strong> Disse handlinger nævner eller åbner aldrig en skjult bog. Fortsæt med at læse springer skjulte bøger over og åbner den seneste synlige.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Tilbage til toppen</a>
+
 <h2 id="formats">Understøttede formater</h2>
 
 <div class="card">

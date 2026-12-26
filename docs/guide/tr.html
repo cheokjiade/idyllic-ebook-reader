@@ -110,6 +110,7 @@
 <div class="card toc">
   <a href="#importing">Kitap &#304;&#231;e Aktarma</a>
   <a href="#wifi">WiFi Aktar&#305;m&#305;</a>
+  <a href="#ai">Yapay zekâ bağla</a>
   <a href="#library">K&#252;t&#252;phane &amp; D&#252;zenleme</a>
   <a href="#shelves">Klas&#246;rler</a>
   <a href="#reading-books">Kitap Okuma</a>
@@ -132,6 +133,7 @@
   <a href="#stats">Okuma &#304;statistikleri</a>
   <a href="#webdav">WebDAV &amp; OPDS</a>
   <a href="#resume">Ba&#351;latmada Devam Et</a>
+  <a href="#shortcuts">Siri ve Kestirmeler</a>
   <a href="#formats">Desteklenen Formatlar</a>
 </div>
 
@@ -152,6 +154,11 @@
 <div class="card">
   <h3><span class="icon icon-purple">&#x1F5C2;</span> WebDAV &amp; OPDS</h3>
   <p>Kitaplar&#305; do&#287;rudan g&#246;z atmak ve indirmek i&#231;in bir NAS, Calibre sunucusu veya herkese a&#231;&#305;k kitap katalo&#287;una ba&#287;lan&#305;n. A&#351;a&#287;&#305;ya bak&#305;n.</p>
+</div>
+
+<div class="card" id="welcome">
+  <h3><span class="icon icon-orange">&#x1F44B;</span> İlk Açılış</h3>
+  <p>Uygulamayı yükledikten sonra ilk kez açtığınızda kısa bir karşılama ekranı neler yapabildiğini gösterir. İlerlemek için <kbd>Sonraki</kbd>, kapatmak için <kbd>Atla</kbd> veya son sayfada <kbd>Okumaya Başla</kbd> öğesine dokunun. Her cihazda yalnızca bir kez görünür.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Ba&#351;a d&#246;n</a>
@@ -178,6 +185,39 @@
 <a href="#top" class="back-to-top">&uarr; Ba&#351;a d&#246;n</a>
 
 <!-- LIBRARY -->
+<!-- CONNECT AN AI -->
+<h2 id="ai">Yapay zekâ bağla</h2>
+<p class="section-desc">Bilgisayarınızdaki bir yapay zekâ asistanının kitaplığınızı WiFi üzerinden düzenlemesine izin verin.<span class="badge badge-premium">Deneysel</span></p>
+
+<div class="card" id="ai-start">
+  <h3><span class="icon icon-purple">&#x2728;</span> Başlarken</h3>
+  <p>Bilgisayarınızda kullandığınız bir yapay zekâ asistanı kitaplığınızı listeleyebilir, kitap ekleyebilir, etiketleri ve serileri düzenleyebilir, kitapları taşıyabilir, klasörleri yeniden adlandırıp taşıyabilir ve okuma konumlarını ve yer işaretlerini ayarlayabilir. Bu özellik deneyseldir ve değişebilir.</p>
+  <ol class="steps">
+    <li>Cihazınızın ve bilgisayarınızın aynı WiFi ağında olduğundan emin olun.</li>
+    <li><kbd>Ayarlar</kbd> &rarr; <kbd>Yapay zekâ bağla</kbd> bölümüne gidin (kitaplığın &hellip; menüsünde de bulunur) ve <kbd>Başlat</kbd> öğesine dokunun. İlk seferde uygulama bir yapay zekânın neler yapabileceğini açıklar; devam etmek için yeniden <kbd>Başlat</kbd> öğesine dokunun.</li>
+    <li>Ekranda gösterilen cümleyi kopyalayın veya paylaşın ve bilgisayarınızdaki yapay zekâya verin.</li>
+    <li>Yapay zekânız size 4 haneli bir kod gösterdiğinde, aynı kodu cihazınızda onaylayın. Yalnızca yapay zekânızın size gösterdiği bir kodu onaylayın.</li>
+  </ol>
+</div>
+
+<div class="card" id="ai-permissions">
+  <h3><span class="icon icon-orange">&#x1F6E1;</span> Yapay Zekânın Yapabilecekleri</h3>
+  <ul>
+    <li>Bağlı olduğu sürece kitaplarınızı okumak ve düzenlemek her zaman serbesttir. Buna okuma ilerlemeniz ve her kitabı en son ne zaman açtığınız da dahildir.</li>
+    <li><kbd>Kitap silme</kbd> ayrı bir anahtardır ve siz açana kadar kapalıdır. Kapalıyken yapay zekâ hiçbir kitabı silemez veya değiştiremez. Açıkken yapay zekâ ayrıca kitapları ve klasörleri silebilir, bir kitabın dosyasını değiştirebilir ve yinelenen kopyaları birleştirebilir. Bir kez açıldığında siz kapatana kadar açık kalır.</li>
+    <li><kbd>Gizli kitapları görme (kilitlenene kadar)</kbd> başka bir ayrı anahtardır ve o da siz açana kadar kapalıdır. Yalnızca bir oturum başladıktan sonra ve yalnızca gizli modda görünür ve gizli kitaplar kilitlendiğinde kendiliğinden kapanır.</li>
+  </ul>
+  <p>Yapay zekâ araçları hata yapar ve bir kitabın içindeki metin, örneğin başlığı veya açıklaması, bir yapay zekâyı yönlendirmeye çalışabilir. Neleri değiştirdiğini kontrol edin.</p>
+</div>
+
+<div class="card" id="ai-ending">
+  <h3><span class="icon icon-red">&#x23F1;</span> Erişim Ne Zaman Biter</h3>
+  <p>Bir yapay zekâ çalışırken diğer ekranlarda <kbd>Yapay zekâ bağlı</kbd> çubuğu görünür. Erişim, uygulamadan çıktığınızda, 30 dakika boyunca hiçbir değişiklik olmadığında, 2 saat sonra veya cihazınız WiFi ağından ayrıldığında ya da ağ değiştirdiğinde sona erer. Bitmeden önceki son 2 dakikada daha fazla süre vermek için <kbd>Devam et</kbd> öğesine dokunun. İstediğiniz zaman bitirmek için <kbd>Durdur</kbd>, yalnızca bir yapay zekâyı kaldırmak için yanındaki <kbd>Bağlantıyı kes</kbd> öğesine dokunun.</p>
+  <div class="tip"><strong>Uyarı:</strong> WiFi üzerinden giden veriler şifrelenmez, bu yüzden aynı ağdaki başkaları görebilir. Yapay zekâ bağla özelliğini yalnızca güvendiğiniz bir ağda kullanın.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Ba&#351;a d&#246;n</a>
+
 <h2 id="library">K&#252;t&#252;phane &amp; D&#252;zenleme</h2>
 <p class="section-desc">Kitaplar&#305;n&#305;z&#305; bulun, s&#305;ralay&#305;n ve d&#252;zenleyin.</p>
 
@@ -212,12 +252,36 @@
   <h3><span class="icon icon-orange">&#x1F4CB;</span> Kopyalar&#305; Temizle</h3>
   <p>Ayn&#305; ba&#351;l&#305;k, yazar ve bi&#231;ime sahip kitaplar&#305; bulmak i&#231;in <strong>Ayarlar &gt; K&#252;t&#252;phane &gt; Kitapl&#305;k Bak&#305;m&#305; &gt; Kopyalar&#305; Temizle</strong> b&#246;l&#252;m&#252;ne gidin. Her yineleme grubu i&#231;in:</p>
   <ul>
-    <li><strong>En yeni s&#252;r&#252;m</strong> ye&#351;il KEEP rozetiyle i&#351;aretlenir</li>
-    <li>Onay kutular&#305;n&#305; kullanarak eski kopyalar&#305; se&#231;in (veya <strong>T&#252;m&#252;n&#252; Se&#231;</strong>)</li>
-    <li><strong>Sil</strong> &mdash; se&#231;ilen eski kopyalar&#305; kald&#305;r&#305;r</li>
-    <li><strong>Verileri Kopyala ve Sil</strong> &mdash; silmeden &#246;nce yer imlerini, vurgular&#305;, etiketleri, okuma ilerlemesini ve klas&#246;r atamas&#305;n&#305; en yeni s&#252;r&#252;me aktar&#305;r</li>
-    <li>Yeni s&#252;r&#252;m&#252; k&#252;t&#252;phanedeki ayn&#305; konumda tutmak i&#231;in <strong>"Yeni kitab&#305; eski kitab&#305;n klas&#246;r&#252;ne ve gizlilik durumuna ta&#351;&#305;"</strong> se&#231;ene&#287;ini etkinle&#351;tirin</li>
+    <li>Yalnızca [English] veya (Digital) gibi bir sürüm etiketiyle ayrılan başlıkları ve CBZ, CBR ya da CB7 olarak kaydedilmiş aynı çizgi romanı da gruplamak için <strong>Benzer başlıkları eşleştir (noktalama, [English] gibi etiketler ve çizgi roman biçimini yoksay)</strong> seçeneğini açın. Aynı kitabın EPUB ve PDF dosyaları hiçbir zaman gruplanmaz</li>
+    <li>Her kopya biçimini, boyutunu, klasörünü ve eklenme tarihini gösterir</li>
+    <li>En çok okuduğunuz kopya yeşil bir KEEP rozetiyle işaretlenir; hiçbiri okunmadıysa en yenisi</li>
+    <li>Başka bir kopyayı tutmak için üzerinde sağa kaydırın (veya basılı tutun) ve <strong>Bu Kopyayı Tut</strong> seçeneğini seçin</li>
+    <li>Diğer kopyaları onay kutularıyla seçin (veya <strong>T&#252;m&#252;n&#252; Se&#231;</strong>)</li>
+    <li><strong>Sil</strong> &mdash; seçilen kopyaları kaldırır</li>
+    <li><strong>Verileri Kopyala ve Sil</strong> &mdash; silmeden önce yer imlerini, vurguları, etiketleri, okuma ilerlemesini ve klasör atamasını tutulan kopyaya aktarır</li>
+    <li>Tutulan kopyanın kitaplığınızda silinen kopyanın yerini alması için <strong>"Tutulan kopyayı silinen kopyanın klasörüne ve gizlilik durumuna taşı"</strong> seçeneğini açın. Bu, en yeni kopya tutulduğunda geçerlidir. Daha eski bir kopya tutulduğunda, grubundaki aynı anahtarı açmadığınız sürece kendi klasöründe kalır ve gizlilik durumunu korur</li>
   </ul>
+</div>
+
+<div class="card" id="fix-garbled">
+  <h3><span class="icon icon-teal">&#x1F524;</span> Bozuk Metni Düzelt</h3>
+  <p>Bazı kitaplar, adlarında tuhaf karakterler görünerek gelir; örneğin &ldquo;&rsquo;&rdquo; yerine &ldquo;â€™&rdquo;. <strong>Ayarlar &gt; Kitaplık &gt; Kitaplık Bakımı</strong> bölümüne gidin ve bozuk görünen tüm başlıkları, yazarları, serileri ve etiketleri listelemek için <kbd>Bozuk Metni Düzelt</kbd> öğesini seçin. Her satır metnin şimdiki hâlini ve düzeltildikten sonraki hâlini gösterir. İstediğiniz satırları işaretleyin ve <kbd>Seçilenleri Düzelt</kbd> öğesine dokunun. Daha önce düzenlenmiş olarak işaretli satırlar elle ya da bir yapay zekâ tarafından değiştirilmiştir; <kbd>Tümünü Seç</kbd> bunları dışarıda bırakır, bu yüzden her birini kendiniz işaretleyin.</p>
+</div>
+
+<div class="card" id="all-series">
+  <h3><span class="icon icon-purple">&#x1F4DA;</span> Tüm Seriler</h3>
+  <p><kbd>Tüm Seriler</kbd> ekranında, yalnızca tek kitabı olan serileri listelemek için üstte <kbd>Tek Kitap</kbd> seçeneğine geçin &mdash; bunlar çoğu zaman bir yazım hatasıdır. Bir serinin adı başka bir seriye benzediğinde satır bunu belirtir ve kitaplarını tek dokunuşla o seriye taşıyan <kbd>Taşı</kbd> seçeneğini sunar.</p>
+  <p>Birkaç seri seçmek için <kbd>Seç</kbd> veya <kbd>Tümünü Seç</kbd> öğesine dokunun, ardından <kbd>Seriyi Sil</kbd> ya da <kbd>Seriye Taşı…</kbd> seçeneğini belirleyin. Bir seriyi silmek yalnızca seri adını kitaplarından kaldırır; kitaplar kitaplığınızda kalır.</p>
+</div>
+
+<div class="card" id="slide-select">
+  <h3><span class="icon icon-orange">&#x1F446;</span> Kaydırarak Seçme</h3>
+  <p>Seçim modunda, kitapları bir kerede seçmek için parmağınızı Fotoğraflar&rsquo;daki gibi kitapların üzerinde yana doğru kaydırın, sonra daha fazla satır eklemek için yukarı veya aşağı devam edin. Ekranın üst veya alt kenarına yakınken liste kendiliğinden kayar. Bunun yerine seçimleri kaldırmak için zaten seçili bir kitaptan başlayın. Doğrudan yukarı veya aşağı başlayan bir kaydırma listeyi kaydırmaya devam eder.</p>
+</div>
+
+<div class="card" id="scroll-handle">
+  <h3><span class="icon icon-blue">&#x2195;</span> Uzun Listeler</h3>
+  <p>Uzun bir kitaplık listesinde (klasörler ve seriler dahil 50&rsquo;den fazla öğe) kaydırırken kaydırma çubuğunun yanında bir tutamaç belirir. Tüm listede hızla ilerlemek için onu sürükleyin; yanındaki baloncuk geçerli sıralamada nerede olduğunuzu gösterir. Kaydırmayı bıraktıktan kısa süre sonra kaybolur.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Ba&#351;a d&#246;n</a>
@@ -256,6 +320,7 @@
     <li><strong>Sabit D&#252;zen</strong> &mdash; &#231;izgi romanlar, resimli kitaplar ve sayfa sayfa d&#252;zenlenmi&#351; di&#287;er EPUB&rsquo;lar, onlar i&#231;in tasarlanm&#305;&#351; bir okuyucuda a&#231;&#305;l&#305;r. Bkz. <a href="#fixed-layout">Sabit D&#252;zenli Kitaplar</a>.</li>
     <li><strong>Kitap &#304;&#231;i Arama</strong><span class="badge badge-premium">Premium</span> &mdash; herhangi bir kelime veya ifadeyi t&#252;m kitapta aray&#305;n. Bkz. <a href="#in-book-search">Kitap &#304;&#231;i Arama</a>.</li>
     <li><strong>G&#246;rsel Galeri</strong><span class="badge badge-premium">Premium</span> &mdash; EPUB i&#231;indeki t&#252;m g&#246;rselleri kitab&#305;n ayr&#305;nt&#305; sayfas&#305;ndan inceleyin. Bkz. <a href="#image-gallery">G&#246;rsel Galeri</a>.</li>
+    <li><strong>Web’den resimler</strong> &mdash; bir kitap internetten resim, yazı tipi veya stil yükleyemez. Kitabın içinde bulunan her şey yine görünür.</li>
   </ul>
   <div class="tip"><strong>&#304;pucu:</strong> Yaz&#305; tipi boyutu, sat&#305;r aral&#305;&#287;&#305; ve tema renklerini <kbd>Ayarlar</kbd> &rarr; <kbd>Okuma Tercihleri</kbd> &rarr; <kbd>Kitaplar</kbd> b&#246;l&#252;m&#252;nden ayarlay&#305;n.</div>
 </div>
@@ -268,6 +333,16 @@
 <div class="card">
   <h3><span class="icon icon-gray">&#x1F4DD;</span> TXT &amp; RTF</h3>
   <p>D&#252;z metin ve RTF dosyalar&#305;, ayarlanabilir bi&#231;imlendirmeli basit bir metin okuyucuda a&#231;&#305;l&#305;r.</p>
+</div>
+
+<div class="card" id="next-in-series">
+  <h3><span class="icon icon-purple">&#x23ED;</span> Serideki Sıradaki</h3>
+  <p>Bir seriye ait bir kitabın veya çizgi romanın son sayfasına geldiğinizde, <kbd>Serideki Sıradaki</kbd> düğmesi sonraki cildin adını gösterir. Bunu kapatıp sonrakini açmak için düğmeye dokunun.</p>
+</div>
+
+<div class="card" id="links">
+  <h3><span class="icon icon-blue">&#x1F517;</span> Kitaplardaki Bağlantılar</h3>
+  <p>Bir kitaptaki bağlantıya dokunmak yalnızca bağlantıyı izler &mdash; ayrıca sayfayı çevirmez veya araç çubuklarını göstermez. Bir web sitesine veya e-posta adresine giden bağlantı, uygulamadan çıkmadan önce sorar. <kbd>Tarayıcıda Aç</kbd> ve <kbd>Bağlantıyı Kopyala</kbd> için bir bağlantıya uzun basın; bir e-posta adresi için <kbd>Mail'de Aç</kbd> çıkar.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Ba&#351;a d&#246;n</a>
@@ -559,6 +634,11 @@
   <div class="tip"><strong>&#304;pucu:</strong> CarPlay olmadan bile uygulama arka plandayken oynatmay&#305; s&#252;rd&#252;rmek i&#231;in TTS ayarlar&#305;nda <kbd>Arka Plan Sesi</kbd><span class="badge badge-premium">Premium</span> &#246;zelli&#287;ini etkinle&#351;tirin.</div>
 </div>
 
+<div class="card" id="tts-resume">
+  <h3><span class="icon icon-teal">&#x23EF;</span> Kesintilerden Sonra Devam Et</h3>
+  <p>Arabadaki bir navigasyon uyarısı sesli okumayı duraklatır ve okuma kendiliğinden devam etmezse, uygulama başka bir şey çalmadığında birkaç saniye sonra onu yeniden başlatır. Ne kadar bekleyeceğini (en fazla 30 saniye) seçmek veya kapatmak için <kbd>Ayarlar</kbd> &rarr; <kbd>Okuma Tercihleri</kbd> &rarr; <kbd>Metinden Sese</kbd> içindeki <kbd>Kesintilerden Sonra Devam Et</kbd> ayarını kullanın. Sesli okumayı kendiniz duraklattıysanız veya araba kapatıldıysa okuma duraklatılmış kalır.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Ba&#351;a d&#246;n</a>
 
 <!-- AI UPSCALING -->
@@ -617,6 +697,20 @@
   </ul>
 </div>
 
+<div class="card" id="hidden-pin">
+  <h3><span class="icon icon-indigo">&#x1F522;</span> Gizli Kitapları PIN ile Kilitleme</h3>
+  <p>Gizli moddayken <kbd>Ayarlar</kbd> &rarr; <kbd>Gizli Mod</kbd> bölümüne gidin ve <kbd>Kilit açma yöntemi</kbd> ayarını <kbd>Yalnızca PIN</kbd> yapın. 4 ila 8 haneli bir PIN seçin ve iki kez girin. 6 veya daha fazla haneli bir PIN daha güçlüdür.</p>
+  <ul>
+    <li>Gizli modu yalnızca PIN'iniz açar. Face ID ve cihazınızın parolası onu açamaz.</li>
+    <li>Uygulama, Face ID isteyeceği her yerde PIN'inizi ister ve <kbd>Face ID / Touch ID Gerektir</kbd> seçeneği <kbd>PIN Gerektir</kbd> olur.</li>
+    <li>"Yalnızca PIN" yalnızca gizli kitaplar senkronize edilmiyorsa ve iCloud'da gizli hiçbir şey yoksa açılabilir: önce <kbd>Gizli kitapları iCloud ile senkronize et</kbd> ve <kbd>Gizli okuma istatistiklerini iCloud ile eşitle</kbd> seçeneklerini kapatın, ardından hâlâ iCloud'da olan her gizli klasörde <kbd>Yalnızca Bu Cihazda Tut</kbd> seçeneğini kullanın. "Yalnızca PIN" açık olduğu sürece gizli kitaplar bu cihazda kalır.</li>
+    <li>PIN'iniz hiçbir zaman yedeklenmez. Yeni bir cihaza yedek geri yüklerseniz gizli kitaplarınız kilitli olarak geri gelir ve yalnızca <kbd>PIN'i mi unuttunuz?</kbd> ile kaldırılabilir.</li>
+    <li>Diğer cihazlarınız gizli kitapları senkronize ediyorsa, "Yalnızca PIN" açıkken bile bu kitaplar buraya gelir. Bunlar, uygulamayı silip yeniden yükledikten sonra veya <kbd>PIN'i mi unuttunuz?</kbd> seçeneğini kullandıktan sonra Face ID veya cihaz parolanızla açılabilir.</li>
+    <li><kbd>PIN'i mi unuttunuz?</kbd> seçeneğini kullandığınızda diğer cihazlarınızdan gelen gizli kitaplar veya klasörler buradaysa PIN'iniz açık kalır. Bunları diğer cihazda kaldırın ve yeniden deneyin.</li>
+  </ul>
+  <div class="tip"><strong>Uyar&#305;:</strong> Unutulan bir PIN, cihazınızın parolasıyla bile sıfırlanamaz veya kurtarılamaz. PIN ekranında <kbd>PIN'i mi unuttunuz?</kbd> yalnızca bu cihazdaki tüm gizli kitapları silebilir. Diğer cihazlarınızdaki ve iCloud'daki kitaplar etkilenmez.</div>
+</div>
+
 <div class="card">
   <h3><span class="icon icon-green">&#x21A9;</span> Kitaplar&#305; G&#246;sterme</h3>
   <p>Gizli moddayken, gizli bir kitab&#305;n ayr&#305;nt&#305;lar&#305;n&#305; a&#231;&#305;n ve <kbd>Kitab&#305; G&#246;ster</kbd> se&#231;ene&#287;ini se&#231;in veya toplu g&#246;sterme i&#231;in Se&#231;im Modunu kullan&#305;n.</p>
@@ -643,6 +737,17 @@
   <div class="tip"><strong>Uyar&#305;:</strong> Bu i&#351;lem geri al&#305;namaz. O s&#305;rada &#231;evrimd&#305;&#351;&#305; olan cihazlar, bir sonraki senkronizasyona kadar yerel kopyalar&#305;n&#305; korur.</div>
 </div>
 
+<div class="card" id="hidden-folders">
+  <h3><span class="icon icon-indigo">&#x1F4C1;</span> Klasörleri Gizleme</h3>
+  <p>Bir klasöre uzun basın ve içindeki tüm kitaplar ve klasörlerle birlikte gizlemek için <kbd>Klasörü Gizle</kbd> öğesini seçin. Daha sonra gizli bir klasöre eklediğiniz veya içine taşıdığınız kitaplar ve klasörler de gizlenir.</p>
+  <ul>
+    <li><kbd>Gizli kitapları iCloud ile senkronize et</kbd> kapalıyken gizli bir klasör ve kitapları yalnızca bu cihazda kalır. Açıkken klasör senkronize edilir ve tüm cihazlarınızda gizli kalır.</li>
+    <li>Gizli modda, <kbd>Gizli kitapları iCloud ile senkronize et</kbd> kapalıyken, hâlâ iCloud&rsquo;da olan gizli bir klasör <kbd>Yalnızca Bu Cihazda Tut</kbd> seçeneğini sunar; bu, onu diğer cihazlarınızdan kaldırır ve burada tutar.</li>
+    <li>Göstermek için gizli modda klasöre uzun basın ve <kbd>Klasörü Göster</kbd> öğesini seçin; ardından kitaplarını da göstermek için <kbd>Tümünü Göster</kbd> veya kitaplarını gizli tutmak için <kbd>Yalnızca Klasörü Göster</kbd> öğesini seçin. Başka bir gizli klasörün içindeki bir klasör tek başına gösterilemez: dıştaki klasörü gösterin ya da önce onu dışarı taşıyın.</li>
+    <li><kbd>Gizli Kitapları Kalıcı Olarak Sil</kbd> gizli klasörleri de siler.</li>
+  </ul>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Ba&#351;a d&#246;n</a>
 
 <!-- BOOKMARKS, HIGHLIGHTS, TAGS -->
@@ -662,6 +767,11 @@
 <div class="card">
   <h3><span class="icon icon-teal">&#x1F3F7;</span> Etiketler</h3>
   <p>Ayr&#305;nt&#305; sayfas&#305;ndan herhangi bir kitaba etiket ekleyin. Etiketler aranabilir ve k&#252;t&#252;phane filtresi olarak kullan&#305;labilir. T&#252;m etiketleri <kbd>Ayarlar</kbd> &rarr; <kbd>Etiketler</kbd> b&#246;l&#252;m&#252;nden y&#246;netin.</p>
+</div>
+
+<div class="card" id="merge-tags">
+  <h3><span class="icon icon-teal">&#x1F517;</span> Etiketleri Birleştir</h3>
+  <p>Mevcut bir etiketten yalnızca büyük/küçük harf veya boşlukla ayrılan yeni bir etiket, mevcut yazımı alır. Kitaplığınızda zaten bu şekilde ayrılan etiketler, siz birleştirene kadar ayrı kalır. <kbd>Ayarlar</kbd> &rarr; <kbd>Etiketler</kbd> bölümünde <kbd>Benzer Etiketler</kbd> listesi, yalnızca büyük harf veya boşluk farkı olan etiketleri gösterir; her birinin yanında onları en çok kitapta kullanılan yazımla birleştiren bir düğme vardır. Herhangi bir etiketi birleştirmek için <kbd>Seç</kbd> öğesine dokunun, iki veya daha fazlasını seçin, <kbd>Etiketleri Birleştir</kbd> öğesine dokunun ve kalacak adı seçin. Bu etiketlerden herhangi birine sahip her kitap, sonra sizin tuttuğunuz etiketi taşır.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Ba&#351;a d&#246;n</a>
@@ -776,6 +886,11 @@
   <p>Otomatik indirmeler i&#231;in maksimum dosya boyutunu se&#231;in. Daha b&#252;y&#252;k kitaplar siz a&#231;ana kadar bulutta kal&#305;r. Limiti iCloud ayarlar&#305;ndan d&#252;zenleyin.</p>
 </div>
 
+<div class="card" id="icloud-deleted">
+  <h3><span class="icon icon-red">&#x1F5D1;</span> Silinen Kitaplar</h3>
+  <p>iCloud senkronizasyonu açıkken, sildiğiniz bir kitabın iCloud Drive kopyası da yaklaşık 30 gün sonra, silme işlemi senkronize edildiğinde, kitabı sildiğiniz cihaz tarafından kaldırılır. Uygulamanın önceki bir sürümüyle silinen kitaplar buna dahil değildir.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Ba&#351;a d&#246;n</a>
 
 <!-- STATS -->
@@ -791,6 +906,12 @@
     <li>Kitap baz&#305;nda etkinlik d&#246;k&#252;m&#252;.</li>
   </ul>
   <div class="tip"><strong>Not:</strong> &#304;statistikler gizli moda sayg&#305; g&#246;sterir &mdash; gizli mod kapal&#305;yken gizli kitaplar&#305;n istatistikleri hari&#231; tutulur.</div>
+</div>
+
+<div class="card" id="reading-goals">
+  <h3><span class="icon icon-orange">&#x1F3AF;</span> Okuma Hedefleri</h3>
+  <p>Kitaplık İstatistikleri ekranındaki <strong>Hedefler</strong> bölümü iki hedefi izler. <kbd>Okuma Hedefi Belirle</kbd> (veya bir hedef belirlendikten sonra <kbd>Hedefleri Düzenle</kbd>) öğesine dokunun ve <kbd>Günlük dakika</kbd>, <kbd>Yıllık kitap</kbd> ya da ikisini birden seçin; birini izlemeyi bırakmak için Kapalı olarak ayarlayın. Bugünkü dakikalar bir halka, bu yıl bitirilen kitaplar bir çubuk olarak görünür.</p>
+  <div class="tip"><strong>Not:</strong> Hem okumak hem dinlemek sayılır. Gizli kitaplar hiçbir zaman bir hedefe sayılmaz.</div>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Ba&#351;a d&#246;n</a>
@@ -818,6 +939,8 @@
     <li><kbd>Ayarlar</kbd> &rarr; <kbd>Kitap &#304;&#231;e Aktar</kbd> &rarr; <kbd>OPDS</kbd> b&#246;l&#252;m&#252;ne gidin.</li>
     <li><kbd>Katalog Ekle</kbd> &#246;&#287;esine dokunun ve besleme URL&rsquo;sini girin.</li>
     <li>Kategorilere g&#246;z at&#305;n ve kitaplar&#305; k&#252;t&#252;phanenize indirin.</li>
+    <li>Uzun bir liste sayfa sayfa gelir: sonraki sayfayı görmek için listenin sonundaki <kbd>Daha Fazla Yükle</kbd>'ye dokunun.</li>
+    <li>Bir katalog bir liste için başka sıralamalar veya filtreler sunuyorsa, birini seçmek için üstteki <kbd>Sırala ve Filtrele</kbd>'ye dokunun; geçerli seçim işaretlidir.</li>
   </ol>
 </div>
 
@@ -836,6 +959,24 @@
 <a href="#top" class="back-to-top">&uarr; Ba&#351;a d&#246;n</a>
 
 <!-- FORMATS -->
+<!-- SIRI & SHORTCUTS -->
+<h2 id="shortcuts">Siri ve Kestirmeler</h2>
+<p class="section-desc">Ekrana dokunmadan kitabınızı açın veya sesli okumayı yönetin.</p>
+
+<div class="card" id="siri-actions">
+  <h3><span class="icon icon-indigo">&#x1F399;</span> Eylemler</h3>
+  <p>Uygulama, Siri&rsquo;ye ve Kestirmeler uygulamasına üç eylem ekler:</p>
+  <ul>
+    <li><kbd>Okumaya Devam Et</kbd> &mdash; en son okuduğunuz kitabı kaldığınız yerden açar.</li>
+    <li><kbd>Sesli Okumayı Duraklat</kbd> &mdash; sesli okunan kitabı, uygulamayı açmadan duraklatır.</li>
+    <li><kbd>Sesli Okumaya Devam Et</kbd> &mdash; sesli okumayı duraklatıldığı yerden sürdürür.</li>
+  </ul>
+  <p>Kendi kestirmelerinizde kullanmak için onları Kestirmeler uygulamasında bulun. İngilizce olarak Siri&rsquo;ye doğrudan da sorabilirsiniz, örneğin &ldquo;Continue reading in Idyllic&rdquo;.</p>
+  <div class="tip"><strong>Gizli kitaplar:</strong> Bu eylemler hiçbir zaman gizli bir kitabın adını vermez veya onu açmaz. Okumaya Devam Et gizli kitapları atlar ve görünür olan en sonuncuyu açar.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Ba&#351;a d&#246;n</a>
+
 <h2 id="formats">Desteklenen Formatlar</h2>
 
 <div class="card">
