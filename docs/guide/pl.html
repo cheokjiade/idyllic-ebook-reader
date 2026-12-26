@@ -110,6 +110,7 @@
 <div class="card toc">
   <a href="#importing">Importowanie ksi&#261;&#380;ek</a>
   <a href="#wifi">Transfer WiFi</a>
+  <a href="#ai">Połącz AI</a>
   <a href="#library">Biblioteka i organizacja</a>
   <a href="#shelves">Foldery</a>
   <a href="#reading-books">Czytanie ksi&#261;&#380;ek</a>
@@ -132,6 +133,7 @@
   <a href="#stats">Statystyki czytania</a>
   <a href="#webdav">WebDAV i OPDS</a>
   <a href="#resume">Wznawianie przy uruchomieniu</a>
+  <a href="#shortcuts">Siri i Skróty</a>
   <a href="#formats">Obs&#322;ugiwane formaty</a>
 </div>
 
@@ -152,6 +154,11 @@
 <div class="card">
   <h3><span class="icon icon-purple">&#x1F5C2;</span> WebDAV i OPDS</h3>
   <p>Po&#322;&#261;cz si&#281; z serwerem NAS, Calibre lub publicznym katalogiem ksi&#261;&#380;ek, aby przegl&#261;da&#263; i pobiera&#263; ksi&#261;&#380;ki bezpo&#347;rednio. Zobacz poni&#380;ej.</p>
+</div>
+
+<div class="card" id="welcome">
+  <h3><span class="icon icon-orange">&#x1F44B;</span> Pierwsze uruchomienie</h3>
+  <p>Gdy po instalacji otworzysz aplikację po raz pierwszy, krótkie powitanie pokaże, co potrafi. Stuknij <kbd>Dalej</kbd>, aby przejść dalej, <kbd>Pomiń</kbd>, aby je zamknąć, albo <kbd>Zacznij czytać</kbd> na ostatniej stronie. Pojawia się tylko raz na każdym urządzeniu.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Powr&oacute;t na g&oacute;r&#281;</a>
@@ -178,6 +185,39 @@
 <a href="#top" class="back-to-top">&uarr; Powr&oacute;t na g&oacute;r&#281;</a>
 
 <!-- LIBRARY -->
+<!-- CONNECT AN AI -->
+<h2 id="ai">Połącz AI</h2>
+<p class="section-desc">Pozwól asystentowi AI na komputerze porządkować Twoją bibliotekę przez WiFi.<span class="badge badge-premium">Eksperymentalne</span></p>
+
+<div class="card" id="ai-start">
+  <h3><span class="icon icon-purple">&#x2728;</span> Pierwsze kroki</h3>
+  <p>Asystent AI, z którego korzystasz na komputerze, może wyświetlić listę Twojej biblioteki, dodawać książki, edytować tagi i serie, przenosić książki, zmieniać nazwy folderów i je przenosić oraz ustawiać miejsca czytania i zakładki. Ta funkcja jest eksperymentalna i może się zmienić.</p>
+  <ol class="steps">
+    <li>Upewnij się, że urządzenie i komputer są w tej samej sieci WiFi.</li>
+    <li>Przejdź do <kbd>Ustawienia</kbd> &rarr; <kbd>Połącz AI</kbd> (jest też w menu &hellip; biblioteki) i stuknij <kbd>Uruchom</kbd>. Za pierwszym razem aplikacja wyjaśni, co może zrobić AI; stuknij <kbd>Uruchom</kbd> ponownie, aby kontynuować.</li>
+    <li>Skopiuj lub udostępnij zdanie widoczne na ekranie i przekaż je swojej AI na komputerze.</li>
+    <li>Gdy AI pokaże Ci 4-cyfrowy kod, zatwierdź ten kod na urządzeniu. Zatwierdzaj tylko kod, który pokazała Ci Twoja AI.</li>
+  </ol>
+</div>
+
+<div class="card" id="ai-permissions">
+  <h3><span class="icon icon-orange">&#x1F6E1;</span> Co może robić AI</h3>
+  <ul>
+    <li>Czytanie i porządkowanie książek jest zawsze dozwolone, gdy AI jest połączona. Obejmuje to Twoje postępy w czytaniu i datę ostatniego otwarcia każdej książki.</li>
+    <li><kbd>Usuwać książki</kbd> to osobny przełącznik, wyłączony, dopóki go nie włączysz. Gdy jest wyłączony, AI nie może usunąć ani zastąpić żadnej książki. Gdy jest włączony, AI może też usuwać książki i foldery, zastępować plik książki i scalać zduplikowane kopie. Po włączeniu pozostaje włączony, dopóki go nie wyłączysz.</li>
+    <li><kbd>Widzieć ukryte książki (do zablokowania)</kbd> to kolejny osobny przełącznik, również wyłączony, dopóki go nie włączysz. Pojawia się dopiero po rozpoczęciu sesji i tylko w trybie ukrytym i sam się wyłącza, gdy ukryte książki zostaną zablokowane.</li>
+  </ul>
+  <p>Narzędzia AI popełniają błędy, a tekst w książce, na przykład tytuł lub opis, może próbować sterować AI. Sprawdź, co zmieniła.</p>
+</div>
+
+<div class="card" id="ai-ending">
+  <h3><span class="icon icon-red">&#x23F1;</span> Kiedy kończy się dostęp</h3>
+  <p>Gdy AI pracuje, na innych ekranach widać pasek <kbd>AI połączona</kbd>. Dostęp kończy się, gdy opuścisz aplikację, po 30 minutach bez zmian, po 2 godzinach albo gdy urządzenie opuści sieć WiFi lub ją zmieni. W ostatnich 2 minutach przed końcem stuknij <kbd>Kontynuuj</kbd>, aby dać jej więcej czasu. Stuknij <kbd>Zatrzymaj</kbd>, aby zakończyć w dowolnej chwili, albo <kbd>Rozłącz</kbd> obok jednej AI, aby usunąć tylko ją.</p>
+  <div class="tip"><strong>Ostrzeżenie:</strong> To, co przesyłane jest przez WiFi, nie jest szyfrowane, więc inni w tej samej sieci mogą to zobaczyć. Używaj funkcji Połącz AI tylko w zaufanej sieci.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Powr&oacute;t na g&oacute;r&#281;</a>
+
 <h2 id="library">Biblioteka i organizacja</h2>
 <p class="section-desc">Znajd&#378;, sortuj i organizuj swoje ksi&#261;&#380;ki.</p>
 
@@ -212,12 +252,36 @@
   <h3><span class="icon icon-orange">&#x1F4CB;</span> Wyczy&#347;&#263; duplikaty</h3>
   <p>Przejd&#378; do <strong>Ustawienia &gt; Biblioteka &gt; Konserwacja biblioteki &gt; Wyczy&#347;&#263; duplikaty</strong>, aby znale&#378;&#263; ksi&#261;&#380;ki o tym samym tytule, autorze i formacie. Dla ka&#380;dej grupy duplikat&oacute;w:</p>
   <ul>
-    <li><strong>Najnowsza wersja</strong> jest oznaczona zielon&#261; odznak&#261; KEEP</li>
-    <li>Wybierz starsze kopie za pomoc&#261; p&oacute;l wyboru (lub <strong>Zaznacz wszystko</strong>)</li>
-    <li><strong>Usu&#324;</strong> &mdash; usuwa wybrane starsze kopie</li>
-    <li><strong>Kopiuj dane i usu&#324;</strong> &mdash; przenosi zak&#322;adki, pod&#347;wietlenia, tagi, post&#281;p czytania i przypisanie folderu do najnowszej wersji przed usuni&#281;ciem</li>
-    <li>W&#322;&#261;cz opcj&#281; <strong>"Przenie&#347; now&#261; ksi&#261;&#380;k&#281; do folderu i statusu ukrycia starej ksi&#261;&#380;ki"</strong>, aby zachowa&#263; now&#261; wersj&#281; w tym samym miejscu w bibliotece</li>
+    <li>Włącz <strong>Dopasuj podobne tytuły (ignoruj interpunkcję, oznaczenia jak [English] i format komiksu)</strong>, aby grupować także tytuły różniące się tylko oznaczeniem wydania, jak [English] lub (Digital), oraz ten sam komiks zapisany jako CBZ, CBR lub CB7. EPUB i PDF tej samej książki nigdy nie są grupowane</li>
+    <li>Każda kopia pokazuje swój format, rozmiar, folder i datę dodania</li>
+    <li>Kopia przeczytana najdalej ma zieloną plakietkę KEEP; jeśli żadna nie była czytana, najnowsza</li>
+    <li>Aby zachować inną kopię, przesuń ją w prawo (lub dotknij i przytrzymaj) i wybierz <strong>Zachowaj tę kopię</strong></li>
+    <li>Zaznacz pozostałe kopie polami wyboru (lub <strong>Zaznacz wszystko</strong>)</li>
+    <li><strong>Usu&#324;</strong> &mdash; usuwa zaznaczone kopie</li>
+    <li><strong>Kopiuj dane i usu&#324;</strong> &mdash; przed usunięciem przenosi zakładki, wyróżnienia, tagi, postęp czytania i przypisanie do folderu do zachowywanej kopii</li>
+    <li>Włącz <strong>"Przenieś zachowaną kopię do folderu i statusu ukrycia usuniętej kopii"</strong>, aby zachowana kopia zajęła miejsce usuniętej w bibliotece. Dotyczy to sytuacji, gdy zachowywana jest najnowsza kopia. Gdy zachowywana jest starsza kopia, pozostaje we własnym folderze i zachowuje swój status ukrycia, chyba że włączysz ten sam przełącznik w jej grupie</li>
   </ul>
+</div>
+
+<div class="card" id="fix-garbled">
+  <h3><span class="icon icon-teal">&#x1F524;</span> Napraw zniekształcony tekst</h3>
+  <p>Niektóre książki trafiają do biblioteki z nazwami pełnymi dziwnych znaków, np. &bdquo;â€™&rdquo; zamiast &bdquo;&rsquo;&rdquo;. Przejdź do <strong>Ustawienia &gt; Biblioteka &gt; Konserwacja biblioteki</strong> i wybierz <kbd>Napraw zniekształcony tekst</kbd>, aby zobaczyć wszystkie tytuły, autorów, serie i tagi, które wyglądają na zniekształcone. Każdy wiersz pokazuje tekst w obecnej postaci i po naprawie. Zaznacz wybrane wiersze i stuknij <kbd>Napraw zaznaczone</kbd>. Wiersze oznaczone jako edytowane wcześniej zostały zmienione ręcznie lub przez AI; <kbd>Zaznacz wszystko</kbd> je pomija, więc zaznacz każdy z nich sam.</p>
+</div>
+
+<div class="card" id="all-series">
+  <h3><span class="icon icon-purple">&#x1F4DA;</span> Wszystkie serie</h3>
+  <p>W widoku <kbd>Wszystkie serie</kbd> przełącz u góry na <kbd>Jedna książka</kbd>, aby zobaczyć tylko serie z jedną książką &mdash; często to literówka. Gdy nazwa serii przypomina inną serię, wiersz o tym informuje i oferuje <kbd>Przenieś</kbd>, co jednym stuknięciem przenosi jej książki do tamtej serii.</p>
+  <p>Stuknij <kbd>Wybierz</kbd>, aby wybrać kilka serii, albo <kbd>Zaznacz wszystko</kbd>, a następnie wybierz <kbd>Usuń serię</kbd> lub <kbd>Przenieś do serii…</kbd>. Usunięcie serii usuwa tylko jej nazwę z książek; książki zostają w bibliotece.</p>
+</div>
+
+<div class="card" id="slide-select">
+  <h3><span class="icon icon-orange">&#x1F446;</span> Zaznaczanie przeciągnięciem</h3>
+  <p>W trybie zaznaczania przeciągnij palcem w bok po książkach, aby zaznaczyć je wszystkie naraz, jak w Zdjęciach, a potem kontynuuj w górę lub w dół, aby objąć więcej rzędów. Przy górnej lub dolnej krawędzi ekranu lista przewija się sama. Zacznij od książki, która jest już zaznaczona, aby zamiast tego odznaczać. Ruch, który zaczyna się prosto w górę lub w dół, nadal przewija listę.</p>
+</div>
+
+<div class="card" id="scroll-handle">
+  <h3><span class="icon icon-blue">&#x2195;</span> Długie listy</h3>
+  <p>Na długiej liście biblioteki (ponad 50 elementów, licząc foldery i serie) podczas przewijania obok paska przewijania pojawia się uchwyt. Przeciągnij go, aby szybko przejść przez całą listę; dymek obok pokazuje, gdzie jesteś w bieżącym sortowaniu. Uchwyt znika chwilę po zakończeniu przewijania.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Powr&oacute;t na g&oacute;r&#281;</a>
@@ -256,6 +320,7 @@
     <li><strong>Sta&#322;y uk&#322;ad</strong> &mdash; komiksy, ksi&#261;&#380;ki obrazkowe i inne pliki EPUB czytane strona po stronie otwieraj&#261; si&#281; w czytniku stworzonym z my&#347;l&#261; o nich. Zobacz <a href="#fixed-layout">Ksi&#261;&#380;ki o sta&#322;ym uk&#322;adzie</a>.</li>
     <li><strong>Wyszukiwanie w ksi&#261;&#380;ce</strong><span class="badge badge-premium">Premium</span> &mdash; przeszukaj ca&#322;&#261; ksi&#261;&#380;k&#281; pod k&#261;tem dowolnego s&#322;owa lub frazy. Zobacz <a href="#in-book-search">Wyszukiwanie w ksi&#261;&#380;ce</a>.</li>
     <li><strong>Galeria obraz&oacute;w</strong><span class="badge badge-premium">Premium</span> &mdash; przegl&#261;daj wszystkie obrazy w EPUB ze strony szczeg&oacute;&#322;&oacute;w ksi&#261;&#380;ki. Zobacz <a href="#image-gallery">Galeria obraz&oacute;w</a>.</li>
+    <li><strong>Obrazy z internetu</strong> &mdash; książka nie może wczytywać obrazów, czcionek ani stylów z internetu. Wszystko, co jest zapisane w samej książce, nadal się wyświetla.</li>
   </ul>
   <div class="tip"><strong>Wskaz&oacute;wka:</strong> Dostosuj rozmiar czcionki, interlinii&#281; i kolory motywu w <kbd>Ustawienia</kbd> &rarr; <kbd>Preferencje czytania</kbd> &rarr; <kbd>Ksi&#261;&#380;ki</kbd>.</div>
 </div>
@@ -268,6 +333,16 @@
 <div class="card">
   <h3><span class="icon icon-gray">&#x1F4DD;</span> TXT i RTF</h3>
   <p>Pliki tekstowe i RTF otwieraj&#261; si&#281; w prostym czytniku tekstu z regulowalnym formatowaniem.</p>
+</div>
+
+<div class="card" id="next-in-series">
+  <h3><span class="icon icon-purple">&#x23ED;</span> Następny w serii</h3>
+  <p>Gdy dotrzesz do ostatniej strony książki lub komiksu należącego do serii, przycisk <kbd>Następny w serii</kbd> pokaże tytuł następnego tomu. Stuknij go, aby zamknąć bieżący i otworzyć następny.</p>
+</div>
+
+<div class="card" id="links">
+  <h3><span class="icon icon-blue">&#x1F517;</span> Linki w książkach</h3>
+  <p>Stuknięcie linku w książce tylko otwiera link &mdash; nie przewraca przy tym strony i nie pokazuje pasków narzędzi. Link do strony internetowej lub adresu e-mail pyta, zanim opuści aplikację. Przytrzymaj link, aby wybrać <kbd>Otwórz w przeglądarce</kbd> i <kbd>Kopiuj link</kbd>, a dla adresu e-mail <kbd>Otwórz w aplikacji Mail</kbd>.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Powr&oacute;t na g&oacute;r&#281;</a>
@@ -559,6 +634,11 @@
   <div class="tip"><strong>Wskaz&oacute;wka:</strong> W&#322;&#261;cz <kbd>D&#378;wi&#281;k w tle</kbd><span class="badge badge-premium">Premium</span> w ustawieniach TTS, aby odtwarzanie kontynuowa&#322;o si&#281;, gdy aplikacja jest w tle, nawet bez CarPlay.</div>
 </div>
 
+<div class="card" id="tts-resume">
+  <h3><span class="icon icon-teal">&#x23EF;</span> Wznów po przerwaniu</h3>
+  <p>Jeśli komunikat nawigacji w samochodzie wstrzyma czytanie na głos, a ono samo nie ruszy dalej, aplikacja wznowi je kilka sekund później, gdy nic innego nie gra. Wybierz, jak długo ma czekać (do 30 sekund), albo wyłącz tę funkcję w <kbd>Wznów po przerwaniu</kbd> w <kbd>Ustawienia</kbd> &rarr; <kbd>Preferencje czytania</kbd> &rarr; <kbd>Zamiana tekstu na mowę</kbd>. Czytanie pozostaje wstrzymane, jeśli wstrzymałeś je sam lub samochód został wyłączony.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Powr&oacute;t na g&oacute;r&#281;</a>
 
 <!-- AI UPSCALING -->
@@ -617,6 +697,20 @@
   </ul>
 </div>
 
+<div class="card" id="hidden-pin">
+  <h3><span class="icon icon-indigo">&#x1F522;</span> Blokowanie ukrytych książek kodem PIN</h3>
+  <p>W trybie ukrytym przejdź do <kbd>Ustawienia</kbd> &rarr; <kbd>Tryb ukryty</kbd> i ustaw <kbd>Odblokowuj za pomocą</kbd> na <kbd>Tylko PIN</kbd>. Wybierz kod PIN o długości od 4 do 8 cyfr i wpisz go dwa razy. Kod PIN z 6 lub więcej cyfr jest silniejszy.</p>
+  <ul>
+    <li>Tryb ukryty otwiera tylko Twój kod PIN. Face ID ani kod urządzenia go nie otworzą.</li>
+    <li>Aplikacja prosi o kod PIN wszędzie tam, gdzie prosiłaby o Face ID, a <kbd>Wymagaj Face ID / Touch ID</kbd> zmienia się w <kbd>Wymagaj PIN-u</kbd>.</li>
+    <li>„Tylko PIN” można włączyć tylko wtedy, gdy ukryte książki się nie synchronizują i nic ukrytego nie ma w iCloud: najpierw wyłącz <kbd>Synchronizuj ukryte książki z iCloud</kbd> i <kbd>Synchronizuj ukryte statystyki czytania z iCloud</kbd>, a dla każdego ukrytego folderu, który nadal jest w iCloud, użyj <kbd>Zachowaj tylko na tym urządzeniu</kbd>. Dopóki „Tylko PIN” jest włączony, ukryte książki pozostają na tym urządzeniu.</li>
+    <li>Kod PIN nigdy nie trafia do kopii zapasowej. Jeśli przywrócisz kopię zapasową na nowym urządzeniu, ukryte książki wrócą zablokowane i można je usunąć tylko za pomocą <kbd>Nie pamiętasz kodu PIN?</kbd>.</li>
+    <li>Jeśli Twoje inne urządzenia synchronizują ukryte książki, te książki nadal tu trafiają, nawet gdy „Tylko PIN” jest włączony. Będzie można je otworzyć za pomocą Face ID lub kodu urządzenia po usunięciu i ponownej instalacji aplikacji albo po użyciu <kbd>Nie pamiętasz kodu PIN?</kbd>.</li>
+    <li>Jeśli w chwili użycia <kbd>Nie pamiętasz kodu PIN?</kbd> są tu ukryte książki lub foldery z Twoich innych urządzeń, kod PIN pozostaje włączony. Usuń je na tamtym urządzeniu i spróbuj ponownie.</li>
+  </ul>
+  <div class="tip"><strong>Ostrze&#380;enie:</strong> Zapomnianego kodu PIN nie można zresetować ani odzyskać, nawet kodem urządzenia. Na ekranie kodu PIN opcja <kbd>Nie pamiętasz kodu PIN?</kbd> może jedynie usunąć wszystkie ukryte książki z tego urządzenia. Książki na innych Twoich urządzeniach i w iCloud pozostają nienaruszone.</div>
+</div>
+
 <div class="card">
   <h3><span class="icon icon-green">&#x21A9;</span> Odkrywanie ksi&#261;&#380;ek</h3>
   <p>B&#281;d&#261;c w trybie ukrytym, otw&oacute;rz szczeg&oacute;&#322;y ukrytej ksi&#261;&#380;ki i wybierz <kbd>Odkryj ksi&#261;&#380;k&#281;</kbd>, lub u&#380;yj trybu zaznaczania, aby odkry&#263; wiele naraz.</p>
@@ -643,6 +737,17 @@
   <div class="tip"><strong>Ostrze&#380;enie:</strong> Tej czynno&#347;ci nie mo&#380;na cofn&#261;&#263;. Urz&#261;dzenia, kt&oacute;re s&#261; wtedy offline, zachowuj&#261; swoje lokalne kopie do nast&#281;pnej synchronizacji.</div>
 </div>
 
+<div class="card" id="hidden-folders">
+  <h3><span class="icon icon-indigo">&#x1F4C1;</span> Ukrywanie folderów</h3>
+  <p>Przytrzymaj folder i wybierz <kbd>Ukryj folder</kbd>, aby ukryć go razem ze wszystkimi książkami i folderami w środku. Książki i foldery, które później dodasz do ukrytego folderu lub do niego przeniesiesz, także zostaną ukryte.</p>
+  <ul>
+    <li>Gdy <kbd>Synchronizuj ukryte książki z iCloud</kbd> jest wyłączone, ukryty folder i jego książki zostają tylko na tym urządzeniu. Gdy jest włączone, folder się synchronizuje i pozostaje ukryty na wszystkich Twoich urządzeniach.</li>
+    <li>W trybie ukrytym, gdy <kbd>Synchronizuj ukryte książki z iCloud</kbd> jest wyłączone, ukryty folder, który nadal jest w iCloud, oferuje <kbd>Zachowaj tylko na tym urządzeniu</kbd> &mdash; usuwa go z innych urządzeń i zachowuje tutaj.</li>
+    <li>Aby go odkryć, w trybie ukrytym przytrzymaj folder i wybierz <kbd>Odkryj folder</kbd>, a potem <kbd>Odkryj wszystko</kbd>, aby pokazać też jego książki, albo <kbd>Odkryj tylko folder</kbd>, aby jego książki pozostały ukryte. Folderu wewnątrz innego ukrytego folderu nie można odkryć osobno: odkryj folder zewnętrzny albo najpierw go przenieś.</li>
+    <li><kbd>Trwale usuń ukryte książki</kbd> usuwa także ukryte foldery.</li>
+  </ul>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Powr&oacute;t na g&oacute;r&#281;</a>
 
 <!-- BOOKMARKS, HIGHLIGHTS, TAGS -->
@@ -662,6 +767,11 @@
 <div class="card">
   <h3><span class="icon icon-teal">&#x1F3F7;</span> Tagi</h3>
   <p>Dodaj tagi do dowolnej ksi&#261;&#380;ki ze strony jej szczeg&oacute;&#322;&oacute;w. Tagi s&#261; wyszukiwalne i mog&#261; by&#263; u&#380;ywane jako filtry biblioteki. Zarz&#261;dzaj wszystkimi tagami z <kbd>Ustawienia</kbd> &rarr; <kbd>Tagi</kbd>.</p>
+</div>
+
+<div class="card" id="merge-tags">
+  <h3><span class="icon icon-teal">&#x1F517;</span> Scal tagi</h3>
+  <p>Nowy tag, który różni się od istniejącego tylko wielkością liter lub spacjami, przejmuje istniejącą pisownię. Tagi, które już masz i które tak się różnią, pozostają osobne, dopóki ich nie scalisz. W <kbd>Ustawienia</kbd> &rarr; <kbd>Tagi</kbd> lista <kbd>Podobne tagi</kbd> pokazuje tagi różniące się tylko wielkością liter lub spacjami, każdy z przyciskiem, który scala je w pisownię używaną w największej liczbie książek. Aby scalić dowolne tagi, stuknij <kbd>Wybierz</kbd>, wybierz dwa lub więcej, stuknij <kbd>Scal tagi</kbd> i wybierz nazwę do zachowania. Każda książka z którymkolwiek z tych tagów otrzyma ten, który zachowałeś.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Powr&oacute;t na g&oacute;r&#281;</a>
@@ -776,6 +886,11 @@
   <p>Wybierz maksymalny rozmiar pliku do automatycznego pobierania. Wi&#281;ksze ksi&#261;&#380;ki pozostaj&#261; w chmurze, a&#380; je otworzysz. Dostosuj limit w ustawieniach iCloud.</p>
 </div>
 
+<div class="card" id="icloud-deleted">
+  <h3><span class="icon icon-red">&#x1F5D1;</span> Usunięte książki</h3>
+  <p>Przy włączonej synchronizacji iCloud kopia usuniętej książki w iCloud Drive także zostaje usunięta, około 30 dni później, przez urządzenie, na którym ją usunąłeś, gdy usunięcie się zsynchronizuje. Nie dotyczy to książek usuniętych we wcześniejszej wersji aplikacji.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Powr&oacute;t na g&oacute;r&#281;</a>
 
 <!-- STATS -->
@@ -791,6 +906,12 @@
     <li>Podzia&#322; aktywno&#347;ci na poszczeg&oacute;lne ksi&#261;&#380;ki.</li>
   </ul>
   <div class="tip"><strong>Uwaga:</strong> Statystyki respektuj&#261; tryb ukryty &mdash; gdy tryb ukryty jest wy&#322;&#261;czony, statystyki ukrytych ksi&#261;&#380;ek s&#261; pomijane.</div>
+</div>
+
+<div class="card" id="reading-goals">
+  <h3><span class="icon icon-orange">&#x1F3AF;</span> Cele czytania</h3>
+  <p>Sekcja <strong>Cele</strong> w Statystyki biblioteki śledzi dwa cele. Stuknij <kbd>Ustaw cel czytania</kbd> (albo <kbd>Edytuj cele</kbd>, gdy cel już jest ustawiony) i wybierz <kbd>Minut dziennie</kbd>, <kbd>Książek rocznie</kbd> lub oba; ustaw jeden na Wyłączone, aby przestać go śledzić. Dzisiejsze minuty widać jako pierścień, a książki skończone w tym roku jako pasek.</p>
+  <div class="tip"><strong>Uwaga:</strong> Liczy się zarówno czytanie, jak i słuchanie. Ukryte książki nigdy nie liczą się do celu.</div>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Powr&oacute;t na g&oacute;r&#281;</a>
@@ -818,6 +939,8 @@
     <li>Przejd&#378; do <kbd>Ustawienia</kbd> &rarr; <kbd>Importuj ksi&#261;&#380;ki</kbd> &rarr; <kbd>OPDS</kbd>.</li>
     <li>Stuknij <kbd>Dodaj katalog</kbd> i wpisz URL kana&#322;u.</li>
     <li>Przegl&#261;daj kategorie i pobieraj ksi&#261;&#380;ki do swojej biblioteki.</li>
+    <li>Długa lista przychodzi stronami: stuknij <kbd>Wczytaj więcej</kbd> na końcu listy, aby zobaczyć następną stronę.</li>
+    <li>Gdy katalog oferuje inne sortowania lub filtry listy, stuknij <kbd>Sortuj i filtruj</kbd> u góry, aby wybrać jeden; bieżący wybór jest zaznaczony.</li>
   </ol>
 </div>
 
@@ -836,6 +959,24 @@
 <a href="#top" class="back-to-top">&uarr; Powr&oacute;t na g&oacute;r&#281;</a>
 
 <!-- FORMATS -->
+<!-- SIRI & SHORTCUTS -->
+<h2 id="shortcuts">Siri i Skróty</h2>
+<p class="section-desc">Otwórz książkę lub steruj czytaniem na głos bez dotykania ekranu.</p>
+
+<div class="card" id="siri-actions">
+  <h3><span class="icon icon-indigo">&#x1F399;</span> Czynności</h3>
+  <p>Aplikacja dodaje trzy czynności do Siri i aplikacji Skróty:</p>
+  <ul>
+    <li><kbd>Kontynuuj czytanie</kbd> &mdash; otwiera ostatnio czytaną książkę w miejscu, w którym skończyłeś.</li>
+    <li><kbd>Wstrzymaj czytanie na głos</kbd> &mdash; wstrzymuje czytaną na głos książkę bez otwierania aplikacji.</li>
+    <li><kbd>Wznów czytanie na głos</kbd> &mdash; wznawia czytanie na głos tam, gdzie zostało wstrzymane.</li>
+  </ul>
+  <p>Znajdziesz je w aplikacji Skróty i możesz używać ich we własnych skrótach. Po angielsku możesz też po prostu poprosić Siri, na przykład &bdquo;Continue reading in Idyllic&rdquo;.</p>
+  <div class="tip"><strong>Ukryte książki:</strong> Te czynności nigdy nie wymieniają ani nie otwierają ukrytej książki. Kontynuuj czytanie pomija ukryte książki i otwiera ostatnią widoczną.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Powr&oacute;t na g&oacute;r&#281;</a>
+
 <h2 id="formats">Obs&#322;ugiwane formaty</h2>
 
 <div class="card">

@@ -110,6 +110,7 @@
 <div class="card toc">
   <a href="#importing">Kirjojen tuonti</a>
   <a href="#wifi">WiFi-siirto</a>
+  <a href="#ai">Yhdistä tekoäly</a>
   <a href="#library">Kirjasto ja järjestely</a>
   <a href="#shelves">Kansiot</a>
   <a href="#reading-books">Kirjojen lukeminen</a>
@@ -132,6 +133,7 @@
   <a href="#stats">Lukutilastot</a>
   <a href="#webdav">WebDAV ja OPDS</a>
   <a href="#resume">Jatka käynnistyksessä</a>
+  <a href="#shortcuts">Siri ja Pikakomennot</a>
   <a href="#formats">Tuetut tiedostomuodot</a>
 </div>
 
@@ -152,6 +154,11 @@
 <div class="card">
   <h3><span class="icon icon-purple">&#x1F5C2;</span> WebDAV ja OPDS</h3>
   <p>Yhdistä NAS-palvelimeen, Calibre-palvelimeen tai julkiseen kirjaluetteloon selataksesi ja ladataksesi kirjoja suoraan. Katso alla.</p>
+</div>
+
+<div class="card" id="welcome">
+  <h3><span class="icon icon-orange">&#x1F44B;</span> Ensimmäinen käynnistys</h3>
+  <p>Kun avaat apin ensimmäisen kerran asennuksen jälkeen, lyhyt tervetulotoivotus näyttää, mitä se osaa. Napauta <kbd>Seuraava</kbd> siirtyäksesi eteenpäin, <kbd>Ohita</kbd> sulkeaksesi sen tai viimeisellä sivulla <kbd>Aloita lukeminen</kbd>. Se näkyy vain kerran kussakin laitteessa.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Takaisin ylös</a>
@@ -178,6 +185,39 @@
 <a href="#top" class="back-to-top">&uarr; Takaisin ylös</a>
 
 <!-- LIBRARY -->
+<!-- CONNECT AN AI -->
+<h2 id="ai">Yhdistä tekoäly</h2>
+<p class="section-desc">Anna tietokoneesi tekoälyavustajan järjestää kirjastosi WiFin kautta.<span class="badge badge-premium">Kokeellinen</span></p>
+
+<div class="card" id="ai-start">
+  <h3><span class="icon icon-purple">&#x2728;</span> Aloittaminen</h3>
+  <p>Tietokoneellasi käyttämäsi tekoälyavustaja voi listata kirjastosi, lisätä kirjoja, muokata tunnisteita ja sarjoja, siirtää kirjoja, nimetä ja siirtää kansioita sekä asettaa lukukohtia ja kirjanmerkkejä. Ominaisuus on kokeellinen ja voi muuttua.</p>
+  <ol class="steps">
+    <li>Varmista, että laitteesi ja tietokoneesi ovat samassa WiFi-verkossa.</li>
+    <li>Siirry kohtaan <kbd>Asetukset</kbd> &rarr; <kbd>Yhdistä tekoäly</kbd> (löytyy myös kirjaston valikosta &hellip;) ja napauta <kbd>Käynnistä</kbd>. Ensimmäisellä kerralla appi kertoo, mitä tekoäly voi tehdä; jatka napauttamalla <kbd>Käynnistä</kbd> uudelleen.</li>
+    <li>Kopioi tai jaa näytöllä näkyvä lause ja anna se tietokoneen tekoälylle.</li>
+    <li>Kun tekoäly näyttää sinulle nelinumeroisen koodin, hyväksy sama koodi laitteessasi. Hyväksy vain koodi, jonka tekoälysi näytti sinulle.</li>
+  </ol>
+</div>
+
+<div class="card" id="ai-permissions">
+  <h3><span class="icon icon-orange">&#x1F6E1;</span> Mitä tekoäly saa tehdä</h3>
+  <ul>
+    <li>Kirjojesi lukeminen ja järjestäminen on aina sallittua, kun se on yhdistettynä. Siihen kuuluvat myös lukuedistymisesi ja se, milloin avasit kunkin kirjan viimeksi.</li>
+    <li><kbd>Poistaa kirjoja</kbd> on erillinen kytkin, joka on pois päältä, kunnes kytket sen päälle. Kun se on pois päältä, tekoäly ei voi poistaa eikä korvata yhtään kirjaa. Kun se on päällä, tekoäly voi myös poistaa kirjoja ja kansioita, korvata kirjan tiedoston ja yhdistää kaksoiskappaleita. Kun se on kerran päällä, se pysyy päällä, kunnes kytket sen pois.</li>
+    <li><kbd>Nähdä piilotetut kirjat (kunnes ne lukitaan)</kbd> on toinen erillinen kytkin, sekin pois päältä, kunnes kytket sen päälle. Se näkyy vasta istunnon alettua ja vain piilotetussa tilassa, ja kytkeytyy itse pois, kun piilotetut kirjat lukitaan.</li>
+  </ul>
+  <p>Tekoälytyökalut tekevät virheitä, ja kirjan teksti, kuten sen nimi tai kuvaus, voi yrittää ohjata tekoälyä. Tarkista, mitä se muutti.</p>
+</div>
+
+<div class="card" id="ai-ending">
+  <h3><span class="icon icon-red">&#x23F1;</span> Milloin pääsy päättyy</h3>
+  <p>Kun tekoäly työskentelee, muissa näkymissä näkyy palkki <kbd>Tekoäly yhdistetty</kbd>. Pääsy päättyy, kun poistut apista, 30 minuutin jälkeen ilman muutoksia, 2 tunnin jälkeen tai kun laite poistuu WiFi-verkosta tai vaihtaa verkkoa. Viimeisten 2 minuutin aikana ennen loppua voit napauttaa <kbd>Jatka</kbd> antaaksesi lisää aikaa. Napauta <kbd>Pysäytä</kbd> lopettaaksesi milloin tahansa, tai tekoälyn vieressä <kbd>Katkaise yhteys</kbd> poistaaksesi vain sen.</p>
+  <div class="tip"><strong>Varoitus:</strong> WiFin kautta kulkeva tieto ei ole salattua, joten muut samassa verkossa voivat nähdä sen. Käytä toimintoa Yhdistä tekoäly vain verkossa, johon luotat.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Takaisin ylös</a>
+
 <h2 id="library">Kirjasto ja järjestely</h2>
 <p class="section-desc">Etsi, lajittele ja järjestele kirjasi.</p>
 
@@ -212,12 +252,36 @@
   <h3><span class="icon icon-orange">&#x1F4CB;</span> Poista kaksoiskappaleet</h3>
   <p>Siirry kohtaan <strong>Asetukset &gt; Kirjasto &gt; Kirjaston ylläpito &gt; Poista kaksoiskappaleet</strong> löytääksesi kirjat, joilla on sama nimi, tekijä ja muoto. Jokaisesta kaksoiskappaleryhmästä:</p>
   <ul>
-    <li><strong>Uusin versio</strong> on merkitty vihreällä KEEP-merkillä</li>
-    <li>Valitse vanhemmat kopiot valintaruuduilla (tai <strong>Valitse kaikki</strong>)</li>
-    <li><strong>Poista</strong> &mdash; poistaa valitut vanhemmat kopiot</li>
-    <li><strong>Kopioi tiedot ja poista</strong> &mdash; siirtää kirjanmerkit, korostukset, tunnisteet, lukutilanteen ja kansiosijoittelun uusimpaan versioon ennen poistamista</li>
-    <li>Ota käyttöön <strong>"Siirrä uusi kirja vanhan kirjan kansioon ja piilotustilaan"</strong>, jotta uusi versio pysyy samassa paikassa kirjastossa</li>
+    <li>Ota käyttöön <strong>Yhdistä samankaltaiset nimet (ohita välimerkit, merkinnät kuten [English] ja sarjakuvamuoto)</strong>, niin myös nimet, jotka eroavat vain julkaisumerkinnän kuten [English] tai (Digital) osalta, ja sama sarjakuva CBZ-, CBR- tai CB7-muodossa ryhmitellään. Saman kirjan EPUBia ja PDF:ää ei koskaan ryhmitellä</li>
+    <li>Jokainen kopio näyttää muotonsa, kokonsa, kansionsa ja lisäyspäivänsä</li>
+    <li>Pisimmälle luettu kopio merkitään vihreällä KEEP-merkillä; jos mitään ei ole luettu, uusin</li>
+    <li>Jos haluat säilyttää toisen kopion, pyyhkäise sitä oikealle (tai paina pitkään) ja valitse <strong>Säilytä tämä kopio</strong></li>
+    <li>Valitse muut kopiot valintaruuduilla (tai <strong>Valitse kaikki</strong>)</li>
+    <li><strong>Poista</strong> &mdash; poistaa valitut kopiot</li>
+    <li><strong>Kopioi tiedot ja poista</strong> &mdash; siirtää kirjanmerkit, korostukset, tunnisteet, lukemisen edistymisen ja kansion säilytettävään kopioon ennen poistamista</li>
+    <li>Ota käyttöön <strong>"Siirrä säilytettävä kopio poistettavan kopion kansioon ja piilotustilaan"</strong>, niin säilytettävä kopio ottaa poistetun kopion paikan kirjastossasi. Tämä koskee tilannetta, jossa uusin kopio säilytetään. Kun säilytetään vanhempi kopio, se pysyy omassa kansiossaan ja säilyttää piilotustilansa, ellei samaa kytkintä oteta käyttöön sen ryhmässä</li>
   </ul>
+</div>
+
+<div class="card" id="fix-garbled">
+  <h3><span class="icon icon-teal">&#x1F524;</span> Korjaa sotkuinen teksti</h3>
+  <p>Joidenkin kirjojen nimissä näkyy outoja merkkejä, kuten &rdquo;â€™&rdquo; merkin &rdquo;&rsquo;&rdquo; sijaan. Siirry kohtaan <strong>Asetukset &gt; Kirjasto &gt; Kirjaston ylläpito</strong> ja valitse <kbd>Korjaa sotkuinen teksti</kbd> nähdäksesi kaikki nimet, tekijät, sarjat ja tunnisteet, jotka näyttävät sotkuisilta. Jokainen rivi näyttää tekstin sellaisena kuin se on nyt ja sellaisena kuin se on korjauksen jälkeen. Valitse haluamasi rivit ja napauta <kbd>Korjaa valitut</kbd>. Aiemmin muokatuiksi merkityt rivit on muutettu käsin tai tekoälyn avulla; <kbd>Valitse kaikki</kbd> jättää ne pois, joten valitse ne itse yksitellen.</p>
+</div>
+
+<div class="card" id="all-series">
+  <h3><span class="icon icon-purple">&#x1F4DA;</span> Kaikki sarjat</h3>
+  <p>Vaihda näkymässä <kbd>Kaikki sarjat</kbd> ylhäältä kohtaan <kbd>Yksi kirja</kbd>, niin näet vain sarjat, joissa on yksi kirja &mdash; usein kirjoitusvirhe. Kun sarjan nimi muistuttaa toista sarjaa, rivi kertoo sen ja tarjoaa toiminnon <kbd>Siirrä</kbd>, joka siirtää sen kirjat siihen sarjaan yhdellä napautuksella.</p>
+  <p>Napauta <kbd>Valitse</kbd> valitaksesi useita sarjoja tai <kbd>Valitse kaikki</kbd>, ja valitse sitten <kbd>Poista sarja</kbd> tai <kbd>Siirrä sarjaan…</kbd>. Sarjan poistaminen poistaa vain sarjan nimen sen kirjoista; kirjat pysyvät kirjastossasi.</p>
+</div>
+
+<div class="card" id="slide-select">
+  <h3><span class="icon icon-orange">&#x1F446;</span> Valitse pyyhkäisemällä</h3>
+  <p>Valintatilassa voit liu&rsquo;uttaa sormea sivuttain kirjojen yli valitaksesi ne kaikki kerralla, kuten Kuvat-apissa, ja jatkaa sitten ylös tai alas ottaaksesi mukaan lisää rivejä. Näytön ylä- tai alareunan lähellä luettelo vierii itsestään. Aloita jo valitusta kirjasta, jos haluat poistaa valintoja. Suoraan ylös tai alas alkava pyyhkäisy vierittää edelleen luetteloa.</p>
+</div>
+
+<div class="card" id="scroll-handle">
+  <h3><span class="icon icon-blue">&#x2195;</span> Pitkät luettelot</h3>
+  <p>Pitkässä kirjastoluettelossa (yli 50 kohdetta, kansiot ja sarjat mukaan lukien) vierityspalkin viereen tulee vierittäessä kahva. Vedä sitä, niin liikut nopeasti koko luettelon läpi; vieressä oleva kupla näyttää, missä olet nykyisessä lajittelussa. Kahva häviää pian sen jälkeen, kun lopetat vierittämisen.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Takaisin ylös</a>
@@ -256,6 +320,7 @@
     <li><strong>Kiinteä asettelu</strong> &mdash; sarjakuvat, kuvakirjat ja muut sivu sivulta -EPUB-tiedostot avautuvat niitä varten rakennetussa lukijassa. Katso <a href="#fixed-layout">Kiinteän asettelun kirjat</a>.</li>
     <li><strong>Haku kirjasta</strong><span class="badge badge-premium">Premium</span> &mdash; hae koko kirjasta mitä tahansa sanaa tai ilmausta. Katso <a href="#in-book-search">Haku kirjasta</a>.</li>
     <li><strong>Kuvagalleria</strong><span class="badge badge-premium">Premium</span> &mdash; selaa kaikkia EPUB-tiedoston kuvia kirjan tietosivulta. Katso <a href="#image-gallery">Kuvagalleria</a>.</li>
+    <li><strong>Kuvat verkosta</strong> &mdash; kirja ei voi ladata kuvia, fontteja tai tyylejä internetistä. Kaikki kirjan sisällä oleva näkyy edelleen.</li>
   </ul>
   <div class="tip"><strong>Vinkki:</strong> Säädä fonttikokoa, riviväliä ja teemavärejä kohdassa <kbd>Asetukset</kbd> &rarr; <kbd>Lukuasetukset</kbd> &rarr; <kbd>Kirjat</kbd>.</div>
 </div>
@@ -268,6 +333,16 @@
 <div class="card">
   <h3><span class="icon icon-gray">&#x1F4DD;</span> TXT ja RTF</h3>
   <p>Tekstitiedostot ja RTF-tiedostot avautuvat yksinkertaisessa tekstilukijassa säädettävällä muotoilulla.</p>
+</div>
+
+<div class="card" id="next-in-series">
+  <h3><span class="icon icon-purple">&#x23ED;</span> Seuraava sarjassa</h3>
+  <p>Kun pääset sarjaan kuuluvan kirjan tai sarjakuvan viimeiselle sivulle, painike <kbd>Seuraava sarjassa</kbd> näyttää seuraavan osan nimen. Napauta sitä sulkeaksesi tämän ja avataksesi seuraavan.</p>
+</div>
+
+<div class="card" id="links">
+  <h3><span class="icon icon-blue">&#x1F517;</span> Linkit kirjoissa</h3>
+  <p>Kirjan linkin napauttaminen vain seuraa linkkiä &mdash; se ei samalla käännä sivua eikä näytä työkalupalkkeja. Linkki verkkosivustolle tai sähköpostiosoitteeseen kysyy ennen kuin poistuu apista. Pidä linkkiä painettuna, niin saat valinnat <kbd>Avaa selaimessa</kbd> ja <kbd>Kopioi linkki</kbd>, tai sähköpostiosoitteelle <kbd>Avaa Mailissa</kbd>.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Takaisin ylös</a>
@@ -559,6 +634,11 @@
   <div class="tip"><strong>Vinkki:</strong> Ota käyttöön <kbd>Taustaääni</kbd><span class="badge badge-premium">Premium</span> tekstistä puheeksi -asetuksissa pitääksesi toiston käynnissä sovelluksen ollessa taustalla, jopa ilman CarPlaytä.</div>
 </div>
 
+<div class="card" id="tts-resume">
+  <h3><span class="icon icon-teal">&#x23EF;</span> Jatka keskeytysten jälkeen</h3>
+  <p>Jos auton navigointikehote keskeyttää ääneen luvun eikä se jatku itsestään, appi käynnistää sen uudelleen muutaman sekunnin kuluttua, kun mikään muu ei soi. Valitse, kauanko se odottaa (enintään 30 sekuntia), tai poista se käytöstä asetuksella <kbd>Jatka keskeytysten jälkeen</kbd> kohdassa <kbd>Asetukset</kbd> &rarr; <kbd>Lukuasetukset</kbd> &rarr; <kbd>Tekstistä puheeksi</kbd>. Ääneen luku pysyy keskeytettynä, jos keskeytit sen itse tai auto sammutettiin.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Takaisin ylös</a>
 
 <!-- AI UPSCALING -->
@@ -617,6 +697,20 @@
   </ul>
 </div>
 
+<div class="card" id="hidden-pin">
+  <h3><span class="icon icon-indigo">&#x1F522;</span> Piilotettujen kirjojen lukitseminen PIN-koodilla</h3>
+  <p>Siirry piilotetussa tilassa kohtaan <kbd>Asetukset</kbd> &rarr; <kbd>Piilotettu tila</kbd> ja aseta <kbd>Avaa lukitus</kbd> -kohdan arvoksi <kbd>Vain PIN-koodi</kbd>. Valitse 4–8-numeroinen PIN-koodi ja syötä se kahdesti. Vähintään 6-numeroinen PIN-koodi on vahvempi.</p>
+  <ul>
+    <li>Vain PIN-koodisi avaa piilotetun tilan. Face ID tai laitteesi pääsykoodi ei avaa sitä.</li>
+    <li>Sovellus kysyy PIN-koodia kaikkialla, missä se kysyisi Face ID:tä, ja <kbd>Vaadi Face ID / Touch ID</kbd> muuttuu muotoon <kbd>Vaadi PIN-koodi</kbd>.</li>
+    <li>”Vain PIN-koodi” voidaan ottaa käyttöön vain, kun piilotettuja kirjoja ei synkronoida eikä iCloudissa ole mitään piilotettua: laita ensin pois päältä <kbd>Synkronoi piilotetut kirjat iCloudin kanssa</kbd> ja <kbd>Synkronoi piilotetut lukutilastot iCloudiin</kbd>, ja käytä toimintoa <kbd>Säilytä vain tässä laitteessa</kbd> jokaiselle piilotetulle kansiolle, joka on vielä iCloudissa. Niin kauan kuin ”Vain PIN-koodi” on käytössä, piilotetut kirjat pysyvät tässä laitteessa.</li>
+    <li>PIN-koodiasi ei koskaan varmuuskopioida. Jos palautat varmuuskopion uuteen laitteeseen, piilotetut kirjasi palaavat lukittuina, ja ne voi poistaa vain kohdasta <kbd>Unohditko PIN-koodin?</kbd>.</li>
+    <li>Jos muut laitteesi synkronoivat piilotettuja kirjoja, nämä kirjat tulevat silti tänne, vaikka ”Vain PIN-koodi” olisi käytössä. Ne voi ehkä avata Face ID:llä tai laitteesi pääsykoodilla, kun olet poistanut sovelluksen ja asentanut sen uudelleen tai käyttänyt kohtaa <kbd>Unohditko PIN-koodin?</kbd>.</li>
+    <li>Jos täällä on piilotettuja kirjoja tai kansioita muilta laitteiltasi, kun käytät kohtaa <kbd>Unohditko PIN-koodin?</kbd>, PIN-koodi pysyy päällä. Poista ne toisella laitteella ja yritä uudelleen.</li>
+  </ul>
+  <div class="tip"><strong>Varoitus:</strong> Unohtunutta PIN-koodia ei voi nollata tai palauttaa, ei edes laitteesi pääsykoodilla. PIN-koodinäkymässä <kbd>Unohditko PIN-koodin?</kbd> voi vain poistaa kaikki tämän laitteen piilotetut kirjat. Muiden laitteidesi ja iCloudin kirjoihin se ei vaikuta.</div>
+</div>
+
 <div class="card">
   <h3><span class="icon icon-green">&#x21A9;</span> Kirjojen näyttäminen</h3>
   <p>Piilotetussa tilassa avaa piilotetun kirjan tiedot ja valitse <kbd>Näytä kirja</kbd>, tai käytä valintatilaa näyttääksesi useita kerralla.</p>
@@ -643,6 +737,17 @@
   <div class="tip"><strong>Varoitus:</strong> Tätä ei voi perua. Laitteet, jotka ovat tällä hetkellä offline-tilassa, säilyttävät paikalliset kopionsa seuraavaan synkronointiin asti.</div>
 </div>
 
+<div class="card" id="hidden-folders">
+  <h3><span class="icon icon-indigo">&#x1F4C1;</span> Kansioiden piilottaminen</h3>
+  <p>Paina kansiota pitkään ja valitse <kbd>Piilota kansio</kbd> piilottaaksesi sen yhdessä kaikkien sen sisältämien kirjojen ja kansioiden kanssa. Kirjat ja kansiot, jotka myöhemmin lisäät piilotettuun kansioon tai siirrät sinne, piilotetaan myös.</p>
+  <ul>
+    <li>Kun <kbd>Synkronoi piilotetut kirjat iCloudin kanssa</kbd> on pois päältä, piilotettu kansio ja sen kirjat pysyvät vain tässä laitteessa. Kun se on päällä, kansio synkronoidaan ja pysyy piilotettuna kaikissa laitteissasi.</li>
+    <li>Piilotetussa tilassa, kun <kbd>Synkronoi piilotetut kirjat iCloudin kanssa</kbd> on pois päältä, iCloudissa vielä oleva piilotettu kansio tarjoaa toiminnon <kbd>Säilytä vain tässä laitteessa</kbd>, joka poistaa sen muista laitteistasi ja säilyttää sen täällä.</li>
+    <li>Näyttääksesi kansion paina sitä pitkään piilotetussa tilassa ja valitse <kbd>Näytä kansio</kbd>, sitten <kbd>Näytä kaikki</kbd> näyttääksesi myös sen kirjat tai <kbd>Näytä vain kansio</kbd> pitääksesi kirjat piilossa. Toisen piilotetun kansion sisällä olevaa kansiota ei voi näyttää yksinään: näytä ulompi kansio tai siirrä se ensin ulos.</li>
+    <li><kbd>Poista piilotetut kirjat pysyvästi</kbd> poistaa myös piilotetut kansiot.</li>
+  </ul>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Takaisin ylös</a>
 
 <!-- BOOKMARKS, HIGHLIGHTS, TAGS -->
@@ -662,6 +767,11 @@
 <div class="card">
   <h3><span class="icon icon-teal">&#x1F3F7;</span> Tunnisteet</h3>
   <p>Lisää tunnisteita mihin tahansa kirjaan sen tietosivulta. Tunnisteet ovat haettavissa ja niitä voidaan käyttää kirjastosuodattimina. Hallitse kaikkia tunnisteita kohdassa <kbd>Asetukset</kbd> &rarr; <kbd>Tunnisteet</kbd>.</p>
+</div>
+
+<div class="card" id="merge-tags">
+  <h3><span class="icon icon-teal">&#x1F517;</span> Yhdistä tunnisteet</h3>
+  <p>Uusi tunniste, joka eroaa olemassa olevasta vain isoissa kirjaimissa tai välilyönneissä, saa olemassa olevan kirjoitusasun. Jo olemassa olevat tunnisteet, jotka eroavat näin, pysyvät erillään, kunnes yhdistät ne. Kohdassa <kbd>Asetukset</kbd> &rarr; <kbd>Tunnisteet</kbd> luettelo <kbd>Samankaltaiset tunnisteet</kbd> näyttää tunnisteet, jotka eroavat vain isoissa kirjaimissa tai välilyönneissä, ja kunkin vieressä on painike, joka yhdistää ne useimmissa kirjoissa käytettyyn kirjoitusasuun. Yhdistääksesi mitä tahansa tunnisteita napauta <kbd>Valitse</kbd>, valitse kaksi tai useampia, napauta <kbd>Yhdistä tunnisteet</kbd> ja valitse säilytettävä nimi. Jokainen kirja, jolla on jokin näistä tunnisteista, saa sen jälkeen säilyttämäsi tunnisteen.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Takaisin ylös</a>
@@ -776,6 +886,11 @@
   <p>Valitse automaattisten latausten enimmäistiedostokoko. Suuremmat kirjat pysyvät pilvessä, kunnes avaat ne. Säädä rajaa iCloud-asetuksissa.</p>
 </div>
 
+<div class="card" id="icloud-deleted">
+  <h3><span class="icon icon-red">&#x1F5D1;</span> Poistetut kirjat</h3>
+  <p>Kun iCloud-synkronointi on päällä, myös poistamasi kirjan iCloud Drive -kopio poistetaan noin 30 päivää myöhemmin siinä laitteessa, jossa poistit sen, kun poisto on synkronoitu. Apin aiemmalla versiolla poistettuja kirjoja tämä ei koske.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Takaisin ylös</a>
 
 <!-- STATS -->
@@ -791,6 +906,12 @@
     <li>Kirjakohtainen aktiivisuuserittely.</li>
   </ul>
   <div class="tip"><strong>Huomautus:</strong> Tilastot noudattavat piilotettua tilaa &mdash; kun piilotettu tila on pois päältä, piilotettujen kirjojen tilastot jätetään pois.</div>
+</div>
+
+<div class="card" id="reading-goals">
+  <h3><span class="icon icon-orange">&#x1F3AF;</span> Lukutavoitteet</h3>
+  <p>Näkymän Kirjaston tilastot osio <strong>Tavoitteet</strong> seuraa kahta tavoitetta. Napauta <kbd>Aseta lukutavoite</kbd> (tai <kbd>Muokkaa tavoitteita</kbd>, kun tavoite on asetettu) ja valitse <kbd>Minuuttia päivässä</kbd>, <kbd>Kirjaa vuodessa</kbd> tai molemmat; aseta toinen arvoon Pois lopettaaksesi sen seuraamisen. Tämän päivän minuutit näkyvät renkaana ja tänä vuonna luetut kirjat palkkina.</p>
+  <div class="tip"><strong>Huomautus:</strong> Sekä lukeminen että kuunteleminen lasketaan. Piilotetut kirjat eivät koskaan laske tavoitteeseen.</div>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Takaisin ylös</a>
@@ -818,6 +939,8 @@
     <li>Siirry kohtaan <kbd>Asetukset</kbd> &rarr; <kbd>Tuo kirjoja</kbd> &rarr; <kbd>OPDS</kbd>.</li>
     <li>Napauta <kbd>Lisää luettelo</kbd> ja syötä syötteen URL.</li>
     <li>Selaa luokkia ja lataa kirjoja kirjastoosi.</li>
+    <li>Pitkä luettelo tulee sivu kerrallaan: napauta luettelon lopussa <kbd>Lataa lisää</kbd> nähdäksesi seuraavan sivun.</li>
+    <li>Kun luettelo tarjoaa listalle muita järjestyksiä tai suodattimia, napauta ylhäällä <kbd>Lajittele ja suodata</kbd> ja valitse yksi; nykyinen valinta on merkitty.</li>
   </ol>
 </div>
 
@@ -836,6 +959,24 @@
 <a href="#top" class="back-to-top">&uarr; Takaisin ylös</a>
 
 <!-- FORMATS -->
+<!-- SIRI & SHORTCUTS -->
+<h2 id="shortcuts">Siri ja Pikakomennot</h2>
+<p class="section-desc">Avaa kirjasi tai ohjaa ääneen lukua koskematta näyttöön.</p>
+
+<div class="card" id="siri-actions">
+  <h3><span class="icon icon-indigo">&#x1F399;</span> Toiminnot</h3>
+  <p>Appi lisää kolme toimintoa Siriin ja Pikakomennot-appiin:</p>
+  <ul>
+    <li><kbd>Jatka lukemista</kbd> &mdash; avaa viimeksi lukemasi kirjan kohdasta, johon jäit.</li>
+    <li><kbd>Keskeytä ääneen luku</kbd> &mdash; keskeyttää ääneen luettavan kirjan avaamatta appia.</li>
+    <li><kbd>Jatka ääneen lukua</kbd> &mdash; jatkaa ääneen lukua siitä, mihin se keskeytyi.</li>
+  </ul>
+  <p>Löydät ne Pikakomennot-apista ja voit käyttää niitä omissa pikakomennoissasi. Englanniksi voit myös vain pyytää Siriltä, esimerkiksi &rdquo;Continue reading in Idyllic&rdquo;.</p>
+  <div class="tip"><strong>Piilotetut kirjat:</strong> Nämä toiminnot eivät koskaan mainitse tai avaa piilotettua kirjaa. Jatka lukemista ohittaa piilotetut kirjat ja avaa viimeisimmän näkyvän.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Takaisin ylös</a>
+
 <h2 id="formats">Tuetut tiedostomuodot</h2>
 
 <div class="card">

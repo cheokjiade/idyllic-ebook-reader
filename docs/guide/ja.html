@@ -110,6 +110,7 @@
 <div class="card toc">
   <a href="#importing">本のインポート</a>
   <a href="#wifi">WiFi転送</a>
+  <a href="#ai">AIを接続</a>
   <a href="#library">ライブラリと整理</a>
   <a href="#shelves">フォルダ</a>
   <a href="#reading-books">本を読む</a>
@@ -132,6 +133,7 @@
   <a href="#stats">読書統計</a>
   <a href="#webdav">WebDAVとOPDS</a>
   <a href="#resume">起動時に再開</a>
+  <a href="#shortcuts">Siriとショートカット</a>
   <a href="#formats">対応フォーマット</a>
 </div>
 
@@ -152,6 +154,11 @@
 <div class="card">
   <h3><span class="icon icon-purple">&#x1F5C2;</span> WebDAVとOPDS</h3>
   <p>NAS、Calibreサーバー、または公開ブックカタログに接続して、直接閲覧およびダウンロードできます。下記をご覧ください。</p>
+</div>
+
+<div class="card" id="welcome">
+  <h3><span class="icon icon-orange">&#x1F44B;</span> 初回起動</h3>
+  <p>インストール後に初めてアプリを開くと、できることを紹介する短いウェルカム画面が表示されます。<kbd>次へ</kbd>をタップして進む、<kbd>スキップ</kbd>で閉じる、または最後のページで<kbd>読み始める</kbd>をタップします。各デバイスで一度だけ表示されます。</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; トップに戻る</a>
@@ -178,6 +185,39 @@
 <a href="#top" class="back-to-top">&uarr; トップに戻る</a>
 
 <!-- LIBRARY -->
+<!-- CONNECT AN AI -->
+<h2 id="ai">AIを接続</h2>
+<p class="section-desc">コンピュータのAIアシスタントに、WiFi経由でライブラリを整理してもらえます。<span class="badge badge-premium">試験的</span></p>
+
+<div class="card" id="ai-start">
+  <h3><span class="icon icon-purple">&#x2728;</span> はじめに</h3>
+  <p>コンピュータで使っているAIアシスタントが、ライブラリの一覧表示、本の追加、タグとシリーズの編集、本の移動、フォルダの名前変更と移動、読書位置とブックマークの設定を行えます。この機能は試験的なもので、変更されることがあります。</p>
+  <ol class="steps">
+    <li>デバイスとコンピュータが同じWiFiネットワークにつながっていることを確認します。</li>
+    <li><kbd>設定</kbd> &rarr; <kbd>AIを接続</kbd>（ライブラリの&hellip;メニューにもあります）を開き、<kbd>開始</kbd>をタップします。初回はAIにできることの説明が表示されるので、もう一度<kbd>開始</kbd>をタップして進みます。</li>
+    <li>画面に表示された文をコピーまたは共有し、コンピュータのAIに渡します。</li>
+    <li>AIが4桁のコードを表示したら、同じコードをデバイスで承認します。承認するのは、自分のAIが表示したコードだけにしてください。</li>
+  </ol>
+</div>
+
+<div class="card" id="ai-permissions">
+  <h3><span class="icon icon-orange">&#x1F6E1;</span> AIにできること</h3>
+  <ul>
+    <li>接続中は、本の読み取りと整理が常に許可されます。読書の進み具合や、各本を最後に開いた日時も含まれます。</li>
+    <li><kbd>本の削除</kbd>は別のスイッチで、オンにするまではオフのままです。オフの間、AIは本を削除したり置き換えたりできません。オンにすると、AIは本やフォルダの削除、本のファイルの置き換え、重複したコピーの統合もできるようになります。一度オンにすると、オフにするまでオンのままです。</li>
+    <li><kbd>非表示の本を見る（ロックされるまで）</kbd>も別のスイッチで、同じくオンにするまではオフです。セッションを開始したあと、非表示モードのときだけ表示され、非表示の本がロックされると自動的にオフになります。</li>
+  </ul>
+  <p>AIツールは間違えることがあり、本の中の文章（タイトルや説明など）がAIを誘導しようとすることもあります。AIが何を変更したか確認してください。</p>
+</div>
+
+<div class="card" id="ai-ending">
+  <h3><span class="icon icon-red">&#x23F1;</span> アクセスが終わるとき</h3>
+  <p>AIが作業している間、ほかの画面に<kbd>AI接続中</kbd>のバーが表示されます。アクセスは、アプリを離れたとき、変更のないまま30分たったとき、2時間たったとき、またはデバイスがWiFiネットワークから離れたり別のネットワークに切り替わったりしたときに終わります。終わる前の最後の2分間に<kbd>続ける</kbd>をタップすると時間を延ばせます。いつでも<kbd>停止</kbd>で終了でき、AIの横の<kbd>接続を解除</kbd>でそのAIだけを外せます。</p>
+  <div class="tip"><strong>警告：</strong>WiFiでやり取りされる内容は暗号化されていないため、同じネットワーク上のほかの人に見られる可能性があります。AIを接続は信頼できるネットワークでだけ使ってください。</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; トップに戻る</a>
+
 <h2 id="library">ライブラリと整理</h2>
 <p class="section-desc">本を検索、並べ替え、整理できます。</p>
 
@@ -212,12 +252,36 @@
   <h3><span class="icon icon-orange">&#x1F4CB;</span> 重複を整理</h3>
   <p><strong>設定 &gt; ライブラリ &gt; ライブラリのメンテナンス &gt; 重複を整理</strong> に移動すると、タイトル・著者・形式が同じ本を検索できます。各重複グループでは：</p>
   <ul>
-    <li><strong>最新バージョン</strong>には緑の KEEP バッジが付きます</li>
-    <li>チェックボックスで古いコピーを選択します（または <strong>すべて選択</strong>）</li>
-    <li><strong>削除</strong> &mdash; 選択した古いコピーを削除します</li>
-    <li><strong>データをコピーして削除</strong> &mdash; ブックマーク、ハイライト、タグ、読書の進捗、フォルダの割り当てを最新バージョンに引き継いでから削除します</li>
-    <li><strong>「新しい本を古い本のフォルダと非表示状態に移動」</strong>を有効にすると、新しいバージョンを同じライブラリ内の場所に保持できます</li>
+    <li><strong>類似タイトルを一致とみなす（句読点、[English] などのタグ、コミック形式を無視）</strong> をオンにすると、[English] や (Digital) などのリリースタグだけが異なるタイトルや、CBZ・CBR・CB7 で保存された同じコミックもまとめて表示されます。同じ本の EPUB と PDF がまとめられることはありません</li>
+    <li>各コピーには形式、サイズ、フォルダ、追加日が表示されます</li>
+    <li>最も読み進めたコピーに緑の KEEP バッジが付きます。どれも読んでいない場合は最新のコピーに付きます</li>
+    <li>別のコピーを残すには、そのコピーを右にスワイプ（または長押し）して <strong>このコピーを残す</strong> を選びます</li>
+    <li>チェックボックスでほかのコピーを選択します（または <strong>すべて選択</strong>）</li>
+    <li><strong>削除</strong> &mdash; 選択したコピーを削除します</li>
+    <li><strong>データをコピーして削除</strong> &mdash; ブックマーク、ハイライト、タグ、読書の進捗、フォルダの割り当てを残すコピーに引き継いでから削除します</li>
+    <li><strong>「残すコピーを削除するコピーのフォルダと非表示状態に移動」</strong> をオンにすると、残すコピーがライブラリ内で削除するコピーの位置を引き継ぎます。これは最新のコピーを残す場合に適用されます。古いコピーを残す場合は、そのグループ内の同じスイッチをオンにしない限り、自分のフォルダと非表示状態のまま残ります</li>
   </ul>
+</div>
+
+<div class="card" id="fix-garbled">
+  <h3><span class="icon icon-teal">&#x1F524;</span> 文字化けを修正</h3>
+  <p>本によっては、名前に「&rsquo;」の代わりに「â€™」のような不要な文字が表示されることがあります。<strong>設定 &gt; ライブラリ &gt; ライブラリのメンテナンス</strong>で<kbd>文字化けを修正</kbd>を選ぶと、文字化けしているように見えるタイトル、著者、シリーズ、タグがすべて一覧表示されます。各行には今の文字と修正後の文字が表示されます。直したい行にチェックを付けて<kbd>選択項目を修正</kbd>をタップします。以前に編集済みと示された行は、手作業またはAIで変更されたものです。<kbd>すべて選択</kbd>ではそれらは選ばれないので、1行ずつ自分でチェックしてください。</p>
+</div>
+
+<div class="card" id="all-series">
+  <h3><span class="icon icon-purple">&#x1F4DA;</span> すべてのシリーズ</h3>
+  <p><kbd>すべてのシリーズ</kbd>で上部を<kbd>1冊</kbd>に切り替えると、本が1冊だけのシリーズだけが表示されます（多くはつづりの誤りです）。シリーズ名がほかのシリーズに似ているときは、その行に表示され、<kbd>移動</kbd>をタップするとその本をワンタップでそのシリーズに移せます。</p>
+  <p><kbd>選択</kbd>をタップして複数のシリーズを選ぶか<kbd>すべて選択</kbd>を使い、<kbd>シリーズを削除</kbd>または<kbd>シリーズへ移動…</kbd>を選びます。シリーズを削除しても、本からシリーズ名が外れるだけで、本はライブラリに残ります。</p>
+</div>
+
+<div class="card" id="slide-select">
+  <h3><span class="icon icon-orange">&#x1F446;</span> なぞって選択</h3>
+  <p>選択モードで、本の上を指で横になぞると、写真アプリと同じように一度にまとめて選択できます。そのまま上下に動かすと、さらに多くの行を含められます。画面の上端や下端の近くでは、リストが自動でスクロールします。すでに選択されている本からなぞり始めると、選択を解除できます。まっすぐ上下に動かし始めた場合は、これまでどおりリストがスクロールします。</p>
+</div>
+
+<div class="card" id="scroll-handle">
+  <h3><span class="icon icon-blue">&#x2195;</span> 長いリスト</h3>
+  <p>ライブラリの長いリスト（フォルダやシリーズも含めて50項目を超える場合）では、スクロール中にスクロールバーの横につまみが表示されます。つまみをドラッグするとリスト全体をすばやく移動でき、横の吹き出しに現在の並び順での位置が表示されます。スクロールを止めて少しすると消えます。</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; トップに戻る</a>
@@ -256,6 +320,7 @@
     <li><strong>固定レイアウト</strong> &mdash; マンガや絵本など、ページ単位で構成されたEPUBは専用のリーダーで開きます。詳しくは<a href="#fixed-layout">固定レイアウトの本</a>をご覧ください。</li>
     <li><strong>本文内検索</strong><span class="badge badge-premium">Premium</span> &mdash; 本全体から任意の語句を検索できます。詳しくは<a href="#in-book-search">本文内検索</a>をご覧ください。</li>
     <li><strong>画像ギャラリー</strong><span class="badge badge-premium">Premium</span> &mdash; 本の詳細ページからEPUB内のすべての画像を閲覧できます。詳しくは<a href="#image-gallery">画像ギャラリー</a>をご覧ください。</li>
+    <li><strong>Web上の画像</strong> &mdash; 本はインターネットから画像、フォント、スタイルを読み込めません。本の中に含まれているものはそのまま表示されます。</li>
   </ul>
   <div class="tip"><strong>ヒント：</strong>フォントサイズ、行間、テーマカラーは<kbd>設定</kbd> &rarr; <kbd>読書設定</kbd> &rarr; <kbd>本</kbd>で調整できます。</div>
 </div>
@@ -268,6 +333,16 @@
 <div class="card">
   <h3><span class="icon icon-gray">&#x1F4DD;</span> TXTとRTF</h3>
   <p>テキストファイルとRTFファイルは、書式を調整できるシンプルなテキストリーダーで開きます。</p>
+</div>
+
+<div class="card" id="next-in-series">
+  <h3><span class="icon icon-purple">&#x23ED;</span> シリーズの次</h3>
+  <p>シリーズに含まれる本やコミックの最後のページまで読むと、<kbd>シリーズの次</kbd>ボタンに次の巻のタイトルが表示されます。タップすると今の巻を閉じて次の巻が開きます。</p>
+</div>
+
+<div class="card" id="links">
+  <h3><span class="icon icon-blue">&#x1F517;</span> 本の中のリンク</h3>
+  <p>本の中のリンクをタップすると、リンク先に移動するだけで、ページがめくれたりツールバーが表示されたりはしません。Webサイトやメールアドレスへのリンクは、アプリを離れる前に確認します。リンクを長押しすると<kbd>ブラウザで開く</kbd>と<kbd>リンクをコピー</kbd>が、メールアドレスなら<kbd>メールで開く</kbd>が表示されます。</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; トップに戻る</a>
@@ -559,6 +634,11 @@
   <div class="tip"><strong>ヒント：</strong>TTS設定で<kbd>バックグラウンドオーディオ</kbd><span class="badge badge-premium">Premium</span>を有効にすると、CarPlayなしでもアプリがバックグラウンドにあるときに再生を続けられます。</div>
 </div>
 
+<div class="card" id="tts-resume">
+  <h3><span class="icon icon-teal">&#x23EF;</span> 中断後に再開</h3>
+  <p>車のナビの案内で読み上げが一時停止し、そのまま再開しない場合、ほかに何も再生されていなければ、アプリが数秒後に読み上げを再開します。待つ時間（最大30秒）やオフにするかどうかは、<kbd>設定</kbd> &rarr; <kbd>読書設定</kbd> &rarr; <kbd>読み上げ</kbd>の<kbd>中断後に再開</kbd>で選べます。自分で一時停止した場合や車の電源が切られた場合は、一時停止したままです。</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; トップに戻る</a>
 
 <!-- AI UPSCALING -->
@@ -617,6 +697,20 @@
   </ul>
 </div>
 
+<div class="card" id="hidden-pin">
+  <h3><span class="icon icon-indigo">&#x1F522;</span> 非表示の本をPINでロックする</h3>
+  <p>非表示モードで<kbd>設定</kbd> &rarr; <kbd>非表示モード</kbd>を開き、<kbd>ロック解除の方法</kbd>を<kbd>PINのみ</kbd>にします。4〜8桁のPINを選び、2回入力します。6桁以上のPINのほうが安全です。</p>
+  <ul>
+    <li>非表示モードを開けるのはPINだけです。Face IDやデバイスのパスコードでは開けません。</li>
+    <li>Face IDを求めていたすべての場面でPINを求めるようになり、<kbd>Face ID / Touch IDを要求</kbd>は<kbd>PINを要求</kbd>に変わります。</li>
+    <li>「PINのみ」をオンにできるのは、非表示の本が同期されておらず、iCloudに非表示のものが何もない場合だけです。先に<kbd>非表示の本をiCloudと同期</kbd>と<kbd>非表示の読書統計をiCloudに同期</kbd>をオフにし、iCloudに残っている非表示フォルダそれぞれで<kbd>このデバイスにのみ保持</kbd>を使ってください。「PINのみ」がオンの間、非表示の本はこのデバイスに留まります。</li>
+    <li>PINがバックアップされることはありません。新しいデバイスにバックアップを復元すると、非表示の本はロックされた状態で戻り、<kbd>PINをお忘れですか？</kbd>でしか削除できません。</li>
+    <li>ほかのデバイスが非表示の本を同期している場合、「PINのみ」がオンでも、それらの本はここに届きます。アプリを削除して再インストールしたあとや、<kbd>PINをお忘れですか？</kbd>を使ったあとは、それらの本をFace IDやデバイスのパスコードで開ける可能性があります。</li>
+    <li><kbd>PINをお忘れですか？</kbd>を使うときに、ほかのデバイスからの非表示の本やフォルダがここにある場合は、PINはオンのままです。ほかのデバイスでそれらを削除してから、もう一度お試しください。</li>
+  </ul>
+  <div class="tip"><strong>警告：</strong> 忘れたPINはリセットも復元もできません。デバイスのパスコードを使っても同じです。PIN画面の<kbd>PINをお忘れですか？</kbd>でできるのは、このデバイスの非表示の本をすべて削除することだけです。ほかのデバイスやiCloudの本には影響しません。</div>
+</div>
+
 <div class="card">
   <h3><span class="icon icon-green">&#x21A9;</span> 本の再表示</h3>
   <p>非表示モード中に、非表示の本の詳細を開いて<kbd>本を再表示</kbd>を選択するか、選択モードで一括再表示できます。</p>
@@ -643,6 +737,17 @@
   <div class="tip"><strong>警告：</strong>この操作は取り消せません。その時点でオフラインのデバイスは、次回同期するまでローカルコピーを保持します。</div>
 </div>
 
+<div class="card" id="hidden-folders">
+  <h3><span class="icon icon-indigo">&#x1F4C1;</span> フォルダを非表示にする</h3>
+  <p>フォルダを長押しして<kbd>フォルダを非表示にする</kbd>を選ぶと、中のすべての本とフォルダと一緒に非表示になります。あとで非表示のフォルダに追加したり移動したりした本やフォルダも非表示になります。</p>
+  <ul>
+    <li><kbd>非表示の本をiCloudと同期</kbd>がオフのとき、非表示のフォルダとその本はこのデバイスにだけ残ります。オンのときは、フォルダが同期され、すべてのデバイスで非表示のままです。</li>
+    <li>非表示モードで<kbd>非表示の本をiCloudと同期</kbd>がオフのとき、まだiCloudにある非表示のフォルダに<kbd>このデバイスにのみ保持</kbd>が表示されます。選ぶとほかのデバイスから取り除かれ、このデバイスに残ります。</li>
+    <li>再表示するには、非表示モードでフォルダを長押しして<kbd>フォルダを再表示</kbd>を選び、本も表示するなら<kbd>すべてを再表示</kbd>、本は非表示のままにするなら<kbd>フォルダのみ再表示</kbd>を選びます。ほかの非表示のフォルダの中にあるフォルダは単独では再表示できません。外側のフォルダを再表示するか、先に外へ移動してください。</li>
+    <li><kbd>非表示の本を完全に削除</kbd>では非表示のフォルダも削除されます。</li>
+  </ul>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; トップに戻る</a>
 
 <!-- BOOKMARKS, HIGHLIGHTS, TAGS -->
@@ -662,6 +767,11 @@
 <div class="card">
   <h3><span class="icon icon-teal">&#x1F3F7;</span> タグ</h3>
   <p>本の詳細ページからタグを追加できます。タグは検索可能で、ライブラリのフィルターとしても使えます。すべてのタグは<kbd>設定</kbd> &rarr; <kbd>タグ</kbd>から管理できます。</p>
+</div>
+
+<div class="card" id="merge-tags">
+  <h3><span class="icon icon-teal">&#x1F517;</span> タグを統合</h3>
+  <p>既存のタグと大文字・小文字やスペースだけが違う新しいタグは、既存の表記にそろえられます。すでにあるタグでこのように違うものは、統合するまで別々のままです。<kbd>設定</kbd> &rarr; <kbd>タグ</kbd>の<kbd>似ているタグ</kbd>には、大文字やスペースだけが違うタグが表示され、それぞれのボタンで、最も多くの本に付いている表記に統合できます。任意のタグを統合するには、<kbd>選択</kbd>をタップして2つ以上選び、<kbd>タグを統合</kbd>をタップして残す名前を選びます。それらのタグが付いていた本には、残したタグが付きます。</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; トップに戻る</a>
@@ -776,6 +886,11 @@
   <p>自動ダウンロードの最大ファイルサイズを選択します。それより大きな本は開くまでクラウドに保持されます。iCloud設定で上限を調整できます。</p>
 </div>
 
+<div class="card" id="icloud-deleted">
+  <h3><span class="icon icon-red">&#x1F5D1;</span> 削除した本</h3>
+  <p>iCloud同期がオンのとき、削除した本のiCloud Driveのコピーも、削除が同期されたあと約30日後に、削除したデバイスによって取り除かれます。以前のバージョンのアプリで削除した本は対象外です。</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; トップに戻る</a>
 
 <!-- STATS -->
@@ -791,6 +906,12 @@
     <li>本ごとのアクティビティ内訳。</li>
   </ul>
   <div class="tip"><strong>注意：</strong>統計は非表示モードに連動します。非表示モードがオフのとき、非表示の本の統計は含まれません。</div>
+</div>
+
+<div class="card" id="reading-goals">
+  <h3><span class="icon icon-orange">&#x1F3AF;</span> 読書目標</h3>
+  <p>ライブラリ統計の<strong>目標</strong>セクションでは、2つの目標を追跡できます。<kbd>読書目標を設定</kbd>（設定済みなら<kbd>目標を編集</kbd>）をタップし、<kbd>1日の分数</kbd>、<kbd>1年の冊数</kbd>、または両方を選びます。追跡をやめるにはオフにします。今日の分数はリングで、今年読み終えた本はバーで表示されます。</p>
+  <div class="tip"><strong>注意：</strong>読書も聞く読書も、どちらも数えられます。非表示の本は目標に数えられません。</div>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; トップに戻る</a>
@@ -818,6 +939,8 @@
     <li><kbd>設定</kbd> &rarr; <kbd>本をインポート</kbd> &rarr; <kbd>OPDS</kbd>に進みます。</li>
     <li><kbd>カタログを追加</kbd>をタップし、フィードURLを入力します。</li>
     <li>カテゴリを閲覧し、ライブラリに本をダウンロードします。</li>
+    <li>長いリストは1ページずつ届きます。リストの最後にある<kbd>さらに読み込む</kbd>をタップすると次のページが表示されます。</li>
+    <li>カタログがリストの別の並び順や絞り込みを提供している場合は、上部の<kbd>並べ替えとフィルター</kbd>をタップして選びます。現在の選択にはチェックマークが付きます。</li>
   </ol>
 </div>
 
@@ -836,6 +959,24 @@
 <a href="#top" class="back-to-top">&uarr; トップに戻る</a>
 
 <!-- FORMATS -->
+<!-- SIRI & SHORTCUTS -->
+<h2 id="shortcuts">Siriとショートカット</h2>
+<p class="section-desc">画面に触れずに本を開いたり、読み上げを操作したりできます。</p>
+
+<div class="card" id="siri-actions">
+  <h3><span class="icon icon-indigo">&#x1F399;</span> アクション</h3>
+  <p>アプリはSiriとショートカットアプリに3つのアクションを追加します：</p>
+  <ul>
+    <li><kbd>読書を再開</kbd> &mdash; 最後に読んだ本を、読んでいた位置で開きます。</li>
+    <li><kbd>読み上げを一時停止</kbd> &mdash; アプリを開かずに、読み上げ中の本を一時停止します。</li>
+    <li><kbd>読み上げを再開</kbd> &mdash; 一時停止した位置から読み上げを続けます。</li>
+  </ul>
+  <p>ショートカットアプリで見つけて、自分のショートカットに使えます。英語なら、Siriに直接頼むこともできます（例：&ldquo;Continue reading in Idyllic&rdquo;）。</p>
+  <div class="tip"><strong>非表示の本：</strong>これらのアクションが非表示の本の名前を出したり、開いたりすることはありません。読書を再開は非表示の本を飛ばし、最近読んだ表示中の本を開きます。</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; トップに戻る</a>
+
 <h2 id="formats">対応フォーマット</h2>
 
 <div class="card">

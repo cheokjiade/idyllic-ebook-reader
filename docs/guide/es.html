@@ -110,6 +110,7 @@
 <div class="card toc">
   <a href="#importing">Importar libros</a>
   <a href="#wifi">Transferencia WiFi</a>
+  <a href="#ai">Conectar una IA</a>
   <a href="#library">Biblioteca y organización</a>
   <a href="#shelves">Carpetas</a>
   <a href="#reading-books">Leer libros</a>
@@ -132,6 +133,7 @@
   <a href="#stats">Estadísticas de lectura</a>
   <a href="#webdav">WebDAV y OPDS</a>
   <a href="#resume">Reanudar al abrir</a>
+  <a href="#shortcuts">Siri y Atajos</a>
   <a href="#formats">Formatos compatibles</a>
 </div>
 
@@ -152,6 +154,11 @@
 <div class="card">
   <h3><span class="icon icon-purple">&#x1F5C2;</span> WebDAV y OPDS</h3>
   <p>Conéctate a un NAS, servidor Calibre o catálogo público de libros para navegar y descargar libros directamente. Ver más abajo.</p>
+</div>
+
+<div class="card" id="welcome">
+  <h3><span class="icon icon-orange">&#x1F44B;</span> Primer inicio</h3>
+  <p>La primera vez que abres la app después de instalarla, una breve bienvenida muestra lo que puede hacer. Pulsa <kbd>Siguiente</kbd> para recorrerla, <kbd>Omitir</kbd> para cerrarla o <kbd>Empezar a leer</kbd> en la última página. Solo aparece una vez en cada dispositivo.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Volver arriba</a>
@@ -178,6 +185,39 @@
 <a href="#top" class="back-to-top">&uarr; Volver arriba</a>
 
 <!-- LIBRARY -->
+<!-- CONNECT AN AI -->
+<h2 id="ai">Conectar una IA</h2>
+<p class="section-desc">Deja que un asistente de IA de tu ordenador organice tu biblioteca por WiFi.<span class="badge badge-premium">Experimental</span></p>
+
+<div class="card" id="ai-start">
+  <h3><span class="icon icon-purple">&#x2728;</span> Primeros pasos</h3>
+  <p>Un asistente de IA que uses en tu ordenador puede listar tu biblioteca, añadir libros, editar etiquetas y series, mover libros, renombrar y mover carpetas y fijar posiciones de lectura y marcadores. Esta función es experimental y puede cambiar.</p>
+  <ol class="steps">
+    <li>Asegúrate de que tu dispositivo y tu ordenador están en la misma red WiFi.</li>
+    <li>Ve a <kbd>Ajustes</kbd> &rarr; <kbd>Conectar una IA</kbd> (también está en el menú &hellip; de la biblioteca) y pulsa <kbd>Iniciar</kbd>. La primera vez, la app explica lo que puede hacer una IA; pulsa <kbd>Iniciar</kbd> otra vez para continuar.</li>
+    <li>Copia o comparte la frase que aparece en pantalla y dásela a tu IA en el ordenador.</li>
+    <li>Cuando tu IA te muestre un código de 4 cifras, aprueba ese código en tu dispositivo. Aprueba solo un código que te haya mostrado tu IA.</li>
+  </ol>
+</div>
+
+<div class="card" id="ai-permissions">
+  <h3><span class="icon icon-orange">&#x1F6E1;</span> Lo que puede hacer la IA</h3>
+  <ul>
+    <li>Leer y organizar tus libros siempre está permitido mientras está conectada. Eso incluye tu progreso de lectura y cuándo abriste cada libro por última vez.</li>
+    <li><kbd>Eliminar libros</kbd> es un interruptor aparte, desactivado hasta que lo actives. Mientras está desactivado, la IA no puede eliminar ni sustituir ningún libro. Activado, la IA también puede eliminar libros y carpetas, sustituir el archivo de un libro y combinar copias duplicadas. Una vez activado, sigue así hasta que lo desactives.</li>
+    <li><kbd>Ver libros ocultos (hasta que se bloqueen)</kbd> es otro interruptor aparte, también desactivado hasta que lo actives. Solo aparece una vez iniciada una sesión y en el modo oculto, y se desactiva solo cuando los libros ocultos se bloquean.</li>
+  </ul>
+  <p>Las herramientas de IA cometen errores, y el texto de un libro, como su título o su descripción, puede intentar dirigir a una IA. Revisa lo que ha cambiado.</p>
+</div>
+
+<div class="card" id="ai-ending">
+  <h3><span class="icon icon-red">&#x23F1;</span> Cuándo termina el acceso</h3>
+  <p>Mientras una IA trabaja, una barra <kbd>IA conectada</kbd> aparece en las demás pantallas. El acceso termina cuando sales de la app, tras 30 minutos sin cambios, tras 2 horas, o cuando tu dispositivo sale de su red WiFi o cambia de red. En los últimos 2 minutos antes de que termine, pulsa <kbd>Continuar</kbd> para darle más tiempo. Pulsa <kbd>Detener</kbd> para terminarlo en cualquier momento, o <kbd>Desconectar</kbd> junto a una IA para quitar solo esa.</p>
+  <div class="tip"><strong>Advertencia:</strong> Lo que viaja por WiFi no está cifrado, así que otras personas en la misma red podrían verlo. Usa Conectar una IA solo en una red de confianza.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Volver arriba</a>
+
 <h2 id="library">Biblioteca y organización</h2>
 <p class="section-desc">Busca, ordena y organiza tus libros.</p>
 
@@ -212,12 +252,36 @@
   <h3><span class="icon icon-orange">&#x1F4CB;</span> Limpiar duplicados</h3>
   <p>Ve a <strong>Ajustes &gt; Biblioteca &gt; Mantenimiento de la biblioteca &gt; Limpiar duplicados</strong> para encontrar libros con el mismo título, autor y formato. Para cada grupo de duplicados:</p>
   <ul>
-    <li>La <strong>versión más reciente</strong> se marca con una insignia verde KEEP</li>
-    <li>Selecciona copias antiguas con las casillas (o <strong>Seleccionar todo</strong>)</li>
-    <li><strong>Eliminar</strong> &mdash; quita las copias antiguas seleccionadas</li>
-    <li><strong>Copiar datos y eliminar</strong> &mdash; transfiere marcadores, resaltados, etiquetas, progreso de lectura y asignación de carpeta a la versión más reciente antes de eliminarlas</li>
-    <li>Activa <strong>"Mover el libro nuevo a la carpeta y estado oculto del libro anterior"</strong> para conservar la nueva versión en la misma ubicación de la biblioteca</li>
+    <li>Activa <strong>Coincidir títulos similares (ignorar puntuación, etiquetas como [English] y formato de cómic)</strong> para agrupar también títulos que solo difieren en una etiqueta de edición como [English] o (Digital), y el mismo cómic guardado como CBZ, CBR o CB7. Un EPUB y un PDF del mismo libro nunca se agrupan</li>
+    <li>Cada copia muestra su formato, tamaño, carpeta y fecha de incorporación</li>
+    <li>La copia que has leído más está marcada con una insignia verde KEEP; si no se ha leído ninguna, la más reciente</li>
+    <li>Para conservar otra copia, desliza a la derecha sobre ella (o mantenla pulsada) y elige <strong>Conservar esta copia</strong></li>
+    <li>Selecciona las demás copias con las casillas (o <strong>Seleccionar todo</strong>)</li>
+    <li><strong>Eliminar</strong> &mdash; elimina las copias seleccionadas</li>
+    <li><strong>Copiar datos y eliminar</strong> &mdash; transfiere marcadores, resaltados, etiquetas, progreso de lectura y carpeta a la copia que se conserva antes de eliminar</li>
+    <li>Activa <strong>"Mover la copia conservada a la carpeta y estado oculto de la copia eliminada"</strong> para que la copia conservada ocupe el lugar de la eliminada en tu biblioteca. Esto se aplica cuando se conserva la copia más reciente. Si se conserva una copia más antigua, se queda en su carpeta y mantiene su estado oculto, salvo que actives el mismo interruptor dentro de su grupo</li>
   </ul>
+</div>
+
+<div class="card" id="fix-garbled">
+  <h3><span class="icon icon-teal">&#x1F524;</span> Corregir texto ilegible</h3>
+  <p>Algunos libros llegan con nombres que muestran caracteres extraños, como &laquo;â€™&raquo; en lugar de &laquo;&rsquo;&raquo;. Ve a <strong>Ajustes &gt; Biblioteca &gt; Mantenimiento de la biblioteca</strong> y elige <kbd>Corregir texto ilegible</kbd> para ver todos los títulos, autores, series y etiquetas que parecen dañados. Cada fila muestra el texto tal como está y cómo quedará una vez corregido. Marca las filas que quieras y pulsa <kbd>Corregir selección</kbd>. Las filas marcadas como editadas antes se cambiaron a mano o con una IA; <kbd>Seleccionar todo</kbd> las deja fuera, así que márcalas tú una a una.</p>
+</div>
+
+<div class="card" id="all-series">
+  <h3><span class="icon icon-purple">&#x1F4DA;</span> Todas las series</h3>
+  <p>En <kbd>Todas las series</kbd>, cambia a <kbd>Un libro</kbd> arriba para ver solo las series que tienen un único libro &mdash; a menudo una errata. Cuando el nombre de una serie se parece al de otra, su fila lo indica y ofrece <kbd>Mover</kbd>, que pasa sus libros a esa serie con un toque.</p>
+  <p>Pulsa <kbd>Seleccionar</kbd> para elegir varias series, o <kbd>Seleccionar todo</kbd>, y luego elige <kbd>Eliminar serie</kbd> o <kbd>Mover a serie…</kbd>. Eliminar una serie solo quita el nombre de la serie de sus libros; los libros siguen en tu biblioteca.</p>
+</div>
+
+<div class="card" id="slide-select">
+  <h3><span class="icon icon-orange">&#x1F446;</span> Seleccionar deslizando</h3>
+  <p>En el modo de selección, desliza un dedo de lado sobre los libros para seleccionarlos todos a la vez, como en Fotos, y sigue hacia arriba o hacia abajo para incluir más filas. Cerca del borde superior o inferior de la pantalla, la lista se desplaza sola. Empieza en un libro ya seleccionado para deseleccionar en su lugar. Un gesto que empieza recto hacia arriba o hacia abajo sigue desplazando la lista.</p>
+</div>
+
+<div class="card" id="scroll-handle">
+  <h3><span class="icon icon-blue">&#x2195;</span> Listas largas</h3>
+  <p>En una lista larga de la biblioteca (más de 50 elementos, contando carpetas y series), aparece un tirador junto a la barra de desplazamiento al desplazarte. Arrástralo para recorrer rápido toda la lista; una burbuja a su lado muestra dónde estás según el orden actual. Desaparece poco después de que dejes de desplazarte.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Volver arriba</a>
@@ -256,6 +320,7 @@
     <li><strong>Diseño fijo</strong> &mdash; los cómics, libros ilustrados y otros EPUB paginados se abren en un lector diseñado para ellos. Consulta <a href="#fixed-layout">Libros de diseño fijo</a>.</li>
     <li><strong>Búsqueda en el libro</strong><span class="badge badge-premium">Premium</span> &mdash; busca cualquier palabra o frase en todo el libro. Consulta <a href="#in-book-search">Búsqueda en el libro</a>.</li>
     <li><strong>Galería de imágenes</strong><span class="badge badge-premium">Premium</span> &mdash; explora todas las imágenes del EPUB desde su página de detalles. Consulta <a href="#image-gallery">Galería de imágenes</a>.</li>
+    <li><strong>Imágenes de la web</strong> &mdash; un libro no puede cargar imágenes, fuentes ni estilos desde internet. Todo lo que está dentro del libro se sigue mostrando.</li>
   </ul>
   <div class="tip"><strong>Consejo:</strong> Ajusta el tamaño de fuente, el interlineado y los colores del tema en <kbd>Ajustes</kbd> &rarr; <kbd>Preferencias de lectura</kbd> &rarr; <kbd>Libros</kbd>.</div>
 </div>
@@ -268,6 +333,16 @@
 <div class="card">
   <h3><span class="icon icon-gray">&#x1F4DD;</span> TXT y RTF</h3>
   <p>Los archivos de texto plano y RTF se abren en un lector de texto sencillo con formato ajustable.</p>
+</div>
+
+<div class="card" id="next-in-series">
+  <h3><span class="icon icon-purple">&#x23ED;</span> Siguiente en la serie</h3>
+  <p>Cuando llegas a la última página de un libro o cómic que forma parte de una serie, un botón <kbd>Siguiente en la serie</kbd> muestra el título del siguiente volumen. Púlsalo para cerrar este y abrir el siguiente.</p>
+</div>
+
+<div class="card" id="links">
+  <h3><span class="icon icon-blue">&#x1F517;</span> Enlaces en los libros</h3>
+  <p>Pulsar un enlace en un libro solo sigue el enlace &mdash; no pasa también la página ni muestra las barras de herramientas. Un enlace a un sitio web o a una dirección de correo pregunta antes de salir de la app. Mantén pulsado un enlace para <kbd>Abrir en el navegador</kbd> y <kbd>Copiar enlace</kbd>, o <kbd>Abrir en Mail</kbd> si es una dirección de correo.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Volver arriba</a>
@@ -559,6 +634,11 @@
   <div class="tip"><strong>Consejo:</strong> Activa <kbd>Audio en segundo plano</kbd><span class="badge badge-premium">Premium</span> en los ajustes de texto a voz para mantener la reproducción cuando la app está en segundo plano, incluso sin CarPlay.</div>
 </div>
 
+<div class="card" id="tts-resume">
+  <h3><span class="icon icon-teal">&#x23EF;</span> Reanudar tras interrupciones</h3>
+  <p>Si un aviso de navegación del coche pausa la lectura en voz alta y no continúa por sí sola, la app la reanuda unos segundos después, cuando no suena nada más. Elige cuánto espera (hasta 30 segundos), o desactívalo, con <kbd>Reanudar tras interrupciones</kbd> en <kbd>Ajustes</kbd> &rarr; <kbd>Preferencias de lectura</kbd> &rarr; <kbd>Conversión de texto a voz</kbd>. La lectura sigue en pausa si la pausaste tú o si se apagó el coche.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Volver arriba</a>
 
 <!-- AI UPSCALING -->
@@ -617,6 +697,20 @@
   </ul>
 </div>
 
+<div class="card" id="hidden-pin">
+  <h3><span class="icon icon-indigo">&#x1F522;</span> Bloquear los libros ocultos con un PIN</h3>
+  <p>En el modo oculto, ve a <kbd>Ajustes</kbd> &rarr; <kbd>Modo oculto</kbd> y cambia <kbd>Desbloquear con</kbd> a <kbd>Solo PIN</kbd>. Elige un PIN de 4 a 8 dígitos e introdúcelo dos veces. Un PIN de 6 o más dígitos es más seguro.</p>
+  <ul>
+    <li>Solo tu PIN abre el modo oculto. Ni Face ID ni el código de tu dispositivo pueden abrirlo.</li>
+    <li>La app pide tu PIN allí donde pediría Face ID, y <kbd>Requerir Face ID/Touch ID</kbd> pasa a ser <kbd>Requerir PIN</kbd>.</li>
+    <li>Solo puedes activar «Solo PIN» cuando los libros ocultos no se sincronizan y no hay nada oculto en iCloud: desactiva primero <kbd>Sincronizar libros ocultos con iCloud</kbd> y <kbd>Sincronizar estadísticas de lectura ocultas con iCloud</kbd>, y usa <kbd>Mantener solo en este dispositivo</kbd> en cada carpeta oculta que siga en iCloud. Mientras «Solo PIN» esté activado, los libros ocultos se quedan en este dispositivo.</li>
+    <li>Tu PIN nunca se incluye en las copias de seguridad. Si restauras una copia en un dispositivo nuevo, tus libros ocultos vuelven bloqueados y solo se pueden eliminar con <kbd>¿Has olvidado el PIN?</kbd>.</li>
+    <li>Si tus otros dispositivos sincronizan libros ocultos, esos libros siguen llegando aquí, incluso con «Solo PIN» activado. Podrían abrirse con Face ID o el código de tu dispositivo después de eliminar y reinstalar la app, o después de usar <kbd>¿Has olvidado el PIN?</kbd>.</li>
+    <li>Si hay libros o carpetas ocultos de tus otros dispositivos aquí cuando usas <kbd>¿Has olvidado el PIN?</kbd>, tu PIN sigue activado. Elimínalos en el otro dispositivo y vuelve a intentarlo.</li>
+  </ul>
+  <div class="tip"><strong>Advertencia:</strong> Un PIN olvidado no se puede restablecer ni recuperar, ni siquiera con el código de tu dispositivo. En la pantalla del PIN, <kbd>¿Has olvidado el PIN?</kbd> solo puede eliminar todos los libros ocultos de este dispositivo. Los libros de tus otros dispositivos y de iCloud no se ven afectados.</div>
+</div>
+
 <div class="card">
   <h3><span class="icon icon-green">&#x21A9;</span> Mostrar libros</h3>
   <p>En el modo oculto, abre los detalles de un libro oculto y elige <kbd>Mostrar libro</kbd>, o usa el modo de selección para mostrar varios a la vez.</p>
@@ -643,6 +737,17 @@
   <div class="tip"><strong>Advertencia:</strong> Esto no se puede deshacer. Los dispositivos que estén sin conexión en ese momento conservarán sus copias locales hasta la próxima sincronización.</div>
 </div>
 
+<div class="card" id="hidden-folders">
+  <h3><span class="icon icon-indigo">&#x1F4C1;</span> Ocultar carpetas</h3>
+  <p>Mantén pulsada una carpeta y elige <kbd>Ocultar carpeta</kbd> para ocultarla junto con todos los libros y carpetas que contiene. Los libros y carpetas que añadas después a una carpeta oculta, o que muevas a ella, también quedan ocultos.</p>
+  <ul>
+    <li>Con <kbd>Sincronizar libros ocultos con iCloud</kbd> desactivado, una carpeta oculta y sus libros se quedan solo en este dispositivo. Con él activado, la carpeta se sincroniza y sigue oculta en todos tus dispositivos.</li>
+    <li>En el modo oculto, mientras <kbd>Sincronizar libros ocultos con iCloud</kbd> está desactivado, una carpeta oculta que sigue en iCloud ofrece <kbd>Mantener solo en este dispositivo</kbd>, que la quita de tus otros dispositivos y la conserva aquí.</li>
+    <li>Para mostrarla, en el modo oculto mantén pulsada la carpeta y elige <kbd>Mostrar carpeta</kbd>, luego <kbd>Mostrar todo</kbd> para mostrar también sus libros, o <kbd>Mostrar solo la carpeta</kbd> para mantener sus libros ocultos. Una carpeta dentro de otra carpeta oculta no se puede mostrar por sí sola: muestra la carpeta exterior o muévela fuera primero.</li>
+    <li><kbd>Eliminar libros ocultos permanentemente</kbd> también elimina las carpetas ocultas.</li>
+  </ul>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Volver arriba</a>
 
 <!-- BOOKMARKS, HIGHLIGHTS, TAGS -->
@@ -662,6 +767,11 @@
 <div class="card">
   <h3><span class="icon icon-teal">&#x1F3F7;</span> Etiquetas</h3>
   <p>Añade etiquetas a cualquier libro desde su página de detalles. Las etiquetas se pueden buscar y usar como filtros en la biblioteca. Gestiona todas las etiquetas desde <kbd>Ajustes</kbd> &rarr; <kbd>Etiquetas</kbd>.</p>
+</div>
+
+<div class="card" id="merge-tags">
+  <h3><span class="icon icon-teal">&#x1F517;</span> Combinar etiquetas</h3>
+  <p>Una etiqueta nueva que solo se diferencia de una existente en mayúsculas o espacios adopta la forma existente. Las etiquetas que ya tienes y se diferencian así siguen separadas hasta que las combines. En <kbd>Ajustes</kbd> &rarr; <kbd>Etiquetas</kbd>, la lista <kbd>Etiquetas parecidas</kbd> muestra etiquetas que solo se diferencian en mayúsculas o espacios, cada una con un botón que las combina bajo la forma usada en más libros. Para combinar cualquier etiqueta, pulsa <kbd>Seleccionar</kbd>, elige dos o más, pulsa <kbd>Combinar etiquetas</kbd> y elige el nombre que quieres conservar. Cada libro con alguna de esas etiquetas pasa a llevar la que conservaste.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Volver arriba</a>
@@ -776,6 +886,11 @@
   <p>Elige el tamaño máximo de archivo para descargas automáticas. Los libros más grandes permanecen en la nube hasta que los abras. Ajusta el límite en los ajustes de iCloud.</p>
 </div>
 
+<div class="card" id="icloud-deleted">
+  <h3><span class="icon icon-red">&#x1F5D1;</span> Libros eliminados</h3>
+  <p>Con la sincronización de iCloud activada, la copia de iCloud Drive de un libro que eliminas también se borra, unos 30 días después, desde el dispositivo en el que lo eliminaste, una vez sincronizada la eliminación. Los libros eliminados con una versión anterior de la app no están incluidos.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Volver arriba</a>
 
 <!-- STATS -->
@@ -791,6 +906,12 @@
     <li>Desglose de actividad por libro.</li>
   </ul>
   <div class="tip"><strong>Nota:</strong> Las estadísticas respetan el modo oculto &mdash; cuando el modo oculto está desactivado, las estadísticas de los libros ocultos se excluyen.</div>
+</div>
+
+<div class="card" id="reading-goals">
+  <h3><span class="icon icon-orange">&#x1F3AF;</span> Objetivos de lectura</h3>
+  <p>La sección <strong>Objetivos</strong> de Estadísticas de la biblioteca sigue dos objetivos. Pulsa <kbd>Fijar un objetivo de lectura</kbd> (o <kbd>Editar objetivos</kbd> cuando ya hay uno) y elige <kbd>Minutos al día</kbd>, <kbd>Libros al año</kbd> o ambos; pon uno en Desactivado para dejar de seguirlo. Los minutos de hoy se muestran como un anillo y los libros terminados este año como una barra.</p>
+  <div class="tip"><strong>Nota:</strong> Leer y escuchar cuentan por igual. Los libros ocultos nunca cuentan para un objetivo.</div>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Volver arriba</a>
@@ -818,6 +939,8 @@
     <li>Ve a <kbd>Ajustes</kbd> &rarr; <kbd>Importar libros</kbd> &rarr; <kbd>OPDS</kbd>.</li>
     <li>Pulsa <kbd>Añadir catálogo</kbd> e introduce la URL del feed.</li>
     <li>Navega por las categorías y descarga libros a tu biblioteca.</li>
+    <li>Una lista larga llega página a página: toca <kbd>Cargar más</kbd> al final de la lista para ver la página siguiente.</li>
+    <li>Si un catálogo ofrece otros órdenes o filtros para una lista, toca <kbd>Ordenar y filtrar</kbd> arriba para elegir uno; la opción actual aparece marcada.</li>
   </ol>
 </div>
 
@@ -836,6 +959,24 @@
 <a href="#top" class="back-to-top">&uarr; Volver arriba</a>
 
 <!-- FORMATS -->
+<!-- SIRI & SHORTCUTS -->
+<h2 id="shortcuts">Siri y Atajos</h2>
+<p class="section-desc">Abre tu libro o controla la lectura en voz alta sin tocar la pantalla.</p>
+
+<div class="card" id="siri-actions">
+  <h3><span class="icon icon-indigo">&#x1F399;</span> Acciones</h3>
+  <p>La app añade tres acciones a Siri y a la app Atajos:</p>
+  <ul>
+    <li><kbd>Continuar leyendo</kbd> &mdash; abre el libro que leíste más recientemente, en tu posición.</li>
+    <li><kbd>Pausar lectura en voz alta</kbd> &mdash; pausa el libro que se está leyendo en voz alta, sin abrir la app.</li>
+    <li><kbd>Reanudar lectura en voz alta</kbd> &mdash; sigue leyendo en voz alta donde se pausó.</li>
+  </ul>
+  <p>Búscalas en la app Atajos para usarlas en tus propios atajos. En inglés también puedes pedírselo a Siri, por ejemplo &laquo;Continue reading in Idyllic&raquo;.</p>
+  <div class="tip"><strong>Libros ocultos:</strong> Estas acciones nunca nombran ni abren un libro oculto. Continuar leyendo omite los libros ocultos y abre el visible más reciente.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Volver arriba</a>
+
 <h2 id="formats">Formatos compatibles</h2>
 
 <div class="card">

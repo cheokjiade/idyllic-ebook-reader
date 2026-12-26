@@ -110,6 +110,7 @@
 <div class="card toc">
   <a href="#importing">책 가져오기</a>
   <a href="#wifi">WiFi 전송</a>
+  <a href="#ai">AI 연결</a>
   <a href="#library">라이브러리 및 정리</a>
   <a href="#shelves">폴더</a>
   <a href="#reading-books">책 읽기</a>
@@ -132,6 +133,7 @@
   <a href="#stats">독서 통계</a>
   <a href="#webdav">WebDAV 및 OPDS</a>
   <a href="#resume">실행 시 이어 읽기</a>
+  <a href="#shortcuts">Siri 및 단축어</a>
   <a href="#formats">지원 형식</a>
 </div>
 
@@ -152,6 +154,11 @@
 <div class="card">
   <h3><span class="icon icon-purple">&#x1F5C2;</span> WebDAV 및 OPDS</h3>
   <p>NAS, Calibre 서버 또는 공개 도서 카탈로그에 연결하여 직접 탐색하고 다운로드하세요. 아래를 참조하세요.</p>
+</div>
+
+<div class="card" id="welcome">
+  <h3><span class="icon icon-orange">&#x1F44B;</span> 처음 실행</h3>
+  <p>설치 후 앱을 처음 열면 짧은 환영 화면이 앱으로 할 수 있는 일을 보여 줍니다. <kbd>다음</kbd>를 탭해 넘기거나, <kbd>건너뛰기</kbd>으로 닫거나, 마지막 페이지에서 <kbd>읽기 시작</kbd>을 탭하세요. 기기마다 한 번만 표시됩니다.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; 맨 위로</a>
@@ -178,6 +185,39 @@
 <a href="#top" class="back-to-top">&uarr; 맨 위로</a>
 
 <!-- LIBRARY -->
+<!-- CONNECT AN AI -->
+<h2 id="ai">AI 연결</h2>
+<p class="section-desc">컴퓨터의 AI 어시스턴트가 WiFi를 통해 라이브러리를 정리하게 할 수 있습니다.<span class="badge badge-premium">실험적</span></p>
+
+<div class="card" id="ai-start">
+  <h3><span class="icon icon-purple">&#x2728;</span> 시작하기</h3>
+  <p>컴퓨터에서 사용하는 AI 어시스턴트가 라이브러리 목록을 보고, 책을 추가하고, 태그와 시리즈를 편집하고, 책을 이동하고, 폴더 이름을 바꾸거나 이동하고, 읽기 위치와 책갈피를 설정할 수 있습니다. 이 기능은 실험적이며 바뀔 수 있습니다.</p>
+  <ol class="steps">
+    <li>기기와 컴퓨터가 같은 WiFi 네트워크에 연결되어 있는지 확인합니다.</li>
+    <li><kbd>설정</kbd> &rarr; <kbd>AI 연결</kbd>(라이브러리의 &hellip; 메뉴에도 있음)로 이동해 <kbd>시작</kbd>을 탭합니다. 처음에는 AI가 할 수 있는 일을 설명하므로, 계속하려면 <kbd>시작</kbd>을 다시 탭합니다.</li>
+    <li>화면에 표시된 문장을 복사하거나 공유해 컴퓨터의 AI에게 전달합니다.</li>
+    <li>AI가 4자리 코드를 보여 주면 기기에서 같은 코드를 승인합니다. 내 AI가 보여 준 코드만 승인하세요.</li>
+  </ol>
+</div>
+
+<div class="card" id="ai-permissions">
+  <h3><span class="icon icon-orange">&#x1F6E1;</span> AI가 할 수 있는 일</h3>
+  <ul>
+    <li>연결되어 있는 동안 책을 읽고 정리하는 것은 항상 허용됩니다. 여기에는 읽기 진행률과 각 책을 마지막으로 연 시간도 포함됩니다.</li>
+    <li><kbd>책 삭제</kbd>는 별도의 스위치로, 직접 켜기 전까지는 꺼져 있습니다. 꺼져 있는 동안 AI는 어떤 책도 삭제하거나 교체할 수 없습니다. 켜져 있으면 AI가 책과 폴더를 삭제하고, 책 파일을 교체하고, 중복된 사본을 병합할 수도 있습니다. 한 번 켜면 직접 끌 때까지 켜진 상태로 유지됩니다.</li>
+    <li><kbd>숨긴 책 보기(잠길 때까지)</kbd>도 별도의 스위치로, 마찬가지로 직접 켜기 전까지는 꺼져 있습니다. 세션을 시작한 뒤에, 숨김 모드에서만 표시되며, 숨긴 책이 잠기면 저절로 꺼집니다.</li>
+  </ul>
+  <p>AI 도구는 실수를 하며, 제목이나 설명처럼 책 안의 텍스트가 AI를 조종하려 할 수도 있습니다. AI가 무엇을 바꿨는지 확인하세요.</p>
+</div>
+
+<div class="card" id="ai-ending">
+  <h3><span class="icon icon-red">&#x23F1;</span> 접근이 끝나는 시점</h3>
+  <p>AI가 작업하는 동안 다른 화면에 <kbd>AI 연결됨</kbd> 막대가 표시됩니다. 접근은 앱을 나가거나, 30분 동안 변경이 없거나, 2시간이 지나거나, 기기가 WiFi 네트워크를 벗어나거나 바꾸면 끝납니다. 끝나기 전 마지막 2분 동안 <kbd>계속하기</kbd>를 탭하면 시간을 더 줄 수 있습니다. 언제든지 <kbd>정지</kbd>을 탭해 끝내거나, AI 옆의 <kbd>연결 해제</kbd>를 탭해 그 AI만 제거할 수 있습니다.</p>
+  <div class="tip"><strong>경고:</strong> WiFi로 오가는 내용은 암호화되지 않으므로 같은 네트워크의 다른 사람이 볼 수 있습니다. AI 연결는 신뢰할 수 있는 네트워크에서만 사용하세요.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; 맨 위로</a>
+
 <h2 id="library">라이브러리 및 정리</h2>
 <p class="section-desc">책을 검색하고, 정렬하고, 정리하세요.</p>
 
@@ -212,12 +252,36 @@
   <h3><span class="icon icon-orange">&#x1F4CB;</span> 중복 항목 정리</h3>
   <p>제목, 저자, 형식이 같은 책을 찾으려면 <strong>설정 &gt; 라이브러리 &gt; 라이브러리 유지 관리 &gt; 중복 항목 정리</strong>로 이동하세요. 각 중복 그룹에 대해:</p>
   <ul>
-    <li><strong>최신 버전</strong>에는 녹색 KEEP 배지가 표시됩니다</li>
-    <li>체크박스로 이전 사본을 선택하세요 (또는 <strong>모두 선택</strong>)</li>
-    <li><strong>삭제</strong> &mdash; 선택한 이전 사본을 제거합니다</li>
-    <li><strong>데이터 복사 후 삭제</strong> &mdash; 삭제하기 전에 책갈피, 하이라이트, 태그, 읽기 진행도, 폴더 배정을 최신 버전으로 옮깁니다</li>
-    <li><strong>"새 책을 기존 책의 폴더와 숨김 상태로 이동"</strong>을 활성화하면 새 버전을 라이브러리의 동일한 위치에 유지할 수 있습니다</li>
+    <li><strong>유사한 제목 일치 (문장 부호, [English] 같은 태그 및 만화 형식 무시)</strong>을(를) 켜면 [English]나 (Digital) 같은 릴리스 태그만 다른 제목과 CBZ, CBR, CB7로 저장된 같은 만화도 함께 묶입니다. 같은 책의 EPUB과 PDF는 절대 묶이지 않습니다</li>
+    <li>각 사본에 형식, 크기, 폴더, 추가 날짜가 표시됩니다</li>
+    <li>가장 많이 읽은 사본에 녹색 KEEP 배지가 표시되며, 읽은 사본이 없으면 최신 사본에 표시됩니다</li>
+    <li>다른 사본을 보관하려면 해당 사본을 오른쪽으로 쓸어넘기거나 길게 누른 후 <strong>이 사본 보관</strong>을(를) 선택하세요</li>
+    <li>체크박스로 나머지 사본을 선택하세요(또는 <strong>모두 선택</strong>)</li>
+    <li><strong>삭제</strong> &mdash; 선택한 사본을 제거합니다</li>
+    <li><strong>데이터 복사 후 삭제</strong> &mdash; 삭제하기 전에 책갈피, 하이라이트, 태그, 읽기 진행 상황, 폴더 지정을 보관할 사본으로 옮깁니다</li>
+    <li><strong>"보관할 사본을 삭제할 사본의 폴더와 숨김 상태로 이동"</strong>을(를) 켜면 보관할 사본이 라이브러리에서 삭제할 사본의 자리를 대신합니다. 이는 최신 사본을 보관할 때 적용됩니다. 이전 사본을 보관하면 해당 그룹 안의 같은 스위치를 켜지 않는 한 자기 폴더와 숨김 상태를 그대로 유지합니다</li>
   </ul>
+</div>
+
+<div class="card" id="fix-garbled">
+  <h3><span class="icon icon-teal">&#x1F524;</span> 깨진 글자 고치기</h3>
+  <p>어떤 책은 이름에 &lsquo;&rsquo;&rsquo; 대신 &lsquo;â€™&rsquo; 같은 이상한 문자가 표시된 채로 들어옵니다. <strong>설정 &gt; 라이브러리 &gt; 라이브러리 유지 관리</strong>에서 <kbd>깨진 글자 고치기</kbd>를 선택하면 깨져 보이는 모든 제목, 저자, 시리즈, 태그가 표시됩니다. 각 행에는 지금의 텍스트와 고친 뒤의 텍스트가 나옵니다. 원하는 행을 체크한 뒤 <kbd>선택 항목 고치기</kbd>를 탭하세요. 이전에 편집됨으로 표시된 행은 직접 또는 AI가 바꾼 것입니다. <kbd>전체 선택</kbd>은 이런 행을 빼므로 하나씩 직접 체크하세요.</p>
+</div>
+
+<div class="card" id="all-series">
+  <h3><span class="icon icon-purple">&#x1F4DA;</span> 모든 시리즈</h3>
+  <p><kbd>모든 시리즈</kbd>에서 위쪽을 <kbd>책 1권</kbd>으로 바꾸면 책이 한 권뿐인 시리즈만 표시됩니다. 대개 철자 실수입니다. 시리즈 이름이 다른 시리즈와 비슷하면 해당 행에 알려 주고 <kbd>이동</kbd>을 제안하며, 탭 한 번으로 그 책을 해당 시리즈로 옮깁니다.</p>
+  <p><kbd>선택</kbd>을 탭해 여러 시리즈를 고르거나 <kbd>전체 선택</kbd>을 탭한 다음 <kbd>시리즈 삭제</kbd> 또는 <kbd>시리즈로 이동…</kbd>를 선택합니다. 시리즈를 삭제하면 책에서 시리즈 이름만 빠지고, 책은 라이브러리에 그대로 남습니다.</p>
+</div>
+
+<div class="card" id="slide-select">
+  <h3><span class="icon icon-orange">&#x1F446;</span> 밀어서 선택</h3>
+  <p>선택 모드에서 손가락으로 책 위를 옆으로 밀면, 사진 앱처럼 한 번에 모두 선택됩니다. 이어서 위나 아래로 계속 밀면 더 많은 줄을 포함할 수 있습니다. 화면 위나 아래 가장자리 근처에서는 목록이 저절로 스크롤됩니다. 이미 선택된 책에서 시작하면 대신 선택이 해제됩니다. 곧바로 위나 아래로 시작한 밀기는 여전히 목록을 스크롤합니다.</p>
+</div>
+
+<div class="card" id="scroll-handle">
+  <h3><span class="icon icon-blue">&#x2195;</span> 긴 목록</h3>
+  <p>라이브러리 목록이 길면(폴더와 시리즈를 포함해 50개 초과) 스크롤할 때 스크롤 막대 옆에 손잡이가 나타납니다. 손잡이를 드래그하면 목록 전체를 빠르게 이동할 수 있고, 옆의 말풍선이 현재 정렬에서의 위치를 보여 줍니다. 스크롤을 멈추고 잠시 뒤에 사라집니다.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; 맨 위로</a>
@@ -256,6 +320,7 @@
     <li><strong>고정 레이아웃</strong> &mdash; 만화, 그림책 등 페이지 단위로 구성된 EPUB은 전용으로 만들어진 리더에서 열립니다. 자세한 내용은 <a href="#fixed-layout">고정 레이아웃 책</a>을 참고하세요.</li>
     <li><strong>책 내 검색</strong><span class="badge badge-premium">Premium</span> &mdash; 책 전체에서 원하는 단어나 문구를 검색하세요. 자세한 내용은 <a href="#in-book-search">책 내 검색</a>을 참고하세요.</li>
     <li><strong>이미지 갤러리</strong><span class="badge badge-premium">Premium</span> &mdash; 책의 상세 페이지에서 EPUB의 모든 이미지를 둘러보세요. 자세한 내용은 <a href="#image-gallery">이미지 갤러리</a>를 참고하세요.</li>
+    <li><strong>웹의 그림</strong> &mdash; 책은 인터넷에서 그림, 글꼴, 스타일을 불러올 수 없습니다. 책 안에 들어 있는 것은 그대로 표시됩니다.</li>
   </ul>
   <div class="tip"><strong>팁:</strong> <kbd>설정</kbd> &rarr; <kbd>읽기 환경설정</kbd> &rarr; <kbd>책</kbd>에서 글꼴 크기, 줄 간격, 테마 색상을 조정하세요.</div>
 </div>
@@ -268,6 +333,16 @@
 <div class="card">
   <h3><span class="icon icon-gray">&#x1F4DD;</span> TXT 및 RTF</h3>
   <p>일반 텍스트 및 RTF 파일은 서식을 조정할 수 있는 간단한 텍스트 리더에서 열립니다.</p>
+</div>
+
+<div class="card" id="next-in-series">
+  <h3><span class="icon icon-purple">&#x23ED;</span> 시리즈의 다음</h3>
+  <p>시리즈에 속한 책이나 만화의 마지막 페이지에 이르면 <kbd>시리즈의 다음</kbd> 버튼에 다음 권의 제목이 표시됩니다. 탭하면 지금 권을 닫고 다음 권을 엽니다.</p>
+</div>
+
+<div class="card" id="links">
+  <h3><span class="icon icon-blue">&#x1F517;</span> 책 속 링크</h3>
+  <p>책 속 링크를 탭하면 링크만 따라가며, 페이지가 넘어가거나 도구 막대가 나타나지 않습니다. 웹사이트나 이메일 주소로 가는 링크는 앱을 떠나기 전에 묻습니다. 링크를 길게 누르면 <kbd>브라우저에서 열기</kbd>와 <kbd>링크 복사</kbd>가, 이메일 주소라면 <kbd>Mail에서 열기</kbd>가 나옵니다.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; 맨 위로</a>
@@ -559,6 +634,11 @@
   <div class="tip"><strong>팁:</strong> TTS 설정에서 <kbd>백그라운드 오디오</kbd><span class="badge badge-premium">Premium</span>를 활성화하면 CarPlay 없이도 앱이 백그라운드에 있을 때 재생을 계속할 수 있습니다.</div>
 </div>
 
+<div class="card" id="tts-resume">
+  <h3><span class="icon icon-teal">&#x23EF;</span> 중단 후 재개</h3>
+  <p>자동차 내비게이션 안내 때문에 소리 내어 읽기가 일시정지되고 저절로 이어지지 않으면, 다른 소리가 재생되지 않을 때 앱이 몇 초 뒤에 다시 시작합니다. 기다리는 시간(최대 30초)을 고르거나 끄려면 <kbd>설정</kbd> &rarr; <kbd>읽기 환경설정</kbd> &rarr; <kbd>텍스트 음성 변환</kbd>의 <kbd>중단 후 재개</kbd>를 사용하세요. 직접 일시정지했거나 차 시동을 끈 경우에는 일시정지된 상태로 남습니다.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; 맨 위로</a>
 
 <!-- AI UPSCALING -->
@@ -617,6 +697,20 @@
   </ul>
 </div>
 
+<div class="card" id="hidden-pin">
+  <h3><span class="icon icon-indigo">&#x1F522;</span> 숨겨진 책을 PIN으로 잠그기</h3>
+  <p>숨김 모드에서 <kbd>설정</kbd> &rarr; <kbd>숨김 모드</kbd>로 이동하여 <kbd>잠금 해제 방법</kbd>을 <kbd>PIN만 사용</kbd>으로 설정하세요. 4~8자리 PIN을 정하고 두 번 입력합니다. 6자리 이상의 PIN이 더 안전합니다.</p>
+  <ul>
+    <li>숨김 모드는 PIN으로만 열 수 있습니다. Face ID나 기기 암호로는 열 수 없습니다.</li>
+    <li>앱은 Face ID를 요청하던 모든 곳에서 PIN을 요청하며, <kbd>Face ID/Touch ID 요구</kbd>는 <kbd>PIN 요구</kbd>로 바뀝니다.</li>
+    <li>'PIN만 사용'은 숨겨진 책이 동기화되지 않고 iCloud에 숨긴 항목이 하나도 없을 때만 켤 수 있습니다. 먼저 <kbd>숨겨진 책을 iCloud와 동기화</kbd>와 <kbd>숨긴 독서 통계를 iCloud에 동기화</kbd>를 끄고, 아직 iCloud에 있는 숨긴 폴더마다 <kbd>이 기기에만 보관</kbd>을 사용하세요. 'PIN만 사용'이 켜져 있는 동안 숨겨진 책은 이 기기에만 있습니다.</li>
+    <li>PIN은 백업되지 않습니다. 새 기기에 백업을 복원하면 숨겨진 책은 잠긴 채로 돌아오며, <kbd>PIN을 잊으셨나요?</kbd>로만 삭제할 수 있습니다.</li>
+    <li>다른 기기가 숨겨진 책을 동기화하면 'PIN만 사용'이 켜져 있어도 그 책이 이곳으로 옵니다. 앱을 삭제하고 다시 설치한 후나 <kbd>PIN을 잊으셨나요?</kbd>를 사용한 후에는 그 책을 Face ID나 기기 암호로 열 수 있습니다.</li>
+    <li><kbd>PIN을 잊으셨나요?</kbd>를 사용할 때 다른 기기의 숨겨진 책이나 폴더가 여기에 있으면 PIN은 계속 켜져 있습니다. 다른 기기에서 제거한 후 다시 시도하세요.</li>
+  </ul>
+  <div class="tip"><strong>경고:</strong> 잊어버린 PIN은 재설정하거나 복구할 수 없으며, 기기 암호로도 마찬가지입니다. PIN 화면의 <kbd>PIN을 잊으셨나요?</kbd>로는 이 기기의 숨겨진 책을 모두 삭제하는 것만 할 수 있습니다. 다른 기기와 iCloud의 책은 영향을 받지 않습니다.</div>
+</div>
+
 <div class="card">
   <h3><span class="icon icon-green">&#x21A9;</span> 책 숨기기 해제</h3>
   <p>숨김 모드에서 숨겨진 책의 상세 페이지를 열고 <kbd>책 숨기기 해제</kbd>를 선택하거나, 선택 모드를 사용하여 대량으로 숨기기 해제하세요.</p>
@@ -643,6 +737,17 @@
   <div class="tip"><strong>경고:</strong> 이 작업은 되돌릴 수 없습니다. 그 시점에 오프라인 상태인 기기는 다음 동기화 전까지 로컬 사본을 유지합니다.</div>
 </div>
 
+<div class="card" id="hidden-folders">
+  <h3><span class="icon icon-indigo">&#x1F4C1;</span> 폴더 숨기기</h3>
+  <p>폴더를 길게 누르고 <kbd>폴더 숨기기</kbd>를 선택하면 안에 있는 모든 책과 폴더와 함께 숨겨집니다. 나중에 숨긴 폴더에 추가하거나 옮겨 넣은 책과 폴더도 숨겨집니다.</p>
+  <ul>
+    <li><kbd>숨겨진 책을 iCloud와 동기화</kbd>가 꺼져 있으면 숨긴 폴더와 그 책은 이 기기에만 남습니다. 켜져 있으면 폴더가 동기화되고 모든 기기에서 숨겨진 상태로 유지됩니다.</li>
+    <li>숨김 모드에서 <kbd>숨겨진 책을 iCloud와 동기화</kbd>가 꺼져 있으면, 아직 iCloud에 있는 숨긴 폴더에 <kbd>이 기기에만 보관</kbd>가 표시되며, 이를 선택하면 다른 기기에서는 제거되고 이 기기에는 남습니다.</li>
+    <li>다시 표시하려면 숨김 모드에서 폴더를 길게 누르고 <kbd>폴더 숨김 해제</kbd>를 선택한 다음, 책도 표시하려면 <kbd>모두 숨김 해제</kbd>, 책은 숨긴 채로 두려면 <kbd>폴더만 숨김 해제</kbd>를 선택합니다. 다른 숨긴 폴더 안에 있는 폴더는 따로 숨김 해제할 수 없습니다. 바깥 폴더를 숨김 해제하거나 먼저 밖으로 옮기세요.</li>
+    <li><kbd>숨겨진 책 영구 삭제</kbd>는 숨긴 폴더도 삭제합니다.</li>
+  </ul>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; 맨 위로</a>
 
 <!-- BOOKMARKS, HIGHLIGHTS, TAGS -->
@@ -662,6 +767,11 @@
 <div class="card">
   <h3><span class="icon icon-teal">&#x1F3F7;</span> 태그</h3>
   <p>책의 상세 페이지에서 태그를 추가하세요. 태그는 검색 가능하며 라이브러리 필터로 사용할 수 있습니다. 모든 태그는 <kbd>설정</kbd> &rarr; <kbd>태그</kbd>에서 관리하세요.</p>
+</div>
+
+<div class="card" id="merge-tags">
+  <h3><span class="icon icon-teal">&#x1F517;</span> 태그 병합</h3>
+  <p>기존 태그와 대소문자나 공백만 다른 새 태그는 기존 표기를 따릅니다. 이미 있는 태그 중 이렇게 다른 태그는 병합할 때까지 따로 남습니다. <kbd>설정</kbd> &rarr; <kbd>태그</kbd>의 <kbd>비슷한 태그</kbd> 목록에는 대문자나 공백만 다른 태그가 표시되며, 각각의 버튼으로 가장 많은 책에 쓰인 표기로 병합할 수 있습니다. 아무 태그나 병합하려면 <kbd>선택</kbd>을 탭해 두 개 이상 고르고, <kbd>태그 병합</kbd>을 탭한 뒤 남길 이름을 선택합니다. 그 태그 중 하나라도 있던 책에는 남긴 태그가 붙습니다.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; 맨 위로</a>
@@ -776,6 +886,11 @@
   <p>자동 다운로드의 최대 파일 크기를 선택하세요. 더 큰 책은 열 때까지 클라우드에 유지됩니다. iCloud 설정에서 제한을 조정하세요.</p>
 </div>
 
+<div class="card" id="icloud-deleted">
+  <h3><span class="icon icon-red">&#x1F5D1;</span> 삭제한 책</h3>
+  <p>iCloud 동기화가 켜져 있으면, 삭제한 책의 iCloud Drive 사본도 삭제가 동기화된 뒤 약 30일 후에 책을 삭제한 기기가 제거합니다. 이전 버전의 앱에서 삭제한 책은 해당되지 않습니다.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; 맨 위로</a>
 
 <!-- STATS -->
@@ -791,6 +906,12 @@
     <li>책별 활동 내역.</li>
   </ul>
   <div class="tip"><strong>참고:</strong> 통계는 숨김 모드를 따릅니다 &mdash; 숨김 모드가 꺼져 있으면 숨겨진 책의 통계는 포함되지 않습니다.</div>
+</div>
+
+<div class="card" id="reading-goals">
+  <h3><span class="icon icon-orange">&#x1F3AF;</span> 독서 목표</h3>
+  <p>라이브러리 통계의 <strong>목표</strong> 섹션은 두 가지 목표를 추적합니다. <kbd>독서 목표 설정</kbd>(목표를 정한 뒤에는 <kbd>목표 편집</kbd>)을 탭하고 <kbd>하루 독서 시간(분)</kbd>, <kbd>연간 도서</kbd> 또는 둘 다를 선택합니다. 추적을 멈추려면 꺼짐으로 설정하세요. 오늘의 시간은 고리로, 올해 다 읽은 책은 막대로 표시됩니다.</p>
+  <div class="tip"><strong>참고:</strong> 읽기와 듣기 모두 포함됩니다. 숨긴 책은 목표에 포함되지 않습니다.</div>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; 맨 위로</a>
@@ -818,6 +939,8 @@
     <li><kbd>설정</kbd> &rarr; <kbd>책 가져오기</kbd> &rarr; <kbd>OPDS</kbd>로 이동합니다.</li>
     <li><kbd>카탈로그 추가</kbd>를 탭하고 피드 URL을 입력합니다.</li>
     <li>카테고리를 탐색하고 라이브러리에 책을 다운로드합니다.</li>
+    <li>긴 목록은 한 페이지씩 표시됩니다. 목록 끝의 <kbd>더 불러오기</kbd>를 탭하면 다음 페이지를 볼 수 있습니다.</li>
+    <li>카탈로그가 목록의 다른 정렬이나 필터를 제공하면 위쪽의 <kbd>정렬 및 필터</kbd>를 탭해 하나를 고르세요. 현재 선택에는 체크 표시가 있습니다.</li>
   </ol>
 </div>
 
@@ -836,6 +959,24 @@
 <a href="#top" class="back-to-top">&uarr; 맨 위로</a>
 
 <!-- FORMATS -->
+<!-- SIRI & SHORTCUTS -->
+<h2 id="shortcuts">Siri 및 단축어</h2>
+<p class="section-desc">화면을 만지지 않고 책을 열거나 소리 내어 읽기를 제어하세요.</p>
+
+<div class="card" id="siri-actions">
+  <h3><span class="icon icon-indigo">&#x1F399;</span> 동작</h3>
+  <p>앱은 Siri와 단축어 앱에 세 가지 동작을 추가합니다.</p>
+  <ul>
+    <li><kbd>이어 읽기</kbd> &mdash; 가장 최근에 읽은 책을 읽던 위치에서 엽니다.</li>
+    <li><kbd>소리 내어 읽기 일시정지</kbd> &mdash; 앱을 열지 않고 소리 내어 읽는 중인 책을 일시정지합니다.</li>
+    <li><kbd>소리 내어 읽기 재개</kbd> &mdash; 일시정지한 곳에서 소리 내어 읽기를 이어 갑니다.</li>
+  </ul>
+  <p>단축어 앱에서 찾아 나만의 단축어에 사용할 수 있습니다. 영어로는 Siri에게 바로 말할 수도 있습니다. 예: &ldquo;Continue reading in Idyllic&rdquo;.</p>
+  <div class="tip"><strong>숨긴 책:</strong> 이 동작들은 숨긴 책의 이름을 말하거나 숨긴 책을 열지 않습니다. 이어 읽기은 숨긴 책을 건너뛰고 가장 최근의 보이는 책을 엽니다.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; 맨 위로</a>
+
 <h2 id="formats">지원 형식</h2>
 
 <div class="card">

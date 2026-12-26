@@ -110,6 +110,7 @@
 <div class="card toc">
   <a href="#importing">Importing Books</a>
   <a href="#wifi">WiFi Transfer</a>
+  <a href="#ai">Connect an AI</a>
   <a href="#library">Library &amp; Organization</a>
   <a href="#shelves">Folders</a>
   <a href="#reading-books">Reading Books</a>
@@ -132,6 +133,7 @@
   <a href="#stats">Reading Statistics</a>
   <a href="#webdav">WebDAV &amp; OPDS</a>
   <a href="#resume">Resume on Launch</a>
+  <a href="#shortcuts">Siri &amp; Shortcuts</a>
   <a href="#formats">Supported Formats</a>
 </div>
 
@@ -152,6 +154,11 @@
 <div class="card">
   <h3><span class="icon icon-purple">&#x1F5C2;</span> WebDAV &amp; OPDS</h3>
   <p>Connect to a NAS, Calibre server, or public book catalog to browse and download books directly. See below.</p>
+</div>
+
+<div class="card" id="welcome">
+  <h3><span class="icon icon-orange">&#x1F44B;</span> First Launch</h3>
+  <p>The first time you open the app after installing it, a short welcome shows what it can do. Tap <kbd>Next</kbd> to go through it, <kbd>Skip</kbd> to close it, or <kbd>Start Reading</kbd> on the last page. It appears only once on each device.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Back to top</a>
@@ -178,6 +185,39 @@
 <a href="#top" class="back-to-top">&uarr; Back to top</a>
 
 <!-- LIBRARY -->
+<!-- CONNECT AN AI -->
+<h2 id="ai">Connect an AI</h2>
+<p class="section-desc">Let an AI assistant on your computer organize your library over WiFi.<span class="badge badge-premium">Experimental</span></p>
+
+<div class="card" id="ai-start">
+  <h3><span class="icon icon-purple">&#x2728;</span> Getting Started</h3>
+  <p>An AI assistant you use on your computer can list your library, add books, edit tags and series, move books, rename and move folders, and set reading positions and bookmarks. This feature is experimental and may change.</p>
+  <ol class="steps">
+    <li>Make sure your device and your computer are on the same WiFi network.</li>
+    <li>Go to <kbd>Settings</kbd> &rarr; <kbd>Connect an AI</kbd> (it is also in the library&rsquo;s &hellip; menu) and tap <kbd>Start</kbd>. The first time, the app explains what an AI can do; tap <kbd>Start</kbd> again to go on.</li>
+    <li>Copy or share the sentence shown on the screen, and give it to your AI on your computer.</li>
+    <li>When your AI shows you a 4-digit code, approve that code on your device. Only approve a code your AI showed you.</li>
+  </ol>
+</div>
+
+<div class="card" id="ai-permissions">
+  <h3><span class="icon icon-orange">&#x1F6E1;</span> What the AI May Do</h3>
+  <ul>
+    <li>Reading and organizing your books is always allowed while it is connected. That includes your reading progress and when you last opened each book.</li>
+    <li><kbd>Delete books</kbd> is a separate switch, off until you turn it on. While it is off, the AI can&rsquo;t delete or replace any book. With it on, the AI can also delete books and folders, replace a book&rsquo;s file, and merge duplicate copies. Once on, it stays on until you turn it off.</li>
+    <li><kbd>See hidden books (until they lock)</kbd> is another separate switch, also off until you turn it on. It appears once a session has started, and only in hidden mode, and turns itself off when hidden books lock.</li>
+  </ul>
+  <p>AI tools make mistakes, and text inside a book, such as its title or description, can try to steer an AI. Check what it changed.</p>
+</div>
+
+<div class="card" id="ai-ending">
+  <h3><span class="icon icon-red">&#x23F1;</span> When Access Ends</h3>
+  <p>While an AI is working, an <kbd>AI connected</kbd> bar shows on other screens. Access ends when you leave the app, after 30 minutes with no changes, after 2 hours, or when your device leaves or changes its WiFi network. In the last 2 minutes before it ends, tap <kbd>Keep going</kbd> to give it more time. Tap <kbd>Stop</kbd> to end it at any time, or <kbd>Disconnect</kbd> beside one AI to remove only that one.</p>
+  <div class="tip"><strong>Warning:</strong> What travels over WiFi is not encrypted, so others on the same network could see it. Use Connect an AI only on a network you trust.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Back to top</a>
+
 <h2 id="library">Library &amp; Organization</h2>
 <p class="section-desc">Find, sort, and organize your books.</p>
 
@@ -210,14 +250,37 @@
 
 <div class="card">
   <h3><span class="icon icon-orange">&#x1F4CB;</span> Clean Duplicates</h3>
-  <p>Go to <strong>Settings &gt; Library &gt; Library Maintenance &gt; Clean Duplicates</strong> to find books with the same title, author, and format. For each duplicate group:</p>
+  <p>Go to <strong>Settings &gt; Library &gt; Library Maintenance &gt; Clean Duplicates</strong> to find books with the same title, author, and format. Switch on <strong>Match similar titles</strong> to also group titles that differ only in punctuation or a release tag such as [English] or (Digital), and the same comic saved as CBZ, CBR or CB7. An EPUB and a PDF of the same book are never grouped. For each duplicate group:</p>
   <ul>
-    <li>The <strong>newest version</strong> is marked with a green KEEP badge</li>
-    <li>Select older copies using checkboxes (or <strong>Select All</strong>)</li>
-    <li><strong>Delete</strong> &mdash; removes the selected older copies</li>
-    <li><strong>Copy Data &amp; Delete</strong> &mdash; transfers bookmarks, highlights, tags, reading progress, and folder assignment to the newest version before deleting</li>
-    <li>Enable <strong>"Move new book to old book's folder &amp; hidden status"</strong> to keep the new version in the same library location</li>
+    <li>Each copy shows its format, size, folder and date added</li>
+    <li>The copy you have read furthest is marked with a green KEEP badge; if none has been read, the newest is</li>
+    <li>To keep a different copy, swipe right on it (or touch and hold it) and choose <strong>Keep This Copy</strong></li>
+    <li>Select the other copies using checkboxes (or <strong>Select All</strong>)</li>
+    <li><strong>Delete</strong> &mdash; removes the selected copies</li>
+    <li><strong>Copy Data &amp; Delete</strong> &mdash; transfers bookmarks, highlights, tags, reading progress, and folder assignment to the kept copy before deleting</li>
+    <li>Enable <strong>"Move the kept copy to the deleted copy's folder &amp; hidden status"</strong> so the kept copy takes the deleted copy's place in your library. This applies when the newest copy is kept. When an older copy is kept (one you have been reading, or one you chose), it stays in its own folder and keeps its own hidden status unless you turn on the same switch inside its group</li>
   </ul>
+</div>
+
+<div class="card" id="fix-garbled">
+  <h3><span class="icon icon-teal">&#x1F524;</span> Fix Garbled Text</h3>
+  <p>Some books arrive with names that show stray characters, such as &ldquo;â€™&rdquo; where &ldquo;&rsquo;&rdquo; should be. Go to <strong>Settings &gt; Library &gt; Library Maintenance</strong> and choose <kbd>Fix Garbled Text</kbd> to list every title, author, series and tag that looks garbled. Each row shows the text as it is now and as it will read once fixed. Tick the rows you want, then tap <kbd>Fix Selected</kbd>. Rows marked as edited earlier were changed by hand or by an AI; <kbd>Select All</kbd> leaves them out, so tick each one yourself.</p>
+</div>
+
+<div class="card" id="all-series">
+  <h3><span class="icon icon-purple">&#x1F4DA;</span> All Series</h3>
+  <p>In <kbd>All Series</kbd>, switch to <kbd>One Book</kbd> at the top to list only series that have a single book &mdash; often a spelling slip. When a series name looks like another series, its row says so and offers <kbd>Move</kbd>, which puts its books into that series in one tap.</p>
+  <p>Tap <kbd>Select</kbd> to pick several series, or <kbd>Select All</kbd>, then choose <kbd>Delete Series</kbd> or <kbd>Move to Series…</kbd>. Deleting a series only removes the series name from its books; the books stay in your library.</p>
+</div>
+
+<div class="card" id="slide-select">
+  <h3><span class="icon icon-orange">&#x1F446;</span> Slide to Select</h3>
+  <p>In selection mode, slide a finger sideways across books to select them all at once, as in Photos, then keep going up or down to take in more rows. Near the top or bottom of the screen the list scrolls by itself. Start on a book that is already selected to clear books instead. A swipe that starts straight up or down still scrolls the list.</p>
+</div>
+
+<div class="card" id="scroll-handle">
+  <h3><span class="icon icon-blue">&#x2195;</span> Long Lists</h3>
+  <p>In a long library list (more than 50 items, counting folders and series), a handle appears beside the scroll bar as you scroll. Drag it to move through the whole list quickly; a bubble beside it shows where you are under the current sort order. It fades away shortly after you stop scrolling.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Back to top</a>
@@ -256,6 +319,7 @@
     <li><strong>Fixed Layout</strong> &mdash; comics, picture books, and other page-by-page EPUBs open in a reader built for them. See <a href="#fixed-layout">Fixed-Layout Books</a>.</li>
     <li><strong>In-Book Search</strong><span class="badge badge-premium">Premium</span> &mdash; search the whole book for any word or phrase. See <a href="#in-book-search">In-Book Search</a>.</li>
     <li><strong>Image Gallery</strong><span class="badge badge-premium">Premium</span> &mdash; browse every image in the EPUB from its detail page. See <a href="#image-gallery">Image Gallery</a>.</li>
+    <li><strong>Pictures from the Web</strong> &mdash; a book cannot load pictures, fonts or styles from the internet. Anything kept inside the book still shows.</li>
   </ul>
   <div class="tip"><strong>Tip:</strong> Adjust font size, line spacing, and theme colors in <kbd>Settings</kbd> &rarr; <kbd>Reading Preferences</kbd> &rarr; <kbd>Books</kbd>.</div>
 </div>
@@ -268,6 +332,16 @@
 <div class="card">
   <h3><span class="icon icon-gray">&#x1F4DD;</span> TXT &amp; RTF</h3>
   <p>Plain text and rich text (RTF) files open in a simple text reader with adjustable formatting.</p>
+</div>
+
+<div class="card" id="next-in-series">
+  <h3><span class="icon icon-purple">&#x23ED;</span> Next in Series</h3>
+  <p>When you reach the last page of a book or comic that belongs to a series, a <kbd>Next in Series</kbd> button shows the title of the next volume. Tap it to close this one and open the next.</p>
+</div>
+
+<div class="card" id="links">
+  <h3><span class="icon icon-blue">&#x1F517;</span> Links in Books</h3>
+  <p>Tapping a link in a book only follows the link &mdash; it doesn&rsquo;t also turn the page or show the toolbars. A link to a website or an email address asks before it leaves the app. Long-press a link for <kbd>Open in Browser</kbd> and <kbd>Copy Link</kbd>, or <kbd>Open in Mail</kbd> for an email address.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Back to top</a>
@@ -559,6 +633,11 @@
   <div class="tip"><strong>Tip:</strong> Enable <kbd>Background Audio</kbd><span class="badge badge-premium">Premium</span> in TTS settings to keep playback going when the app is in the background, even without CarPlay.</div>
 </div>
 
+<div class="card" id="tts-resume">
+  <h3><span class="icon icon-teal">&#x23EF;</span> Resume After Interruptions</h3>
+  <p>If a car navigation prompt pauses read-aloud and it doesn&rsquo;t carry on by itself, the app starts it again a few seconds later, once nothing else is playing. Choose how long it waits (up to 30 seconds), or turn it off, with <kbd>Resume After Interruptions</kbd> in <kbd>Settings</kbd> &rarr; <kbd>Reading Preferences</kbd> &rarr; <kbd>Text-to-Speech</kbd>. Read-aloud stays paused if you paused it yourself or the car was turned off.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Back to top</a>
 
 <!-- AI UPSCALING -->
@@ -617,6 +696,20 @@
   </ul>
 </div>
 
+<div class="card" id="hidden-pin">
+  <h3><span class="icon icon-indigo">&#x1F522;</span> Lock Hidden Books with a PIN</h3>
+  <p>In hidden mode, go to <kbd>Settings</kbd> &rarr; <kbd>Hidden Mode</kbd> and set <kbd>Unlock with</kbd> to <kbd>PIN Only</kbd>. Choose a PIN of 4 to 8 digits and enter it twice. A PIN of 6 or more digits is stronger.</p>
+  <ul>
+    <li>Only your PIN opens hidden mode. Face ID and your device passcode can&rsquo;t open it.</li>
+    <li>The app asks for your PIN wherever it would ask for Face ID, and <kbd>Require Face ID / Touch ID</kbd> becomes <kbd>Require PIN</kbd>.</li>
+    <li>PIN only is available once hidden books don&rsquo;t sync and nothing hidden is in iCloud: first turn off <kbd>Sync hidden books to iCloud</kbd> and <kbd>Sync hidden reading stats to iCloud</kbd>, and use <kbd>Keep on This Device Only</kbd> on each hidden folder that is still in iCloud. While PIN only is on, hidden books stay on this device.</li>
+    <li>Your PIN is never backed up. If you restore a backup to a new device, your hidden books come back locked, and only <kbd>Forgot PIN?</kbd> can remove them.</li>
+    <li>If your other devices sync hidden books, those books still arrive here, even while PIN only is on. They could be opened with Face ID or your device passcode after you delete and reinstall the app, or after you use <kbd>Forgot PIN?</kbd>.</li>
+    <li>If hidden books or folders from your other devices are here when you use <kbd>Forgot PIN?</kbd>, your PIN stays on. Remove them on the other device, then try again.</li>
+  </ul>
+  <div class="tip"><strong>Warning:</strong> A forgotten PIN can&rsquo;t be reset or recovered, not even with your device passcode. On the PIN screen, <kbd>Forgot PIN?</kbd> can only delete all hidden books on this device. Books on your other devices and in iCloud are not affected.</div>
+</div>
+
 <div class="card">
   <h3><span class="icon icon-green">&#x21A9;</span> Unhiding Books</h3>
   <p>While in hidden mode, open a hidden book&rsquo;s detail and choose <kbd>Unhide Book</kbd>, or use Selection Mode to unhide in bulk.</p>
@@ -643,6 +736,17 @@
   <div class="tip"><strong>Warning:</strong> This can&rsquo;t be undone. Devices that are offline at the time keep their local copies until they next sync.</div>
 </div>
 
+<div class="card" id="hidden-folders">
+  <h3><span class="icon icon-indigo">&#x1F4C1;</span> Hiding Folders</h3>
+  <p>Long-press a folder and choose <kbd>Hide Folder</kbd> to hide it together with every book and folder inside it. Books and folders you later add to a hidden folder, or move into one, are hidden too.</p>
+  <ul>
+    <li>With <kbd>Sync hidden books to iCloud</kbd> off, a hidden folder and its books stay on this device only. With it on, the folder syncs and stays hidden on all your devices.</li>
+    <li>In hidden mode, while <kbd>Sync hidden books to iCloud</kbd> is off, a hidden folder that is still in iCloud offers <kbd>Keep on This Device Only</kbd>, which removes it from your other devices and keeps it here.</li>
+    <li>To unhide, in hidden mode long-press the folder and choose <kbd>Unhide Folder</kbd>, then <kbd>Unhide Everything</kbd> to show its books too, or <kbd>Unhide Folder Only</kbd> to keep its books hidden. A folder inside another hidden folder can&rsquo;t be unhidden on its own: unhide the outer folder, or move it out first.</li>
+    <li><kbd>Permanently Delete Hidden Books</kbd> deletes hidden folders too.</li>
+  </ul>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Back to top</a>
 
 <!-- BOOKMARKS, HIGHLIGHTS, TAGS -->
@@ -662,6 +766,11 @@
 <div class="card">
   <h3><span class="icon icon-teal">&#x1F3F7;</span> Tags</h3>
   <p>Add tags to any book from its detail page. Tags are searchable and can be used as library filters. Manage all tags from <kbd>Settings</kbd> &rarr; <kbd>Tags</kbd>.</p>
+</div>
+
+<div class="card" id="merge-tags">
+  <h3><span class="icon icon-teal">&#x1F517;</span> Merging Tags</h3>
+  <p>A new tag that differs from an existing tag only in capitals or spacing takes the existing spelling. Tags already in your library that differ this way stay separate until you merge them. In <kbd>Settings</kbd> &rarr; <kbd>Tags</kbd>, the <kbd>Similar Tags</kbd> list shows tags that differ only by capitals or spaces, each with a button that merges them into the spelling used on the most books. To merge any tags, tap <kbd>Select</kbd>, pick two or more, tap <kbd>Merge Tags</kbd> and choose the name to keep. Every book with any of those tags then carries the one you kept.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Back to top</a>
@@ -776,6 +885,11 @@
   <p>Choose the maximum file size for automatic downloads. Larger books stay in the cloud until you open them. Adjust the limit in iCloud settings.</p>
 </div>
 
+<div class="card" id="icloud-deleted">
+  <h3><span class="icon icon-red">&#x1F5D1;</span> Deleted Books</h3>
+  <p>With iCloud sync on, a book you delete also has its iCloud Drive copy removed, about 30 days later, by the device you deleted it on once the delete has synced. Books deleted with an earlier version of the app are not covered.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Back to top</a>
 
 <!-- STATS -->
@@ -791,6 +905,12 @@
     <li>Per-book activity breakdown.</li>
   </ul>
   <div class="tip"><strong>Note:</strong> Stats respect hidden mode &mdash; when hidden mode is off, stats for hidden books are excluded.</div>
+</div>
+
+<div class="card" id="reading-goals">
+  <h3><span class="icon icon-orange">&#x1F3AF;</span> Reading Goals</h3>
+  <p>The <strong>Goals</strong> section of Library Statistics follows two targets. Tap <kbd>Set a Reading Goal</kbd> (or <kbd>Edit Goals</kbd> once one is set) and choose <kbd>Minutes per day</kbd>, <kbd>Books per year</kbd>, or both; set one to Off to stop following it. Today&rsquo;s minutes show as a ring and this year&rsquo;s finished books as a bar.</p>
+  <div class="tip"><strong>Note:</strong> Reading and listening both count. Hidden books never count toward a goal.</div>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Back to top</a>
@@ -818,6 +938,8 @@
     <li>Go to <kbd>Settings</kbd> &rarr; <kbd>Import Books</kbd> &rarr; <kbd>OPDS</kbd>.</li>
     <li>Tap <kbd>Add Catalog</kbd> and enter the feed URL.</li>
     <li>Browse categories and download books to your library.</li>
+    <li>A long list comes a page at a time: tap <kbd>Load More</kbd> at the end of the list to see the next page.</li>
+    <li>When a catalog offers other orders or filters for a list, tap <kbd>Sort and Filter</kbd> at the top to choose one; the current choice is checked.</li>
   </ol>
 </div>
 
@@ -836,6 +958,24 @@
 <a href="#top" class="back-to-top">&uarr; Back to top</a>
 
 <!-- FORMATS -->
+<!-- SIRI & SHORTCUTS -->
+<h2 id="shortcuts">Siri &amp; Shortcuts</h2>
+<p class="section-desc">Open your book or control read-aloud without touching the screen.</p>
+
+<div class="card" id="siri-actions">
+  <h3><span class="icon icon-indigo">&#x1F399;</span> Actions</h3>
+  <p>The app adds three actions to Siri and the Shortcuts app:</p>
+  <ul>
+    <li><kbd>Continue Reading</kbd> &mdash; opens the book you read most recently, at your place.</li>
+    <li><kbd>Pause Read-Aloud</kbd> &mdash; pauses the book being read aloud, without opening the app.</li>
+    <li><kbd>Resume Read-Aloud</kbd> &mdash; carries on reading aloud where it paused.</li>
+  </ul>
+  <p>Find them in the Shortcuts app to use them in your own shortcuts. In English you can also just ask Siri, for example &ldquo;Continue reading in Idyllic&rdquo;.</p>
+  <div class="tip"><strong>Hidden books:</strong> These actions never name or open a hidden book. Continue Reading skips hidden books and opens the most recent visible one.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Back to top</a>
+
 <h2 id="formats">Supported Formats</h2>
 
 <div class="card">

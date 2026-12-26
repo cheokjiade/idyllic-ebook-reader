@@ -110,6 +110,7 @@
 <div class="card toc">
   <a href="#importing">导入图书</a>
   <a href="#wifi">WiFi 传输</a>
+  <a href="#ai">连接 AI</a>
   <a href="#library">书库 &amp; 整理</a>
   <a href="#shelves">文件夹</a>
   <a href="#reading-books">阅读图书</a>
@@ -132,6 +133,7 @@
   <a href="#stats">阅读统计</a>
   <a href="#webdav">WebDAV &amp; OPDS</a>
   <a href="#resume">启动时继续阅读</a>
+  <a href="#shortcuts">Siri 与快捷指令</a>
   <a href="#formats">支持的格式</a>
 </div>
 
@@ -152,6 +154,11 @@
 <div class="card">
   <h3><span class="icon icon-purple">&#x1F5C2;</span> WebDAV &amp; OPDS</h3>
   <p>连接到 NAS、Calibre 服务器或公共图书目录，直接浏览和下载图书。请参阅下方。</p>
+</div>
+
+<div class="card" id="welcome">
+  <h3><span class="icon icon-orange">&#x1F44B;</span> 首次启动</h3>
+  <p>安装后首次打开应用时，一段简短的欢迎介绍会展示它能做什么。点击 <kbd>下一步</kbd> 继续浏览，点击 <kbd>跳过</kbd> 关闭，或在最后一页点击 <kbd>开始阅读</kbd>。每台设备只显示一次。</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; 返回顶部</a>
@@ -178,6 +185,39 @@
 <a href="#top" class="back-to-top">&uarr; 返回顶部</a>
 
 <!-- LIBRARY -->
+<!-- CONNECT AN AI -->
+<h2 id="ai">连接 AI</h2>
+<p class="section-desc">让电脑上的 AI 助手通过 WiFi 整理您的书库。<span class="badge badge-premium">实验性</span></p>
+
+<div class="card" id="ai-start">
+  <h3><span class="icon icon-purple">&#x2728;</span> 开始使用</h3>
+  <p>您在电脑上使用的 AI 助手可以列出您的书库、添加图书、编辑标签和系列、移动图书、重命名和移动文件夹，以及设置阅读位置和书签。此功能为实验性功能，可能会有变化。</p>
+  <ol class="steps">
+    <li>确认设备和电脑连接在同一个 WiFi 网络上。</li>
+    <li>前往 <kbd>设置</kbd> &rarr; <kbd>连接 AI</kbd>（书库的 &hellip; 菜单中也有），然后点击 <kbd>启动</kbd>。第一次使用时，应用会说明 AI 能做什么；再次点击 <kbd>启动</kbd> 继续。</li>
+    <li>复制或分享屏幕上显示的句子，并把它交给电脑上的 AI。</li>
+    <li>当 AI 向您显示一个 4 位数代码时，在设备上批准这个代码。只批准您的 AI 显示给您的代码。</li>
+  </ol>
+</div>
+
+<div class="card" id="ai-permissions">
+  <h3><span class="icon icon-orange">&#x1F6E1;</span> AI 可以做什么</h3>
+  <ul>
+    <li>连接期间，读取和整理您的图书始终是允许的，其中包括您的阅读进度以及每本书最后一次打开的时间。</li>
+    <li><kbd>删除图书</kbd> 是一个单独的开关，在您打开之前一直是关闭的。关闭时，AI 不能删除或替换任何图书。打开后，AI 还可以删除图书和文件夹、替换图书文件，以及合并重复的副本。一旦打开，它会保持打开，直到您关闭它。</li>
+    <li><kbd>查看隐藏的书（直到锁定）</kbd> 是另一个单独的开关，同样在您打开之前一直是关闭的。它只在会话开始后、且处于隐藏模式时出现，并会在隐藏图书锁定时自动关闭。</li>
+  </ul>
+  <p>AI 工具会出错，书中的文字（例如书名或简介）也可能试图引导 AI。请检查它改动了什么。</p>
+</div>
+
+<div class="card" id="ai-ending">
+  <h3><span class="icon icon-red">&#x23F1;</span> 访问何时结束</h3>
+  <p>AI 工作期间，其他屏幕上会显示 <kbd>AI 已连接</kbd> 栏。当您离开应用、30 分钟没有任何更改、满 2 小时后，或设备离开或更换 WiFi 网络时，访问即结束。在结束前的最后 2 分钟内，点击 <kbd>继续</kbd> 可以给它更多时间。随时点击 <kbd>停止</kbd> 可结束访问，点击某个 AI 旁的 <kbd>断开连接</kbd> 则只移除那一个。</p>
+  <div class="tip"><strong>警告：</strong>通过 WiFi 传输的内容没有加密，同一网络中的其他人可能看到。请只在您信任的网络上使用“连接 AI”。</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; 返回顶部</a>
+
 <h2 id="library">书库 &amp; 整理</h2>
 <p class="section-desc">查找、排序和整理您的图书。</p>
 
@@ -212,12 +252,36 @@
   <h3><span class="icon icon-orange">&#x1F4CB;</span> 清理重复项</h3>
   <p>前往 <strong>设置 &gt; 书库 &gt; 书库维护 &gt; 清理重复项</strong>，查找标题、作者和格式相同的图书。对于每个重复组：</p>
   <ul>
-    <li><strong>最新版本</strong>会标有绿色的 KEEP 徽章</li>
-    <li>使用复选框选择较旧的副本（或 <strong>全选</strong>）</li>
-    <li><strong>删除</strong> &mdash; 移除所选的较旧副本</li>
-    <li><strong>复制数据并删除</strong> &mdash; 在删除之前将书签、高亮、标签、阅读进度和文件夹归属转移到最新版本</li>
-    <li>启用 <strong>“将新书移动到旧书的文件夹和隐藏状态”</strong>，以将新版本保留在书库中的同一位置</li>
+    <li>打开 <strong>匹配相似标题（忽略标点、[English] 等标签和漫画格式）</strong>，还会把只在 [English] 或 (Digital) 等发布标签上不同的标题，以及以 CBZ、CBR 或 CB7 保存的同一本漫画归为一组。同一本书的 EPUB 和 PDF 永远不会归为一组</li>
+    <li>每个副本都会显示其格式、大小、文件夹和添加日期</li>
+    <li>读得最远的副本会标有绿色的 KEEP 徽章；如果都没读过，则为最新的副本</li>
+    <li>要保留其他副本，请在该副本上向右轻扫（或长按），然后选择 <strong>保留此副本</strong></li>
+    <li>使用复选框选择其他副本（或 <strong>全选</strong>）</li>
+    <li><strong>删除</strong> &mdash; 移除所选副本</li>
+    <li><strong>复制数据并删除</strong> &mdash; 在删除之前将书签、高亮、标签、阅读进度和文件夹归属转移到保留的副本</li>
+    <li>启用 <strong>“将保留的副本移动到被删除副本的文件夹和隐藏状态”</strong>，让保留的副本在书库中取代被删除副本的位置。这适用于保留最新副本的情况。保留较旧的副本时，它会留在自己的文件夹并保持原有的隐藏状态，除非你在该组内打开同一开关</li>
   </ul>
+</div>
+
+<div class="card" id="fix-garbled">
+  <h3><span class="icon icon-teal">&#x1F524;</span> 修复乱码</h3>
+  <p>有些图书的名称会显示多余的怪字符，例如本应是“&rsquo;”却显示成“â€™”。前往 <strong>设置 &gt; 书库 &gt; 书库维护</strong>，选择 <kbd>修复乱码</kbd>，即可列出所有看起来是乱码的书名、作者、系列和标签。每一行都会显示文字现在的样子和修复后的样子。勾选需要修复的行，然后点击 <kbd>修复所选项</kbd>。标记为之前编辑过的行是手动或由 AI 改过的；<kbd>全选</kbd> 不会选中它们，请逐行自行勾选。</p>
+</div>
+
+<div class="card" id="all-series">
+  <h3><span class="icon icon-purple">&#x1F4DA;</span> 所有系列</h3>
+  <p>在 <kbd>所有系列</kbd> 中，将顶部切换到 <kbd>一本书</kbd>，即可只列出只有一本书的系列 &mdash; 这往往是拼写错误。当一个系列名称与另一个系列相似时，该行会提示，并提供 <kbd>移动</kbd>，一点即可把其中的书移到那个系列。</p>
+  <p>点击 <kbd>选择</kbd> 选择多个系列，或点击 <kbd>全选</kbd>，然后选择 <kbd>删除系列</kbd> 或 <kbd>移到系列…</kbd>。删除系列只会从图书上去掉系列名称，图书仍保留在书库中。</p>
+</div>
+
+<div class="card" id="slide-select">
+  <h3><span class="icon icon-orange">&#x1F446;</span> 滑动选择</h3>
+  <p>在选择模式下，用手指横向滑过图书，即可像“照片”一样一次选中它们，然后继续向上或向下滑动以选中更多行。靠近屏幕顶部或底部时，列表会自动滚动。从一本已选中的书开始滑动，则会改为取消选择。一开始就直接向上或向下的滑动仍然会滚动列表。</p>
+</div>
+
+<div class="card" id="scroll-handle">
+  <h3><span class="icon icon-blue">&#x2195;</span> 长列表</h3>
+  <p>在较长的书库列表中（超过 50 项，文件夹和系列也计算在内），滚动时滚动条旁会出现一个手柄。拖动它可以快速浏览整个列表；旁边的气泡会显示您在当前排序中的位置。停止滚动后不久，它会自动消失。</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; 返回顶部</a>
@@ -256,6 +320,7 @@
     <li><strong>固定版式</strong> &mdash; 漫画、绘本等以逐页方式排版的 EPUB 会用专为其打造的阅读器打开。详见<a href="#fixed-layout">固定版式图书</a>。</li>
     <li><strong>书内搜索</strong><span class="badge badge-premium">Premium</span> &mdash; 在整本书中搜索任意字词或短语。详见<a href="#in-book-search">书内搜索</a>。</li>
     <li><strong>图片库</strong><span class="badge badge-premium">Premium</span> &mdash; 在图书详情页浏览 EPUB 中的所有图片。详见<a href="#image-gallery">图片库</a>。</li>
+    <li><strong>网络上的图片</strong> &mdash; 图书无法从互联网加载图片、字体或样式。书中自带的内容仍会正常显示。</li>
   </ul>
   <div class="tip"><strong>提示：</strong>在 <kbd>设置</kbd> &rarr; <kbd>阅读偏好</kbd> &rarr; <kbd>图书</kbd> 中调整字体大小、行间距和主题颜色。</div>
 </div>
@@ -268,6 +333,16 @@
 <div class="card">
   <h3><span class="icon icon-gray">&#x1F4DD;</span> TXT &amp; RTF</h3>
   <p>纯文本和 RTF 文件在简单的文本阅读器中打开，可调整格式。</p>
+</div>
+
+<div class="card" id="next-in-series">
+  <h3><span class="icon icon-purple">&#x23ED;</span> 系列中的下一本</h3>
+  <p>读到属于某个系列的图书或漫画的最后一页时，<kbd>系列中的下一本</kbd> 按钮会显示下一卷的书名。点击它即可关闭当前这本并打开下一本。</p>
+</div>
+
+<div class="card" id="links">
+  <h3><span class="icon icon-blue">&#x1F517;</span> 书中的链接</h3>
+  <p>点击书中的链接只会跳转到链接处 &mdash; 不会同时翻页或显示工具栏。指向网站或电子邮件地址的链接在离开应用前会先询问。长按链接可选择 <kbd>在浏览器中打开</kbd> 和 <kbd>复制链接</kbd>；如果是电子邮件地址，则可选择 <kbd>在“邮件”中打开</kbd>。</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; 返回顶部</a>
@@ -559,6 +634,11 @@
   <div class="tip"><strong>提示：</strong>在 TTS 设置中启用 <kbd>后台音频</kbd><span class="badge badge-premium">Premium</span>，即使不使用 CarPlay 也能在应用进入后台时继续播放。</div>
 </div>
 
+<div class="card" id="tts-resume">
+  <h3><span class="icon icon-teal">&#x23EF;</span> 中断后继续朗读</h3>
+  <p>如果车载导航提示暂停了朗读，而朗读没有自行继续，应用会在没有其他声音播放时，于几秒后重新开始朗读。在 <kbd>设置</kbd> &rarr; <kbd>阅读偏好</kbd> &rarr; <kbd>文字转语音</kbd> 的 <kbd>中断后继续朗读</kbd> 中可选择等待多久（最长 30 秒）或将其关闭。如果是您自己暂停的，或汽车已熄火，朗读会保持暂停。</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; 返回顶部</a>
 
 <!-- AI UPSCALING -->
@@ -617,6 +697,20 @@
   </ul>
 </div>
 
+<div class="card" id="hidden-pin">
+  <h3><span class="icon icon-indigo">&#x1F522;</span> 用 PIN 码锁定隐藏图书</h3>
+  <p>在隐藏模式下，前往 <kbd>设置</kbd> &rarr; <kbd>隐藏模式</kbd>，将 <kbd>解锁方式</kbd> 设为 <kbd>仅 PIN 码</kbd>。选择一个 4 到 8 位的 PIN 码并输入两次。6 位或更长的 PIN 码更安全。</p>
+  <ul>
+    <li>只有你的 PIN 码能打开隐藏模式。Face ID 和设备密码都无法打开。</li>
+    <li>凡是原本要求 Face ID 的地方，App 都会改为要求 PIN 码，<kbd>需要 Face ID / Touch ID</kbd> 也会变为 <kbd>需要 PIN 码</kbd>。</li>
+    <li>只有在隐藏图书不同步、且 iCloud 中没有任何隐藏内容时，才能开启“仅 PIN 码”：请先关闭 <kbd>将隐藏图书同步到 iCloud</kbd> 和 <kbd>将隐藏的阅读统计同步到 iCloud</kbd>，并对仍在 iCloud 中的每个隐藏文件夹使用 <kbd>仅保留在此设备上</kbd>。开启“仅 PIN 码”期间，隐藏图书只保留在此设备上。</li>
+    <li>你的 PIN 码永远不会被备份。如果你将备份恢复到新设备，隐藏图书会以锁定状态回来，只能通过 <kbd>忘记 PIN 码？</kbd> 删除。</li>
+    <li>如果你的其他设备同步隐藏图书，即使开启了“仅 PIN 码”，这些图书仍会来到这里。在你删除并重新安装 App 之后，或使用 <kbd>忘记 PIN 码？</kbd> 之后，它们可能可以用 Face ID 或设备密码打开。</li>
+    <li>如果你使用 <kbd>忘记 PIN 码？</kbd> 时这里有来自其他设备的隐藏图书或文件夹，PIN 码会保持开启。请先在那台设备上移除它们，然后再试一次。</li>
+  </ul>
+  <div class="tip"><strong>警告：</strong> 忘记的 PIN 码无法重置或找回，即使使用设备密码也不行。在 PIN 码屏幕上，<kbd>忘记 PIN 码？</kbd> 只能删除此设备上的所有隐藏图书。你其他设备上和 iCloud 中的图书不受影响。</div>
+</div>
+
 <div class="card">
   <h3><span class="icon icon-green">&#x21A9;</span> 取消隐藏图书</h3>
   <p>在隐藏模式下，打开隐藏图书的详情并选择 <kbd>取消隐藏</kbd>，或使用选择模式批量取消隐藏。</p>
@@ -643,6 +737,17 @@
   <div class="tip"><strong>警告：</strong>此操作无法撤销。当时处于离线状态的设备会保留其本地副本，直到下次同步。</div>
 </div>
 
+<div class="card" id="hidden-folders">
+  <h3><span class="icon icon-indigo">&#x1F4C1;</span> 隐藏文件夹</h3>
+  <p>长按文件夹并选择 <kbd>隐藏文件夹</kbd>，即可连同其中的所有图书和文件夹一起隐藏。之后添加到隐藏文件夹或移入其中的图书和文件夹也会被隐藏。</p>
+  <ul>
+    <li>当 <kbd>将隐藏图书同步到 iCloud</kbd> 关闭时，隐藏文件夹及其中的图书只保留在此设备上。打开时，文件夹会同步，并在您的所有设备上保持隐藏。</li>
+    <li>在隐藏模式下，当 <kbd>将隐藏图书同步到 iCloud</kbd> 关闭时，仍在 iCloud 中的隐藏文件夹会提供 <kbd>仅保留在此设备上</kbd>，选择后会将其从其他设备上移除，并保留在此设备上。</li>
+    <li>要取消隐藏，请在隐藏模式下长按文件夹并选择 <kbd>取消隐藏文件夹</kbd>，然后选择 <kbd>全部取消隐藏</kbd> 连同图书一起显示，或选择 <kbd>仅取消隐藏文件夹</kbd> 让其中的图书继续隐藏。位于另一个隐藏文件夹中的文件夹不能单独取消隐藏：请取消隐藏外层文件夹，或先把它移出来。</li>
+    <li><kbd>永久删除隐藏图书</kbd> 也会删除隐藏文件夹。</li>
+  </ul>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; 返回顶部</a>
 
 <!-- BOOKMARKS, HIGHLIGHTS, TAGS -->
@@ -662,6 +767,11 @@
 <div class="card">
   <h3><span class="icon icon-teal">&#x1F3F7;</span> 标签</h3>
   <p>从详情页为任何图书添加标签。标签可搜索，并可用作书库筛选条件。在 <kbd>设置</kbd> &rarr; <kbd>标签</kbd> 中管理所有标签。</p>
+</div>
+
+<div class="card" id="merge-tags">
+  <h3><span class="icon icon-teal">&#x1F517;</span> 合并标签</h3>
+  <p>新标签如果与已有标签只在大小写或空格上不同，会采用已有的写法。书库中已有的这类标签会保持独立，直到您将它们合并。在 <kbd>设置</kbd> &rarr; <kbd>标签</kbd> 中，<kbd>相似标签</kbd> 列表会显示只在大小写或空格上不同的标签，每组都有一个按钮，可将它们合并为用在最多图书上的写法。要合并任意标签，请点击 <kbd>选择</kbd>，选择两个或更多，点击 <kbd>合并标签</kbd>，然后选择要保留的名称。带有其中任一标签的图书随后都会带上您保留的那个标签。</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; 返回顶部</a>
@@ -776,6 +886,11 @@
   <p>选择自动下载的最大文件大小。较大的图书将保留在云端，直到您打开它们。在 iCloud 设置中调整限制。</p>
 </div>
 
+<div class="card" id="icloud-deleted">
+  <h3><span class="icon icon-red">&#x1F5D1;</span> 已删除的图书</h3>
+  <p>打开 iCloud 同步时，您删除的图书在 iCloud 云盘中的副本也会被移除：删除同步后约 30 天，由您删除它的那台设备移除。用旧版本应用删除的图书不在此列。</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; 返回顶部</a>
 
 <!-- STATS -->
@@ -791,6 +906,12 @@
     <li>每本书的活动详情。</li>
   </ul>
   <div class="tip"><strong>注意：</strong>统计数据遵守隐藏模式 &mdash; 当隐藏模式关闭时，隐藏图书的统计数据不会被包含。</div>
+</div>
+
+<div class="card" id="reading-goals">
+  <h3><span class="icon icon-orange">&#x1F3AF;</span> 阅读目标</h3>
+  <p>书库统计中的 <strong>目标</strong> 部分会跟踪两个目标。点击 <kbd>设定阅读目标</kbd>（设定后为 <kbd>编辑目标</kbd>），选择 <kbd>每天分钟数</kbd>、<kbd>每年读书数</kbd> 或两者；将其中一个设为“关”即可停止跟踪。今天的分钟数以圆环显示，今年读完的书以进度条显示。</p>
+  <div class="tip"><strong>注意：</strong>阅读和收听都会计入。隐藏图书从不计入目标。</div>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; 返回顶部</a>
@@ -818,6 +939,8 @@
     <li>前往 <kbd>设置</kbd> &rarr; <kbd>导入图书</kbd> &rarr; <kbd>OPDS</kbd>。</li>
     <li>点击 <kbd>添加目录</kbd> 并输入订阅源 URL。</li>
     <li>浏览分类并将图书下载到书库。</li>
+    <li>较长的列表会分页送达：轻点列表末尾的<kbd>加载更多</kbd>即可查看下一页。</li>
+    <li>如果目录为列表提供了其他排序或筛选方式，轻点顶部的<kbd>排序和筛选</kbd>即可选择；当前选项带有勾号。</li>
   </ol>
 </div>
 
@@ -836,6 +959,24 @@
 <a href="#top" class="back-to-top">&uarr; 返回顶部</a>
 
 <!-- FORMATS -->
+<!-- SIRI & SHORTCUTS -->
+<h2 id="shortcuts">Siri 与快捷指令</h2>
+<p class="section-desc">无需触碰屏幕即可打开图书或控制朗读。</p>
+
+<div class="card" id="siri-actions">
+  <h3><span class="icon icon-indigo">&#x1F399;</span> 操作</h3>
+  <p>应用为 Siri 和“快捷指令”应用添加了三个操作：</p>
+  <ul>
+    <li><kbd>继续阅读</kbd> &mdash; 在您读到的位置打开最近阅读的图书。</li>
+    <li><kbd>暂停朗读</kbd> &mdash; 无需打开应用即可暂停正在朗读的图书。</li>
+    <li><kbd>继续朗读</kbd> &mdash; 从暂停处继续朗读。</li>
+  </ul>
+  <p>在“快捷指令”应用中找到它们，即可用在您自己的快捷指令里。用英语时，也可以直接对 Siri 说，例如“Continue reading in Idyllic”。</p>
+  <div class="tip"><strong>隐藏图书：</strong>这些操作从不说出或打开隐藏图书。“继续阅读”会跳过隐藏图书，打开最近阅读的可见图书。</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; 返回顶部</a>
+
 <h2 id="formats">支持的格式</h2>
 
 <div class="card">

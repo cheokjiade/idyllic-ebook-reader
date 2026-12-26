@@ -110,6 +110,7 @@
 <div class="card toc">
   <a href="#importing">Importera b&#246;cker</a>
   <a href="#wifi">WiFi-&#246;verf&#246;ring</a>
+  <a href="#ai">Anslut en AI</a>
   <a href="#library">Bibliotek &amp; organisering</a>
   <a href="#shelves">Mappar</a>
   <a href="#reading-books">L&#228;sa b&#246;cker</a>
@@ -132,6 +133,7 @@
   <a href="#stats">L&#228;sstatistik</a>
   <a href="#webdav">WebDAV &amp; OPDS</a>
   <a href="#resume">Forts&#228;tt vid start</a>
+  <a href="#shortcuts">Siri och Genvägar</a>
   <a href="#formats">Format som st&#246;ds</a>
 </div>
 
@@ -152,6 +154,11 @@
 <div class="card">
   <h3><span class="icon icon-purple">&#x1F5C2;</span> WebDAV &amp; OPDS</h3>
   <p>Anslut till en NAS, Calibre-server eller offentlig bokkatalog f&#246;r att bl&#228;ddra och ladda ner b&#246;cker direkt. Se nedan.</p>
+</div>
+
+<div class="card" id="welcome">
+  <h3><span class="icon icon-orange">&#x1F44B;</span> Första start</h3>
+  <p>Första gången du öppnar appen efter att ha installerat den visar en kort välkomst vad den kan göra. Tryck på <kbd>Nästa</kbd> för att gå vidare, <kbd>Hoppa över</kbd> för att stänga den eller <kbd>Börja läsa</kbd> på sista sidan. Den visas bara en gång på varje enhet.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Tillbaka till toppen</a>
@@ -178,6 +185,39 @@
 <a href="#top" class="back-to-top">&uarr; Tillbaka till toppen</a>
 
 <!-- LIBRARY -->
+<!-- CONNECT AN AI -->
+<h2 id="ai">Anslut en AI</h2>
+<p class="section-desc">Låt en AI-assistent på din dator ordna ditt bibliotek via WiFi.<span class="badge badge-premium">Experimentell</span></p>
+
+<div class="card" id="ai-start">
+  <h3><span class="icon icon-purple">&#x2728;</span> Kom igång</h3>
+  <p>En AI-assistent som du använder på datorn kan lista ditt bibliotek, lägga till böcker, redigera taggar och serier, flytta böcker, byta namn på och flytta mappar och ställa in läspositioner och bokmärken. Funktionen är experimentell och kan ändras.</p>
+  <ol class="steps">
+    <li>Se till att enheten och datorn är anslutna till samma WiFi-nätverk.</li>
+    <li>Gå till <kbd>Inställningar</kbd> &rarr; <kbd>Anslut en AI</kbd> (finns också i bibliotekets meny &hellip;) och tryck på <kbd>Starta</kbd>. Första gången förklarar appen vad en AI kan göra; tryck på <kbd>Starta</kbd> igen för att fortsätta.</li>
+    <li>Kopiera eller dela meningen som visas på skärmen och ge den till din AI på datorn.</li>
+    <li>När din AI visar en fyrsiffrig kod godkänner du den koden på enheten. Godkänn bara en kod som din AI har visat dig.</li>
+  </ol>
+</div>
+
+<div class="card" id="ai-permissions">
+  <h3><span class="icon icon-orange">&#x1F6E1;</span> Vad AI:n får göra</h3>
+  <ul>
+    <li>Att läsa och ordna dina böcker är alltid tillåtet medan den är ansluten. Det gäller även dina läsframsteg och när du senast öppnade varje bok.</li>
+    <li><kbd>Radera böcker</kbd> är en egen reglage, av tills du slår på det. Medan det är av kan AI:n inte radera eller ersätta någon bok. När det är på kan AI:n också radera böcker och mappar, ersätta en boks fil och slå ihop dubbletter. När det väl är på förblir det på tills du stänger av det.</li>
+    <li><kbd>Se dolda böcker (tills de låses)</kbd> är ett annat eget reglage, också av tills du slår på det. Det visas först när en session har startat och bara i dolt läge, och stängs av av sig självt när dolda böcker låses.</li>
+  </ul>
+  <p>AI-verktyg gör misstag, och text i en bok, till exempel titeln eller beskrivningen, kan försöka styra en AI. Kontrollera vad den har ändrat.</p>
+</div>
+
+<div class="card" id="ai-ending">
+  <h3><span class="icon icon-red">&#x23F1;</span> När åtkomsten upphör</h3>
+  <p>Medan en AI arbetar visas en <kbd>AI ansluten</kbd>-list på andra skärmar. Åtkomsten upphör när du lämnar appen, efter 30 minuter utan ändringar, efter 2 timmar eller när enheten lämnar eller byter WiFi-nätverk. Under de sista 2 minuterna innan den upphör kan du trycka på <kbd>Fortsätt</kbd> för att ge den mer tid. Tryck på <kbd>Stoppa</kbd> för att avsluta när som helst, eller på <kbd>Koppla från</kbd> bredvid en AI för att bara ta bort den.</p>
+  <div class="tip"><strong>Varning:</strong> Det som skickas över WiFi är inte krypterat, så andra i samma nätverk kan se det. Använd Anslut en AI bara i ett nätverk du litar på.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Tillbaka till toppen</a>
+
 <h2 id="library">Bibliotek &amp; organisering</h2>
 <p class="section-desc">Hitta, sortera och organisera dina b&#246;cker.</p>
 
@@ -212,12 +252,36 @@
   <h3><span class="icon icon-orange">&#x1F4CB;</span> Rensa dubbletter</h3>
   <p>G&#229; till <strong>Inst&#228;llningar &gt; Bibliotek &gt; Biblioteksunderh&aring;ll &gt; Rensa dubbletter</strong> f&#246;r att hitta b&#246;cker med samma titel, f&#246;rfattare och format. F&#246;r varje dubblettgrupp:</p>
   <ul>
-    <li>Den <strong>nyaste versionen</strong> markeras med en gr&#246;n KEEP-bricka</li>
-    <li>V&#228;lj &#228;ldre kopior med kryssrutorna (eller <strong>V&#228;lj alla</strong>)</li>
-    <li><strong>Radera</strong> &mdash; tar bort de valda &#228;ldre kopiorna</li>
-    <li><strong>Kopiera data och radera</strong> &mdash; flyttar bokm&#228;rken, markeringar, taggar, l&#228;sframsteg och placering i mapp till den nyaste versionen innan den raderas</li>
-    <li>Aktivera <strong>"Flytta ny bok till gamla bokens mapp och dolda status"</strong> f&#246;r att beh&#229;lla den nya versionen p&#229; samma plats i biblioteket</li>
+    <li>Slå på <strong>Matcha liknande titlar (ignorera skiljetecken, märkningar som [English] och serieformat)</strong> för att även gruppera titlar som bara skiljer sig åt i en utgåvemärkning som [English] eller (Digital), och samma serie sparad som CBZ, CBR eller CB7. En EPUB och en PDF av samma bok grupperas aldrig</li>
+    <li>Varje kopia visar format, storlek, mapp och datum då den lades till</li>
+    <li>Kopian du har läst längst i markeras med en grön KEEP-bricka; har ingen lästs, den senaste</li>
+    <li>Om du vill behålla en annan kopia sveper du åt höger på den (eller håller fingret på den) och väljer <strong>Behåll den här kopian</strong></li>
+    <li>Markera de andra kopiorna med kryssrutorna (eller <strong>V&#228;lj alla</strong>)</li>
+    <li><strong>Radera</strong> &mdash; tar bort de markerade kopiorna</li>
+    <li><strong>Kopiera data och radera</strong> &mdash; för över bokmärken, markeringar, taggar, läsförlopp och mapp till kopian som behålls innan borttagning</li>
+    <li>Slå på <strong>"Flytta den behållna kopian till den raderade kopians mapp och dolda status"</strong> så tar kopian som behålls den raderade kopians plats i biblioteket. Det gäller när den senaste kopian behålls. När en äldre kopia behålls stannar den i sin egen mapp och behåller sin dolda status, om du inte slår på samma reglage i dess grupp</li>
   </ul>
+</div>
+
+<div class="card" id="fix-garbled">
+  <h3><span class="icon icon-teal">&#x1F524;</span> Rätta förvrängd text</h3>
+  <p>Vissa böcker kommer med namn som visar konstiga tecken, till exempel &rdquo;â€™&rdquo; där &rdquo;&rsquo;&rdquo; borde stå. Gå till <strong>Inställningar &gt; Bibliotek &gt; Biblioteksunderhåll</strong> och välj <kbd>Rätta förvrängd text</kbd> för att lista alla titlar, författare, serier och taggar som ser förvrängda ut. Varje rad visar texten som den är nu och som den blir när den har rättats. Markera de rader du vill och tryck på <kbd>Rätta markerade</kbd>. Rader som är märkta som redigerade tidigare har ändrats för hand eller av en AI; <kbd>Markera allt</kbd> hoppar över dem, så markera var och en själv.</p>
+</div>
+
+<div class="card" id="all-series">
+  <h3><span class="icon icon-purple">&#x1F4DA;</span> Alla serier</h3>
+  <p>I <kbd>Alla serier</kbd> byter du till <kbd>En bok</kbd> överst för att bara lista serier med en enda bok &mdash; ofta ett stavfel. När ett serienamn liknar en annan serie säger raden det och erbjuder <kbd>Flytta</kbd>, som flyttar böckerna till den serien med ett tryck.</p>
+  <p>Tryck på <kbd>Välj</kbd> för att välja flera serier, eller på <kbd>Markera allt</kbd>, och välj sedan <kbd>Radera serie</kbd> eller <kbd>Flytta till serie …</kbd>. Att radera en serie tar bara bort serienamnet från dess böcker; böckerna finns kvar i ditt bibliotek.</p>
+</div>
+
+<div class="card" id="slide-select">
+  <h3><span class="icon icon-orange">&#x1F446;</span> Dra för att markera</h3>
+  <p>I markeringsläge drar du ett finger åt sidan över böcker för att markera alla på en gång, som i Bilder, och fortsätter sedan uppåt eller nedåt för att ta med fler rader. Nära skärmens över- eller nederkant rullar listan av sig själv. Börja på en bok som redan är markerad för att avmarkera i stället. Ett svep som börjar rakt uppåt eller nedåt rullar fortfarande listan.</p>
+</div>
+
+<div class="card" id="scroll-handle">
+  <h3><span class="icon icon-blue">&#x2195;</span> Långa listor</h3>
+  <p>I en lång bibliotekslista (fler än 50 objekt, mappar och serier medräknade) visas ett handtag bredvid rullningslisten medan du rullar. Dra i det för att snabbt ta dig genom hela listan; en bubbla bredvid visar var du är i den aktuella sorteringen. Det tonas bort strax efter att du slutat rulla.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Tillbaka till toppen</a>
@@ -256,6 +320,7 @@
     <li><strong>Fast layout</strong> &mdash; serier, bilderb&#246;cker och andra sidindelade EPUB:er &#246;ppnas i en l&#228;sare byggd f&#246;r dem. Se <a href="#fixed-layout">B&#246;cker med fast layout</a>.</li>
     <li><strong>S&#246;k i bok</strong><span class="badge badge-premium">Premium</span> &mdash; s&#246;k i hela boken efter valfritt ord eller uttryck. Se <a href="#in-book-search">S&#246;k i bok</a>.</li>
     <li><strong>Bildgalleri</strong><span class="badge badge-premium">Premium</span> &mdash; bl&#228;ddra bland alla bilder i EPUB:en fr&#229;n dess detaljsida. Se <a href="#image-gallery">Bildgalleri</a>.</li>
+    <li><strong>Bilder från webben</strong> &mdash; en bok kan inte hämta bilder, typsnitt eller stilar från internet. Allt som finns inuti boken visas fortfarande.</li>
   </ul>
   <div class="tip"><strong>Tips:</strong> Justera textstorlek, radavst&#229;nd och temaf&#228;rger under <kbd>Inst&#228;llningar</kbd> &rarr; <kbd>L&#228;sinst&#228;llningar</kbd> &rarr; <kbd>B&#246;cker</kbd>.</div>
 </div>
@@ -268,6 +333,16 @@
 <div class="card">
   <h3><span class="icon icon-gray">&#x1F4DD;</span> TXT &amp; RTF</h3>
   <p>Ren text och RTF-filer &#246;ppnas i en enkel textl&#228;sare med justerbar formatering.</p>
+</div>
+
+<div class="card" id="next-in-series">
+  <h3><span class="icon icon-purple">&#x23ED;</span> Nästa i serien</h3>
+  <p>När du når sista sidan i en bok eller serietidning som ingår i en serie visar knappen <kbd>Nästa i serien</kbd> titeln på nästa volym. Tryck på den för att stänga den här och öppna nästa.</p>
+</div>
+
+<div class="card" id="links">
+  <h3><span class="icon icon-blue">&#x1F517;</span> Länkar i böcker</h3>
+  <p>Ett tryck på en länk i en bok följer bara länken &mdash; sidan bläddras inte och verktygsfälten visas inte. En länk till en webbplats eller en e-postadress frågar innan den lämnar appen. Tryck länge på en länk för <kbd>Öppna i webbläsaren</kbd> och <kbd>Kopiera länk</kbd>, eller <kbd>Öppna i Mail</kbd> för en e-postadress.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Tillbaka till toppen</a>
@@ -559,6 +634,11 @@
   <div class="tip"><strong>Tips:</strong> Aktivera <kbd>Bakgrundsljud</kbd><span class="badge badge-premium">Premium</span> i TTS-inst&#228;llningarna f&#246;r att h&#229;lla uppspelningen ig&#229;ng n&#228;r appen &#228;r i bakgrunden, &#228;ven utan CarPlay.</div>
 </div>
 
+<div class="card" id="tts-resume">
+  <h3><span class="icon icon-teal">&#x23EF;</span> Återuppta efter avbrott</h3>
+  <p>Om ett navigationsmeddelande i bilen pausar uppläsningen och den inte fortsätter av sig själv, startar appen den igen några sekunder senare, när inget annat spelas. Välj hur länge den väntar (upp till 30 sekunder), eller stäng av det, med <kbd>Återuppta efter avbrott</kbd> under <kbd>Inställningar</kbd> &rarr; <kbd>Läsinställningar</kbd> &rarr; <kbd>Text till tal</kbd>. Uppläsningen förblir pausad om du själv pausade den eller om bilen stängdes av.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Tillbaka till toppen</a>
 
 <!-- AI UPSCALING -->
@@ -617,6 +697,20 @@
   </ul>
 </div>
 
+<div class="card" id="hidden-pin">
+  <h3><span class="icon icon-indigo">&#x1F522;</span> Lås dolda böcker med en pinkod</h3>
+  <p>Gå till <kbd>Inst&#228;llningar</kbd> &rarr; <kbd>Dolt l&#228;ge</kbd> i dolt läge och ställ in <kbd>Lås upp med</kbd> på <kbd>Endast pinkod</kbd>. Välj en pinkod på 4 till 8 siffror och ange den två gånger. En pinkod på 6 eller fler siffror är starkare.</p>
+  <ul>
+    <li>Bara din pinkod öppnar dolt läge. Face ID och enhetens lösenkod kan inte öppna det.</li>
+    <li>Appen ber om din pinkod överallt där den annars skulle be om Face ID, och <kbd>Kräv Face ID / Touch ID</kbd> blir <kbd>Kräv pinkod</kbd>.</li>
+    <li>Du kan bara slå på ”Endast pinkod” när dolda böcker inte synkas och inget dolt finns i iCloud: stäng först av <kbd>Synka dolda böcker med iCloud</kbd> och <kbd>Synkronisera dold lässtatistik till iCloud</kbd>, och använd <kbd>Behåll endast på den här enheten</kbd> på varje dold mapp som fortfarande finns i iCloud. Så länge ”Endast pinkod” är på stannar dolda böcker på den här enheten.</li>
+    <li>Din pinkod säkerhetskopieras aldrig. Om du återställer en säkerhetskopia till en ny enhet kommer dina dolda böcker tillbaka låsta, och de kan bara tas bort med <kbd>Glömt pinkoden?</kbd>.</li>
+    <li>Om dina andra enheter synkar dolda böcker kommer de böckerna fortfarande hit, även när ”Endast pinkod” är på. De kan kanske öppnas med Face ID eller enhetens lösenkod efter att du har raderat och installerat om appen, eller efter att du har använt <kbd>Glömt pinkoden?</kbd>.</li>
+    <li>Om det finns dolda böcker eller mappar från dina andra enheter här när du använder <kbd>Glömt pinkoden?</kbd> förblir pinkoden på. Ta bort dem på den andra enheten och försök igen.</li>
+  </ul>
+  <div class="tip"><strong>Varning:</strong> En glömd pinkod kan inte återställas eller hämtas tillbaka, inte ens med enhetens lösenkod. På pinkodsskärmen kan <kbd>Glömt pinkoden?</kbd> bara radera alla dolda böcker på den här enheten. Böcker på dina andra enheter och i iCloud påverkas inte.</div>
+</div>
+
 <div class="card">
   <h3><span class="icon icon-green">&#x21A9;</span> Visa b&#246;cker igen</h3>
   <p>I dolt l&#228;ge, &#246;ppna en dold boks detaljer och v&#228;lj <kbd>Visa bok</kbd>, eller anv&#228;nd markeringsl&#228;ge f&#246;r att visa flera samtidigt.</p>
@@ -643,6 +737,17 @@
   <div class="tip"><strong>Varning:</strong> Detta kan inte &#229;ngras. Enheter som &#228;r offline vid tillf&#228;llet beh&#229;ller sina lokala kopior tills de synkar n&#228;sta g&#229;ng.</div>
 </div>
 
+<div class="card" id="hidden-folders">
+  <h3><span class="icon icon-indigo">&#x1F4C1;</span> Dölja mappar</h3>
+  <p>Tryck länge på en mapp och välj <kbd>Dölj mapp</kbd> för att dölja den tillsammans med alla böcker och mappar i den. Böcker och mappar som du senare lägger till i en dold mapp, eller flyttar in i den, döljs också.</p>
+  <ul>
+    <li>Med <kbd>Synka dolda böcker med iCloud</kbd> avstängt stannar en dold mapp och dess böcker bara på den här enheten. Med det påslaget synkas mappen och förblir dold på alla dina enheter.</li>
+    <li>I dolt läge, medan <kbd>Synka dolda böcker med iCloud</kbd> är avstängt, erbjuder en dold mapp som fortfarande finns i iCloud <kbd>Behåll endast på den här enheten</kbd>, som tar bort den från dina andra enheter och behåller den här.</li>
+    <li>För att visa den trycker du länge på mappen i dolt läge och väljer <kbd>Visa mapp</kbd>, sedan <kbd>Visa allt</kbd> för att även visa böckerna, eller <kbd>Visa bara mappen</kbd> för att låta böckerna förbli dolda. En mapp inuti en annan dold mapp kan inte visas för sig: visa den yttre mappen eller flytta ut den först.</li>
+    <li><kbd>Radera dolda böcker permanent</kbd> raderar även dolda mappar.</li>
+  </ul>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Tillbaka till toppen</a>
 
 <!-- BOOKMARKS, HIGHLIGHTS, TAGS -->
@@ -662,6 +767,11 @@
 <div class="card">
   <h3><span class="icon icon-teal">&#x1F3F7;</span> Taggar</h3>
   <p>L&#228;gg till taggar p&#229; valfri bok fr&#229;n dess detaljsida. Taggar &#228;r s&#246;kbara och kan anv&#228;ndas som biblioteksfilter. Hantera alla taggar fr&#229;n <kbd>Inst&#228;llningar</kbd> &rarr; <kbd>Taggar</kbd>.</p>
+</div>
+
+<div class="card" id="merge-tags">
+  <h3><span class="icon icon-teal">&#x1F517;</span> Slå ihop taggar</h3>
+  <p>En ny tagg som bara skiljer sig från en befintlig i versaler eller mellanslag får den befintliga stavningen. Taggar du redan har som skiljer sig så förblir separata tills du slår ihop dem. Under <kbd>Inställningar</kbd> &rarr; <kbd>Taggar</kbd> visar listan <kbd>Liknande taggar</kbd> taggar som bara skiljer sig i versaler eller mellanslag, var och en med en knapp som slår ihop dem till den stavning som finns på flest böcker. För att slå ihop valfria taggar trycker du på <kbd>Välj</kbd>, väljer två eller fler, trycker på <kbd>Slå ihop taggar</kbd> och väljer namnet som ska behållas. Alla böcker med någon av de taggarna får sedan den du behöll.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Tillbaka till toppen</a>
@@ -776,6 +886,11 @@
   <p>V&#228;lj maximal filstorlek f&#246;r automatiska nedladdningar. St&#246;rre b&#246;cker stannar i molnet tills du &#246;ppnar dem. Justera gr&#228;nsen i iCloud-inst&#228;llningarna.</p>
 </div>
 
+<div class="card" id="icloud-deleted">
+  <h3><span class="icon icon-red">&#x1F5D1;</span> Raderade böcker</h3>
+  <p>Med iCloud-synkning påslagen tas även iCloud Drive-kopian av en bok du raderar bort, ungefär 30 dagar senare, av enheten där du raderade den, när raderingen har synkats. Böcker som raderades med en tidigare version av appen omfattas inte.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Tillbaka till toppen</a>
 
 <!-- STATS -->
@@ -791,6 +906,12 @@
     <li>Aktivitetsf&#246;rdelning per bok.</li>
   </ul>
   <div class="tip"><strong>Obs:</strong> Statistiken respekterar dolt l&#228;ge &mdash; n&#228;r dolt l&#228;ge &#228;r avst&#228;ngt exkluderas statistik f&#246;r dolda b&#246;cker.</div>
+</div>
+
+<div class="card" id="reading-goals">
+  <h3><span class="icon icon-orange">&#x1F3AF;</span> Läsmål</h3>
+  <p>Avsnittet <strong>Mål</strong> i Biblioteksstatistik följer två mål. Tryck på <kbd>Ange ett läsmål</kbd> (eller <kbd>Redigera mål</kbd> när ett mål är satt) och välj <kbd>Minuter per dag</kbd>, <kbd>Böcker per år</kbd> eller båda; ställ ett på Av för att sluta följa det. Dagens minuter visas som en ring och årets utlästa böcker som en stapel.</p>
+  <div class="tip"><strong>Obs:</strong> Både läsning och lyssning räknas. Dolda böcker räknas aldrig mot ett mål.</div>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Tillbaka till toppen</a>
@@ -818,6 +939,8 @@
     <li>G&#229; till <kbd>Inst&#228;llningar</kbd> &rarr; <kbd>Importera b&#246;cker</kbd> &rarr; <kbd>OPDS</kbd>.</li>
     <li>Tryck p&#229; <kbd>L&#228;gg till katalog</kbd> och ange fl&#246;dets URL.</li>
     <li>Bl&#228;ddra i kategorier och ladda ner b&#246;cker till ditt bibliotek.</li>
+    <li>En lång lista kommer en sida i taget: tryck på <kbd>Läs in fler</kbd> längst ned i listan för att se nästa sida.</li>
+    <li>När en katalog erbjuder andra sorteringar eller filter för en lista trycker du på <kbd>Sortera och filtrera</kbd> högst upp för att välja ett; det aktuella valet är bockat.</li>
   </ol>
 </div>
 
@@ -836,6 +959,24 @@
 <a href="#top" class="back-to-top">&uarr; Tillbaka till toppen</a>
 
 <!-- FORMATS -->
+<!-- SIRI & SHORTCUTS -->
+<h2 id="shortcuts">Siri och Genvägar</h2>
+<p class="section-desc">Öppna din bok eller styr uppläsningen utan att röra skärmen.</p>
+
+<div class="card" id="siri-actions">
+  <h3><span class="icon icon-indigo">&#x1F399;</span> Åtgärder</h3>
+  <p>Appen lägger till tre åtgärder i Siri och appen Genvägar:</p>
+  <ul>
+    <li><kbd>Fortsätt läsa</kbd> &mdash; öppnar boken du läste senast, där du var.</li>
+    <li><kbd>Pausa uppläsning</kbd> &mdash; pausar boken som läses upp, utan att öppna appen.</li>
+    <li><kbd>Återuppta uppläsning</kbd> &mdash; fortsätter uppläsningen där den pausades.</li>
+  </ul>
+  <p>Du hittar dem i appen Genvägar och kan använda dem i dina egna genvägar. På engelska kan du också bara fråga Siri, till exempel &rdquo;Continue reading in Idyllic&rdquo;.</p>
+  <div class="tip"><strong>Dolda böcker:</strong> De här åtgärderna nämner eller öppnar aldrig en dold bok. Fortsätt läsa hoppar över dolda böcker och öppnar den senaste synliga.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Tillbaka till toppen</a>
+
 <h2 id="formats">Format som st&#246;ds</h2>
 
 <div class="card">

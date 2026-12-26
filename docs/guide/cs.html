@@ -110,6 +110,7 @@
 <div class="card toc">
   <a href="#importing">Import knih</a>
   <a href="#wifi">WiFi přenos</a>
+  <a href="#ai">Připojit AI</a>
   <a href="#library">Knihovna a organizace</a>
   <a href="#shelves">Složky</a>
   <a href="#reading-books">Čtení knih</a>
@@ -132,6 +133,7 @@
   <a href="#stats">Statistiky čtení</a>
   <a href="#webdav">WebDAV a OPDS</a>
   <a href="#resume">Pokračování při spuštění</a>
+  <a href="#shortcuts">Siri a Zkratky</a>
   <a href="#formats">Podporované formáty</a>
 </div>
 
@@ -152,6 +154,11 @@
 <div class="card">
   <h3><span class="icon icon-purple">&#x1F5C2;</span> WebDAV a OPDS</h3>
   <p>Připojte se k NAS, serveru Calibre nebo veřejnému katalogu knih a procházejte a stahujte knihy přímo. Viz níže.</p>
+</div>
+
+<div class="card" id="welcome">
+  <h3><span class="icon icon-orange">&#x1F44B;</span> První spuštění</h3>
+  <p>Když aplikaci po instalaci poprvé otevřete, krátké uvítání ukáže, co umí. Klepněte na <kbd>Další</kbd> pro pokračování, na <kbd>Přeskočit</kbd> pro zavření, nebo na poslední stránce na <kbd>Začít číst</kbd>. Na každém zařízení se zobrazí jen jednou.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Zpět nahoru</a>
@@ -178,6 +185,39 @@
 <a href="#top" class="back-to-top">&uarr; Zpět nahoru</a>
 
 <!-- LIBRARY -->
+<!-- CONNECT AN AI -->
+<h2 id="ai">Připojit AI</h2>
+<p class="section-desc">Nechte asistenta AI na počítači uspořádat vaši knihovnu přes WiFi.<span class="badge badge-premium">Experimentální</span></p>
+
+<div class="card" id="ai-start">
+  <h3><span class="icon icon-purple">&#x2728;</span> Začínáme</h3>
+  <p>Asistent AI, kterého používáte na počítači, může vypsat vaši knihovnu, přidávat knihy, upravovat štítky a série, přesouvat knihy, přejmenovávat a přesouvat složky a nastavovat místa čtení a záložky. Tato funkce je experimentální a může se změnit.</p>
+  <ol class="steps">
+    <li>Ujistěte se, že zařízení a počítač jsou ve stejné síti WiFi.</li>
+    <li>Přejděte do <kbd>Nastavení</kbd> &rarr; <kbd>Připojit AI</kbd> (je také v nabídce &hellip; knihovny) a klepněte na <kbd>Spustit</kbd>. Poprvé aplikace vysvětlí, co AI může dělat; pokračujte dalším klepnutím na <kbd>Spustit</kbd>.</li>
+    <li>Zkopírujte nebo sdílejte větu zobrazenou na obrazovce a předejte ji své AI na počítači.</li>
+    <li>Když vám AI ukáže čtyřmístný kód, schvalte tentýž kód na zařízení. Schvalujte jen kód, který vám ukázala vaše AI.</li>
+  </ol>
+</div>
+
+<div class="card" id="ai-permissions">
+  <h3><span class="icon icon-orange">&#x1F6E1;</span> Co AI smí</h3>
+  <ul>
+    <li>Číst a uspořádávat vaše knihy smí vždy, když je připojená. Patří k tomu i váš postup ve čtení a kdy jste kterou knihu naposledy otevřeli.</li>
+    <li><kbd>Mazat knihy</kbd> je samostatný přepínač, vypnutý, dokud ho nezapnete. Dokud je vypnutý, AI nemůže smazat ani nahradit žádnou knihu. Když je zapnutý, AI může také mazat knihy a složky, nahradit soubor knihy a slučovat duplicitní kopie. Jakmile ho zapnete, zůstane zapnutý, dokud ho nevypnete.</li>
+    <li><kbd>Vidět skryté knihy (dokud se nezamknou)</kbd> je další samostatný přepínač, rovněž vypnutý, dokud ho nezapnete. Zobrazí se až po spuštění relace a jen ve skrytém režimu a sám se vypne, když se skryté knihy zamknou.</li>
+  </ul>
+  <p>Nástroje AI dělají chyby a text v knize, například její název nebo popis, se může pokusit AI ovlivnit. Zkontrolujte, co změnila.</p>
+</div>
+
+<div class="card" id="ai-ending">
+  <h3><span class="icon icon-red">&#x23F1;</span> Kdy přístup končí</h3>
+  <p>Zatímco AI pracuje, na ostatních obrazovkách je vidět lišta <kbd>AI připojena</kbd>. Přístup skončí, když aplikaci opustíte, po 30 minutách bez změn, po 2 hodinách, nebo když zařízení opustí síť WiFi či ji změní. V posledních 2 minutách před koncem klepněte na <kbd>Pokračovat</kbd> a dejte jí víc času. Klepnutím na <kbd>Zastavit</kbd> přístup kdykoli ukončíte, klepnutím na <kbd>Odpojit</kbd> vedle jedné AI odeberete jen ji.</p>
+  <div class="tip"><strong>Varování:</strong> To, co se přenáší přes WiFi, není šifrované, takže to mohou vidět ostatní ve stejné síti. Funkci Připojit AI používejte jen v síti, které důvěřujete.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Zpět nahoru</a>
+
 <h2 id="library">Knihovna a organizace</h2>
 <p class="section-desc">Hledejte, řaďte a organizujte své knihy.</p>
 
@@ -212,12 +252,36 @@
   <h3><span class="icon icon-orange">&#x1F4CB;</span> Vyčistit duplicity</h3>
   <p>Přejděte do <strong>Nastavení &gt; Knihovna &gt; Údržba knihovny &gt; Vyčistit duplicity</strong> a vyhledejte knihy se stejným názvem, autorem a formátem. Pro každou skupinu duplikátů:</p>
   <ul>
-    <li><strong>Nejnovější verze</strong> je označena zeleným odznakem KEEP</li>
-    <li>Vyberte starší kopie pomocí zaškrtávacích políček (nebo <strong>Vybrat vše</strong>)</li>
-    <li><strong>Smazat</strong> &mdash; odstraní vybrané starší kopie</li>
-    <li><strong>Kopírovat data a odstranit</strong> &mdash; před smazáním přenese záložky, zvýraznění, štítky, postup ve čtení a přiřazení ke složce do nejnovější verze</li>
-    <li>Zapněte volbu <strong>„Přesunout novou knihu do složky a stavu skrytí staré knihy“</strong>, aby nová verze zůstala na stejném místě v knihovně</li>
+    <li>Zapněte <strong>Spojit podobné názvy (ignorovat interpunkci, štítky jako [English] a formát komiksu)</strong>, aby se seskupily i názvy lišící se jen značkou vydání jako [English] nebo (Digital) a tentýž komiks uložený jako CBZ, CBR nebo CB7. EPUB a PDF téže knihy se nikdy neseskupí</li>
+    <li>Každá kopie ukazuje svůj formát, velikost, složku a datum přidání</li>
+    <li>Kopie, kterou máte nejvíce přečtenou, má zelený odznak KEEP; pokud žádná přečtená není, má ho nejnovější</li>
+    <li>Chcete-li ponechat jinou kopii, přejeďte po ní doprava (nebo ji podržte) a zvolte <strong>Ponechat tuto kopii</strong></li>
+    <li>Ostatní kopie vyberte zaškrtávacími políčky (nebo <strong>Vybrat vše</strong>)</li>
+    <li><strong>Smazat</strong> &mdash; odstraní vybrané kopie</li>
+    <li><strong>Kopírovat data a odstranit</strong> &mdash; před odstraněním přenese záložky, zvýraznění, štítky, průběh čtení a přiřazení složky do ponechané kopie</li>
+    <li>Zapněte <strong>„Přesunout ponechanou kopii do složky a stavu skrytí odstraněné kopie“</strong>, aby ponechaná kopie zaujala místo odstraněné kopie v knihovně. Platí to, když se ponechává nejnovější kopie. Ponecháte-li starší kopii, zůstane ve své složce a se svým stavem skrytí, dokud nezapnete stejný přepínač v její skupině</li>
   </ul>
+</div>
+
+<div class="card" id="fix-garbled">
+  <h3><span class="icon icon-teal">&#x1F524;</span> Opravit poškozený text</h3>
+  <p>Některé knihy přicházejí s názvy plnými podivných znaků, například &bdquo;â€™&ldquo; místo &bdquo;&rsquo;&ldquo;. Přejděte do <strong>Nastavení &gt; Knihovna &gt; Údržba knihovny</strong> a zvolte <kbd>Opravit poškozený text</kbd>, abyste viděli všechny názvy, autory, série a štítky, které vypadají poškozeně. Každý řádek ukazuje text tak, jak je teď, a jak bude vypadat po opravě. Zaškrtněte požadované řádky a klepněte na <kbd>Opravit vybrané</kbd>. Řádky označené jako dříve upravené byly změněny ručně nebo pomocí AI; <kbd>Vybrat vše</kbd> je vynechá, takže je zaškrtněte sami.</p>
+</div>
+
+<div class="card" id="all-series">
+  <h3><span class="icon icon-purple">&#x1F4DA;</span> Všechny série</h3>
+  <p>V přehledu <kbd>Všechny série</kbd> přepněte nahoře na <kbd>Jedna kniha</kbd>, abyste viděli jen série s jedinou knihou &mdash; často jde o překlep. Když název série připomíná jinou sérii, řádek na to upozorní a nabídne <kbd>Přesunout</kbd>, které jedním klepnutím přesune její knihy do té série.</p>
+  <p>Klepnutím na <kbd>Vybrat</kbd> vyberete více sérií, nebo použijte <kbd>Vybrat vše</kbd>, a pak zvolte <kbd>Smazat sérii</kbd> nebo <kbd>Přesunout do série…</kbd>. Smazání série jen odebere název série z jejích knih; knihy zůstanou v knihovně.</p>
+</div>
+
+<div class="card" id="slide-select">
+  <h3><span class="icon icon-orange">&#x1F446;</span> Výběr tažením</h3>
+  <p>V režimu výběru přejeďte prstem do strany přes knihy a vyberete je všechny najednou jako ve Fotkách; pak pokračujte nahoru nebo dolů a přiberte další řady. U horního nebo dolního okraje obrazovky se seznam posouvá sám. Začněte na knize, která už je vybraná, a výběr se bude místo toho rušit. Tah, který začne přímo nahoru nebo dolů, seznam dál posouvá.</p>
+</div>
+
+<div class="card" id="scroll-handle">
+  <h3><span class="icon icon-blue">&#x2195;</span> Dlouhé seznamy</h3>
+  <p>V dlouhém seznamu knihovny (víc než 50 položek, včetně složek a sérií) se objeví při posouvání vedle posuvníku úchyt. Tažením za něj rychle projdete celý seznam; bublina vedle ukazuje, kde jste podle aktuálního řazení. Krátce poté, co přestanete posouvat, zmizí.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Zpět nahoru</a>
@@ -256,6 +320,7 @@
     <li><strong>Pevné rozvržení</strong> &mdash; komiksy, obrázkové knihy a další stránkové EPUB knihy se otevírají ve čtečce určené právě pro ně. Viz <a href="#fixed-layout">Knihy s pevným rozvržením</a>.</li>
     <li><strong>Hledání v knize</strong><span class="badge badge-premium">Premium</span> &mdash; prohledejte celou knihu a najděte libovolné slovo nebo frázi. Viz <a href="#in-book-search">Hledání v knize</a>.</li>
     <li><strong>Galerie obrázků</strong><span class="badge badge-premium">Premium</span> &mdash; procházejte všechny obrázky v EPUB ze stránky s podrobnostmi knihy. Viz <a href="#image-gallery">Galerie obrázků</a>.</li>
+    <li><strong>Obrázky z webu</strong> &mdash; kniha nemůže načítat obrázky, písma ani styly z internetu. Vše, co je uložené přímo v knize, se zobrazí dál.</li>
   </ul>
   <div class="tip"><strong>Tip:</strong> Upravte velikost písma, řádkování a barvy motivu v <kbd>Nastavení</kbd> &rarr; <kbd>Předvolby čtení</kbd> &rarr; <kbd>Knihy</kbd>.</div>
 </div>
@@ -268,6 +333,16 @@
 <div class="card">
   <h3><span class="icon icon-gray">&#x1F4DD;</span> TXT a RTF</h3>
   <p>Soubory s prostým textem a RTF se otevírají v jednoduché čtečce s nastavitelným formátováním.</p>
+</div>
+
+<div class="card" id="next-in-series">
+  <h3><span class="icon icon-purple">&#x23ED;</span> Další v sérii</h3>
+  <p>Když dojdete na poslední stránku knihy nebo komiksu, který patří do série, tlačítko <kbd>Další v sérii</kbd> ukáže název dalšího dílu. Klepnutím na něj tento zavřete a otevřete další.</p>
+</div>
+
+<div class="card" id="links">
+  <h3><span class="icon icon-blue">&#x1F517;</span> Odkazy v knihách</h3>
+  <p>Klepnutí na odkaz v knize jen otevře odkaz &mdash; neotočí přitom stránku ani nezobrazí panely nástrojů. Odkaz na web nebo e-mailovou adresu se před opuštěním aplikace zeptá. Dlouhým stisknutím odkazu získáte <kbd>Otevřít v prohlížeči</kbd> a <kbd>Kopírovat odkaz</kbd>, u e-mailové adresy <kbd>Otevřít v aplikaci Mail</kbd>.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Zpět nahoru</a>
@@ -559,6 +634,11 @@
   <div class="tip"><strong>Tip:</strong> Povolte <kbd>Zvuk na pozadí</kbd><span class="badge badge-premium">Premium</span> v nastavení převodu textu na řeč, aby přehrávání pokračovalo i když je aplikace na pozadí, i bez CarPlay.</div>
 </div>
 
+<div class="card" id="tts-resume">
+  <h3><span class="icon icon-teal">&#x23EF;</span> Pokračovat po přerušení</h3>
+  <p>Pokud navigační hlášení v autě pozastaví předčítání a to samo nepokračuje, aplikace ho o několik sekund později znovu spustí, jakmile nic jiného nehraje. Jak dlouho čeká (až 30 sekund), nebo vypnutí, nastavíte v <kbd>Pokračovat po přerušení</kbd> v <kbd>Nastavení</kbd> &rarr; <kbd>Předvolby čtení</kbd> &rarr; <kbd>Převod textu na řeč</kbd>. Předčítání zůstane pozastavené, pokud jste ho pozastavili sami nebo bylo auto vypnuto.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Zpět nahoru</a>
 
 <!-- AI UPSCALING -->
@@ -617,6 +697,20 @@
   </ul>
 </div>
 
+<div class="card" id="hidden-pin">
+  <h3><span class="icon icon-indigo">&#x1F522;</span> Zamknutí skrytých knih kódem PIN</h3>
+  <p>Ve skrytém režimu přejděte do <kbd>Nastavení</kbd> &rarr; <kbd>Skrytý režim</kbd> a v položce <kbd>Odemykat pomocí</kbd> zvolte <kbd>Jen PIN</kbd>. Zvolte PIN o 4 až 8 číslicích a zadejte ho dvakrát. PIN o 6 a více číslicích je silnější.</p>
+  <ul>
+    <li>Skrytý režim otevře jen váš PIN. Face ID ani kód zařízení ho neotevřou.</li>
+    <li>Aplikace žádá o PIN všude, kde by žádala o Face ID, a z <kbd>Vyžadovat Face ID / Touch ID</kbd> se stane <kbd>Vyžadovat PIN</kbd>.</li>
+    <li>„Jen PIN“ lze zapnout, jen když se skryté knihy nesynchronizují a v iCloudu není nic skrytého: nejprve vypněte <kbd>Synchronizovat skryté knihy s iCloud</kbd> a <kbd>Synchronizovat skryté statistiky čtení s iCloudem</kbd> a u každé skryté složky, která je ještě v iCloudu, použijte <kbd>Ponechat jen na tomto zařízení</kbd>. Dokud je „Jen PIN“ zapnutý, zůstávají skryté knihy na tomto zařízení.</li>
+    <li>Váš PIN se nikdy nezálohuje. Když obnovíte zálohu do nového zařízení, skryté knihy se vrátí zamčené a odstranit je lze jen přes <kbd>Zapomněli jste PIN?</kbd>.</li>
+    <li>Pokud vaše ostatní zařízení synchronizují skryté knihy, tyto knihy sem dál přicházejí, i když je „Jen PIN“ zapnutý. Šlo by je otevřít pomocí Face ID nebo kódu zařízení poté, co aplikaci odstraníte a znovu nainstalujete, nebo poté, co použijete <kbd>Zapomněli jste PIN?</kbd>.</li>
+    <li>Pokud tu při použití <kbd>Zapomněli jste PIN?</kbd> jsou skryté knihy nebo složky z vašich ostatních zařízení, PIN zůstane zapnutý. Odstraňte je na druhém zařízení a zkuste to znovu.</li>
+  </ul>
+  <div class="tip"><strong>Varování:</strong> Zapomenutý PIN nelze resetovat ani obnovit, ani pomocí kódu zařízení. Na obrazovce PIN může <kbd>Zapomněli jste PIN?</kbd> pouze odstranit všechny skryté knihy na tomto zařízení. Knih na vašich ostatních zařízeních a v iCloudu se to netýká.</div>
+</div>
+
 <div class="card">
   <h3><span class="icon icon-green">&#x21A9;</span> Odkrytí knih</h3>
   <p>Ve skrytém režimu otevřete podrobnosti skryté knihy a zvolte <kbd>Odkrýt knihu</kbd>, nebo použijte režim výběru pro hromadné odkrytí.</p>
@@ -643,6 +737,17 @@
   <div class="tip"><strong>Varování:</strong> Tuto akci nelze vrátit zpět. Zařízení, která jsou v danou chvíli offline, si ponechají své lokální kopie až do další synchronizace.</div>
 </div>
 
+<div class="card" id="hidden-folders">
+  <h3><span class="icon icon-indigo">&#x1F4C1;</span> Skrývání složek</h3>
+  <p>Dlouze stiskněte složku a zvolte <kbd>Skrýt složku</kbd>, čímž ji skryjete spolu se všemi knihami a složkami uvnitř. Knihy a složky, které do skryté složky později přidáte nebo přesunete, se skryjí také.</p>
+  <ul>
+    <li>Když je <kbd>Synchronizovat skryté knihy s iCloud</kbd> vypnuté, skrytá složka a její knihy zůstanou jen na tomto zařízení. Když je zapnuté, složka se synchronizuje a zůstane skrytá na všech vašich zařízeních.</li>
+    <li>Ve skrytém režimu, dokud je <kbd>Synchronizovat skryté knihy s iCloud</kbd> vypnuté, nabídne skrytá složka, která je stále v iCloud, <kbd>Ponechat jen na tomto zařízení</kbd> &mdash; odebere ji z ostatních zařízení a ponechá ji zde.</li>
+    <li>Chcete-li ji zobrazit, ve skrytém režimu dlouze stiskněte složku a zvolte <kbd>Zobrazit složku</kbd>, pak <kbd>Zobrazit vše</kbd>, aby se zobrazily i její knihy, nebo <kbd>Zobrazit jen složku</kbd>, aby knihy zůstaly skryté. Složku uvnitř jiné skryté složky nelze zobrazit samostatně: zobrazte vnější složku, nebo ji nejprve přesuňte ven.</li>
+    <li><kbd>Trvale odstranit skryté knihy</kbd> odstraní i skryté složky.</li>
+  </ul>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Zpět nahoru</a>
 
 <!-- BOOKMARKS, HIGHLIGHTS, TAGS -->
@@ -662,6 +767,11 @@
 <div class="card">
   <h3><span class="icon icon-teal">&#x1F3F7;</span> Štítky</h3>
   <p>Přidejte štítky k libovolné knize z její stránky s podrobnostmi. Štítky jsou vyhledatelné a lze je použít jako filtry v knihovně. Všechny štítky spravujte v <kbd>Nastavení</kbd> &rarr; <kbd>Štítky</kbd>.</p>
+</div>
+
+<div class="card" id="merge-tags">
+  <h3><span class="icon icon-teal">&#x1F517;</span> Sloučit štítky</h3>
+  <p>Nový štítek, který se od existujícího liší jen velkými písmeny nebo mezerami, převezme existující zápis. Štítky, které už máte a které se takto liší, zůstanou oddělené, dokud je nesloučíte. V <kbd>Nastavení</kbd> &rarr; <kbd>Štítky</kbd> ukazuje seznam <kbd>Podobné štítky</kbd> štítky, které se liší jen velkými písmeny nebo mezerami, každý s tlačítkem, které je sloučí pod zápis použitý u nejvíce knih. Chcete-li sloučit libovolné štítky, klepněte na <kbd>Vybrat</kbd>, vyberte dva nebo více, klepněte na <kbd>Sloučit štítky</kbd> a zvolte název, který zůstane. Každá kniha s některým z těchto štítků pak ponese ten, který jste ponechali.</p>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Zpět nahoru</a>
@@ -776,6 +886,11 @@
   <p>Zvolte maximální velikost souboru pro automatické stahování. Větší knihy zůstanou v cloudu, dokud je neotevřete. Limit upravte v nastavení iCloud.</p>
 </div>
 
+<div class="card" id="icloud-deleted">
+  <h3><span class="icon icon-red">&#x1F5D1;</span> Smazané knihy</h3>
+  <p>Se zapnutou synchronizací iCloud se odstraní i kopie smazané knihy na iCloud Drive, přibližně o 30 dní později, a to zařízením, na kterém jste ji smazali, jakmile se smazání synchronizuje. Netýká se to knih smazaných v dřívější verzi aplikace.</p>
+</div>
+
 <a href="#top" class="back-to-top">&uarr; Zpět nahoru</a>
 
 <!-- STATS -->
@@ -791,6 +906,12 @@
     <li>Rozpis aktivity po jednotlivých knihách.</li>
   </ul>
   <div class="tip"><strong>Poznámka:</strong> Statistiky respektují skrytý režim &mdash; když je skrytý režim vypnutý, statistiky skrytých knih jsou vyloučeny.</div>
+</div>
+
+<div class="card" id="reading-goals">
+  <h3><span class="icon icon-orange">&#x1F3AF;</span> Čtenářské cíle</h3>
+  <p>Oddíl <strong>Cíle</strong> ve Statistiky knihovny sleduje dva cíle. Klepněte na <kbd>Nastavit čtenářský cíl</kbd> (nebo <kbd>Upravit cíle</kbd>, když už je nějaký nastavený) a zvolte <kbd>Minut denně</kbd>, <kbd>Knih ročně</kbd> nebo obojí; nastavením na Vypnuto jeden přestanete sledovat. Dnešní minuty se zobrazují jako kruh a letos dočtené knihy jako pruh.</p>
+  <div class="tip"><strong>Poznámka:</strong> Počítá se čtení i poslech. Skryté knihy se do cíle nikdy nezapočítávají.</div>
 </div>
 
 <a href="#top" class="back-to-top">&uarr; Zpět nahoru</a>
@@ -818,6 +939,8 @@
     <li>Přejděte do <kbd>Nastavení</kbd> &rarr; <kbd>Import knih</kbd> &rarr; <kbd>OPDS</kbd>.</li>
     <li>Klepněte na <kbd>Přidat katalog</kbd> a zadejte URL zdroje.</li>
     <li>Procházejte kategorie a stahujte knihy do knihovny.</li>
+    <li>Dlouhý seznam přichází po stránkách: klepnutím na <kbd>Načíst další</kbd> na konci seznamu zobrazíte další stránku.</li>
+    <li>Když katalog nabízí pro seznam jiné řazení nebo filtry, klepněte nahoře na <kbd>Řazení a filtrování</kbd> a jeden vyberte; aktuální volba je zaškrtnutá.</li>
   </ol>
 </div>
 
@@ -836,6 +959,24 @@
 <a href="#top" class="back-to-top">&uarr; Zpět nahoru</a>
 
 <!-- FORMATS -->
+<!-- SIRI & SHORTCUTS -->
+<h2 id="shortcuts">Siri a Zkratky</h2>
+<p class="section-desc">Otevřete knihu nebo ovládejte předčítání, aniž byste se dotkli obrazovky.</p>
+
+<div class="card" id="siri-actions">
+  <h3><span class="icon icon-indigo">&#x1F399;</span> Akce</h3>
+  <p>Aplikace přidává do Siri a aplikace Zkratky tři akce:</p>
+  <ul>
+    <li><kbd>Pokračovat ve čtení</kbd> &mdash; otevře knihu, kterou jste četli naposledy, na vašem místě.</li>
+    <li><kbd>Pozastavit předčítání</kbd> &mdash; pozastaví předčítanou knihu, aniž by otevřela aplikaci.</li>
+    <li><kbd>Pokračovat v předčítání</kbd> &mdash; pokračuje v předčítání tam, kde se pozastavilo.</li>
+  </ul>
+  <p>Najdete je v aplikaci Zkratky a můžete je použít ve vlastních zkratkách. Anglicky můžete také jednoduše požádat Siri, například &bdquo;Continue reading in Idyllic&ldquo;.</p>
+  <div class="tip"><strong>Skryté knihy:</strong> Tyto akce nikdy nejmenují ani neotevírají skrytou knihu. Pokračovat ve čtení skryté knihy přeskočí a otevře poslední viditelnou.</div>
+</div>
+
+<a href="#top" class="back-to-top">&uarr; Zpět nahoru</a>
+
 <h2 id="formats">Podporované formáty</h2>
 
 <div class="card">
